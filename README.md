@@ -72,6 +72,17 @@ I video dei banner (anche quelli nella cartella del tema, `/wp-content/themes/fl
 Payload e girano in loop sotto il titolo, senza audio, con il pulsante Pausa e fermi per chi riduce le animazioni.
 La home riusa i file del sito attuale (video di apertura, foto delle aree, Metalab, persone): `src/lib/home.ts`.
 
+## Online (privato)
+
+Il sito gira su Railway (progetto teleconsys-payload-lab, servizio "sito", regione EU West) collegato a questo
+repository: ogni modifica su `main` si pubblica da sola. Database e file stanno sul disco persistente montato su
+`/data` (`DATABASE_URL=file:/data/payload.db`, `MEDIA_DIR=/data/media`). Con `SITE_PRIVATE=1` ogni pagina
+richiede l'accesso all'admin: gli account si gestiscono in Admin → Utenti.
+
+Da quando il sito è online, il database buono è quello su Railway: i contenuti si modificano dall'admin online, e
+`npm run migrate` / `npm run layout` in locale non toccano il sito online. Se un campo nuovo cambia la struttura del
+database, va preparata una migrazione di Payload prima di pubblicare.
+
 ## Correzioni dell'audit
 
 Le correzioni dell'audit del sito (novembre 2026) sono in `scripts/corrections.ts`, pagina per pagina, con il numero
