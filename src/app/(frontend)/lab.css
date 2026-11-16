@@ -346,14 +346,14 @@
   padding: 0.45rem 0.9rem;
   border: 0;
   border-radius: 999px;
-  background: rgba(8, 23, 41, 0.72);
+  background: rgba(14, 36, 64, 0.72);
   color: #fff;
   font: inherit;
   font-size: var(--step--1);
   font-weight: 600;
   cursor: pointer;
 }
-.bgvideo__toggle:hover { background: rgba(8, 23, 41, 0.9); }
+.bgvideo__toggle:hover { background: rgba(14, 36, 64, 0.9); }
 .bgvideo__toggle:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 @media (max-width: 599px) {
   .bgvideo--band, .bgvideo--page { aspect-ratio: 4 / 3; }
@@ -372,3 +372,49 @@
 .lab-feature-photos img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-tile); }
 .lab-feature-photos--2 { grid-template-rows: 1fr 1fr; }
 .people-frames__photo { display: block; width: 100%; height: auto; object-fit: cover; background: var(--bg-tile); }
+
+/* Apertura con testo sopra video o immagine, come i banner di WordPress.
+   Il velo blu scuro garantisce il contrasto del testo (WCAG 1.4.3) qualunque sia il fotogramma. */
+.hero--overlay {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(28rem, 72vh, 46rem);
+  display: grid;
+  align-items: end;
+  background: var(--blu-scuro);
+}
+.hero--overlay > .container { position: relative; z-index: 2; width: 100%; }
+.hero--overlay .bgvideo--cover,
+.hero--overlay .hero__bgimg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: 0;
+  margin: 0;
+  background: none;
+}
+.hero--overlay .bgvideo--cover { position: static; }
+.hero--overlay .bgvideo--cover video,
+.hero--overlay .hero__bgimg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+.hero__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(90deg, rgba(14, 36, 64, 0.9) 0%, rgba(14, 36, 64, 0.78) 45%, rgba(14, 36, 64, 0.35) 100%),
+    linear-gradient(0deg, rgba(14, 36, 64, 0.55) 0%, rgba(14, 36, 64, 0) 45%);
+}
+.hero--overlay .hero__intro { color: var(--text); }
+.hero--overlay .hero__text { max-width: 44rem; }
+.hero--overlay .bgvideo__toggle { z-index: 3; }
+@media (max-width: 899px) {
+  .hero__scrim { background: rgba(14, 36, 64, 0.78); }
+  .hero--overlay { min-height: 0; }
+}

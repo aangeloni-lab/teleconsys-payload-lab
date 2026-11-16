@@ -8,8 +8,19 @@ import { PeopleFrames } from '../PeopleFrames';
 export function Hero({ block }: { block: HeroBlock }) {
   const surface = block.surface ?? 'base';
   const hasVisual = block.visual && block.visual !== 'none' && block.visual !== 'band';
+  // con un video vero il testo sta sopra il filmato, come nei banner di WordPress
+  const overlay = block.visual === 'band' && !!block.video;
   return (
-    <section className={`hero hero--${block.variant} surface-${surface}`} aria-labelledby="page-title">
+    <section
+      className={`hero hero--${block.variant} ${overlay ? 'hero--overlay surface-deep' : `surface-${surface}`}`}
+      aria-labelledby="page-title"
+    >
+      {overlay && (
+        <>
+          <BackgroundVideo className="bgvideo--cover" src={block.video!.url} poster={block.video!.poster} />
+          <div className="hero__scrim" aria-hidden="true" />
+        </>
+      )}
       <div className={`container hero__inner ${hasVisual ? 'hero__inner--with-visual' : ''}`}>
         <div className="hero__text">
           {block.breadcrumbs && (
@@ -51,10 +62,6 @@ export function Hero({ block }: { block: HeroBlock }) {
               ))}
             </ul>
           </nav>
-        )}
-
-        {block.visual === 'band' && block.video && (
-          <BackgroundVideo className="bgvideo--band" src={block.video.url} poster={block.video.poster} />
         )}
 
         {block.visual === 'band' && !block.video && (

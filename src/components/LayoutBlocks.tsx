@@ -35,8 +35,20 @@ function HeroView({ block, crumbs, path, hasCapabilities }: { block: Extract<Lay
   }
   const image = mediaInfo(block.image)
   const video = mediaInfo(block.videoFile)
+  // con un video o un'immagine il testo sta sopra, come nei banner di WordPress
+  const overlay = !!(video || image)
   return (
-    <section className={`hero hero--${solution ? 'solution' : 'page'} surface-${solution ? 'deep' : 'base'}`} aria-labelledby="page-title">
+    <section
+      className={`hero hero--${solution ? 'solution' : 'page'} ${overlay ? 'hero--overlay surface-deep' : `surface-${solution ? 'deep' : 'base'}`}`}
+      aria-labelledby="page-title"
+    >
+      {video ? (
+        <BackgroundVideo className="bgvideo--cover" src={video.url} poster={image?.url} />
+      ) : image ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img className="hero__bgimg" src={image.url} alt="" />
+      ) : null}
+      {overlay && <div className="hero__scrim" aria-hidden="true" />}
       <div className={`container hero__inner ${solution ? 'hero__inner--with-visual' : ''}`}>
         <div className="hero__text">
           <nav aria-label="Percorso" className="breadcrumbs">
@@ -67,17 +79,6 @@ function HeroView({ block, crumbs, path, hasCapabilities }: { block: Extract<Lay
           </nav>
         )}
       </div>
-      {video && (
-        <div className="container">
-          <BackgroundVideo className="bgvideo--page" src={video.url} poster={image?.url} />
-        </div>
-      )}
-      {image && !video && !solution && (
-        <div className="container">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="lab-hero__img" src={image.url} alt={image.alt} />
-        </div>
-      )}
     </section>
   )
 }
