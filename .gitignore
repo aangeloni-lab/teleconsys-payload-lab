@@ -56,3 +56,4 @@ node_modules/
 /deploy
 *.zip
 /inventario.json
+/data/backups

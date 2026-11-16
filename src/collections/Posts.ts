@@ -6,6 +6,8 @@ export const Posts: CollectionConfig = {
   slug: 'posts',
   labels: { singular: 'Articolo', plural: 'Articoli' },
   access: { read: publicRead },
+  // storico delle modifiche: in admin ogni pagina ha la scheda Versioni, con confronto e ripristino
+  versions: { maxPerDoc: 50 },
   admin: { useAsTitle: 'title', defaultColumns: ['title', 'category', 'publishedAt'] },
   defaultSort: '-publishedAt',
   hooks: { beforeValidate: [uniqueSlugAcross('pages')] },

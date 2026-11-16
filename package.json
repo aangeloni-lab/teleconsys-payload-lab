@@ -15,7 +15,9 @@
     "start": "cross-env NODE_OPTIONS=--no-deprecation next start",
     "migrate": "cross-env NODE_OPTIONS=--no-deprecation payload run scripts/migrate.ts",
     "check-urls": "node scripts/check-urls.mjs",
-    "layout": "cross-env NODE_OPTIONS=--no-deprecation WP_ONLY_LAYOUT=1 PAYLOAD_PUSH=0 payload run scripts/migrate.ts"
+    "layout": "cross-env NODE_OPTIONS=--no-deprecation WP_ONLY_LAYOUT=1 PAYLOAD_PUSH=0 payload run scripts/migrate.ts",
+    "sync-schema": "cross-env NODE_ENV=development NODE_OPTIONS=--no-deprecation payload run scripts/sync-schema.ts",
+    "start:online": "npm run sync-schema; npm run start"
   },
   "dependencies": {
     "@fontsource/ibm-plex-sans": "^5.3.0",

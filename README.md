@@ -79,9 +79,14 @@ repository: ogni modifica su `main` si pubblica da sola. Database e file stanno 
 `/data` (`DATABASE_URL=file:/data/payload.db`, `MEDIA_DIR=/data/media`). Con `SITE_PRIVATE=1` ogni pagina
 richiede l'accesso all'admin: gli account si gestiscono in Admin → Utenti.
 
+All'avvio di ogni nuova versione, `npm run start:online` fa una copia del database e ne allinea la struttura
+(tabelle e colonne nuove); se servirebbe cancellare dati si ferma e il sito parte lo stesso. Le copie stanno in
+`/data/backups` (una all'avvio e una al giorno, le ultime 14 di ciascun tipo, con `BACKUPS=1`); dopo il login,
+`/backup` le elenca e permette di scaricarle o di farne una al momento. Pagine e articoli hanno lo storico delle
+versioni in admin (scheda Versioni, fino a 50 per documento), con confronto e ripristino.
+
 Da quando il sito è online, il database buono è quello su Railway: i contenuti si modificano dall'admin online, e
-`npm run migrate` / `npm run layout` in locale non toccano il sito online. Se un campo nuovo cambia la struttura del
-database, va preparata una migrazione di Payload prima di pubblicare.
+`npm run migrate` / `npm run layout` in locale non toccano il sito online.
 
 ## Correzioni dell'audit
 
