@@ -1,0 +1,461 @@
+{
+ "fonte": "Foglio 'Inventario URL teleconsys.it', scheda Magazine",
+ "articoli": [
+  {
+   "url": "https://magazine.teleconsys.it/iota-cosa-e-a-cose-serve-questa-dlt",
+   "path": "/iota-cosa-e-a-cose-serve-questa-dlt",
+   "decisione": "Importare",
+   "destinazione": "/iota-cosa-e-a-cose-serve-questa-dlt/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/dematerializzazione-documenti",
+   "path": "/dematerializzazione-documenti",
+   "decisione": "Importare",
+   "destinazione": "/dematerializzazione-documenti/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/i-cinque-motivi-per-adottare-una-digital-collaboration-platform",
+   "path": "/i-cinque-motivi-per-adottare-una-digital-collaboration-platform",
+   "decisione": "Unire a www",
+   "destinazione": "/i-cinque-motivi-per-adottare-una-digital-collaboration-platform/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/riconoscere-un-hacker",
+   "path": "/riconoscere-un-hacker",
+   "decisione": "Importare",
+   "destinazione": "/riconoscere-un-hacker/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/software-gestione-documenti-requisiti-gdpr",
+   "path": "/software-gestione-documenti-requisiti-gdpr",
+   "decisione": "Importare",
+   "destinazione": "/software-gestione-documenti-requisiti-gdpr/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/consulenza-innovazione-pubblica-amministrazione",
+   "path": "/consulenza-innovazione-pubblica-amministrazione",
+   "decisione": "Importare",
+   "destinazione": "/consulenza-innovazione-pubblica-amministrazione/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/virtualizzazione-desktop-mobile-saas-e-web-facciamo-chiarezza",
+   "path": "/virtualizzazione-desktop-mobile-saas-e-web-facciamo-chiarezza",
+   "decisione": "Importare",
+   "destinazione": "/virtualizzazione-desktop-mobile-saas-e-web-facciamo-chiarezza/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/distributed-ledger-technology-dal-funzionamento-alle-prospettive-future",
+   "path": "/distributed-ledger-technology-dal-funzionamento-alle-prospettive-future",
+   "decisione": "Importare",
+   "destinazione": "/distributed-ledger-technology-dal-funzionamento-alle-prospettive-future/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/come-firmare-digitalmente",
+   "path": "/come-firmare-digitalmente",
+   "decisione": "Importare",
+   "destinazione": "/come-firmare-digitalmente/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/firma-elettronica-a-cosa-serve",
+   "path": "/firma-elettronica-a-cosa-serve",
+   "decisione": "Importare",
+   "destinazione": "/firma-elettronica-a-cosa-serve/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/unified-communication-collaboration-quali-benefici",
+   "path": "/unified-communication-collaboration-quali-benefici",
+   "decisione": "Importare",
+   "destinazione": "/unified-communication-collaboration-quali-benefici/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/efficienza-pubblica-amministrazione-perche-ai-quello-che-ci-serve",
+   "path": "/efficienza-pubblica-amministrazione-perche-ai-quello-che-ci-serve",
+   "decisione": "Unire a www",
+   "destinazione": "/efficienza-pubblica-amministrazione-perche-lai-e-quello-che-ci-serve/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/gestione-ufficio-digitale",
+   "path": "/gestione-ufficio-digitale",
+   "decisione": "Importare",
+   "destinazione": "/gestione-ufficio-digitale/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/libro-firma-digitale",
+   "path": "/libro-firma-digitale",
+   "decisione": "Importare",
+   "destinazione": "/libro-firma-digitale/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/perche-adottare-digital-workspace",
+   "path": "/perche-adottare-digital-workspace",
+   "decisione": "Unire a www",
+   "destinazione": "/perche-adottare-digital-workspace/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/protocollo-iota-perche-chi-si-occupa-di-iot-deve-conoscerlo",
+   "path": "/protocollo-iota-perche-chi-si-occupa-di-iot-deve-conoscerlo",
+   "decisione": "Unire a www",
+   "destinazione": "/protocollo-iota-perche-chi-si-occupa-di-iot-deve-conoscerlo/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/elon-musk-tesla-ed-una-lezione-per-le-aziende-it",
+   "path": "/elon-musk-tesla-ed-una-lezione-per-le-aziende-it",
+   "decisione": "Importare",
+   "destinazione": "/elon-musk-tesla-ed-una-lezione-per-le-aziende-it/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/iot-payment-insurace-perche-le-auto-pagheranno-con-iota",
+   "path": "/iot-payment-insurace-perche-le-auto-pagheranno-con-iota",
+   "decisione": "Importare",
+   "destinazione": "/iot-payment-insurace-perche-le-auto-pagheranno-con-iota/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/employee-experience-management-vantaggio-di-business",
+   "path": "/employee-experience-management-vantaggio-di-business",
+   "decisione": "Importare",
+   "destinazione": "/employee-experience-management-vantaggio-di-business/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/dora",
+   "path": "/dora",
+   "decisione": "Importare",
+   "destinazione": "/dora/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/virtual-desktop-byod-il-segreto-e-nellinfrastruttura-flessibile",
+   "path": "/virtual-desktop-byod-il-segreto-e-nellinfrastruttura-flessibile",
+   "decisione": "Importare",
+   "destinazione": "/virtual-desktop-byod-il-segreto-e-nellinfrastruttura-flessibile/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/cosè-un-ethical-hacker",
+   "path": "/cosè-un-ethical-hacker",
+   "decisione": "Importare",
+   "destinazione": "/cose-un-ethical-hacker/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/collaboration-management-system-il-valore-dei-partner-tecnologici",
+   "path": "/collaboration-management-system-il-valore-dei-partner-tecnologici",
+   "decisione": "Importare",
+   "destinazione": "/collaboration-management-system-il-valore-dei-partner-tecnologici/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/firma-digitale-remota-vantaggi",
+   "path": "/firma-digitale-remota-vantaggi",
+   "decisione": "Importare",
+   "destinazione": "/firma-digitale-remota-vantaggi/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/passaporto-sanitario-come-la-dlt-protegge-la-privacy",
+   "path": "/passaporto-sanitario-come-la-dlt-protegge-la-privacy",
+   "decisione": "Importare",
+   "destinazione": "/passaporto-sanitario-come-la-dlt-protegge-la-privacy/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/previsioni-per-il-2020",
+   "path": "/previsioni-per-il-2020",
+   "decisione": "Importare",
+   "destinazione": "/previsioni-per-il-2020/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/libro-processi-firma-digitale-tcsign-una-soluzione-su-misura-per-la-digitalizzazione-semplificazione-e-ottimizzazione-dei-approvativi-e-decisionali",
+   "path": "/libro-processi-firma-digitale-tcsign-una-soluzione-su-misura-per-la-digitalizzazione-semplificazione-e-ottimizzazione-dei-approvativi-e-decisionali",
+   "decisione": "Importare",
+   "destinazione": "/libro-processi-firma-digitale-tcsign-una-soluzione-su-misura-per-la-digitalizzazione-semplificazione-e-ottimizzazione-dei-approvativi-e-decisionali/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/digitalizzazione-pa",
+   "path": "/digitalizzazione-pa",
+   "decisione": "Importare",
+   "destinazione": "/digitalizzazione-pa/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/blockchain_vs_iota",
+   "path": "/blockchain_vs_iota",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/pnrr-nella-pa-quale-ruolo-gioca-il-digitale-nella-strategia-a-venire",
+   "path": "/pnrr-nella-pa-quale-ruolo-gioca-il-digitale-nella-strategia-a-venire",
+   "decisione": "Unire a www",
+   "destinazione": "/pnrr-nella-pa-quale-ruolo-gioca-il-digitale-nella-strategia-a-venire/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/bitcoin-vs-iota-analisi-comparata",
+   "path": "/bitcoin-vs-iota-analisi-comparata",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/fattori-successo-azienda",
+   "path": "/fattori-successo-azienda",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/dlt_industrial_applications-0",
+   "path": "/dlt_industrial_applications-0",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/documenti-approvati-e-firmati-in-digitale-ecco-la-soluzione",
+   "path": "/documenti-approvati-e-firmati-in-digitale-ecco-la-soluzione",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/iota_lancia_shimmer",
+   "path": "/iota_lancia_shimmer",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/dlt_industrial_applications-0-0",
+   "path": "/dlt_industrial_applications-0-0",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/dlt_industrial_applications",
+   "path": "/dlt_industrial_applications",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/quanto-consuma-la-rete-bitcoin",
+   "path": "/quanto-consuma-la-rete-bitcoin",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/iota-20-perche-una-svolta-per-banche-e-servizi-di-pagamento",
+   "path": "/iota-20-perche-una-svolta-per-banche-e-servizi-di-pagamento",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/machine_intelligence",
+   "path": "/machine_intelligence",
+   "decisione": "Importare",
+   "destinazione": "/machine-intelligence/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/archiviazione-documenti",
+   "path": "/archiviazione-documenti",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/innovazione-al-femminile",
+   "path": "/innovazione-al-femminile",
+   "decisione": "Importare",
+   "destinazione": "/innovazione-al-femminile/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/teleconsys-sostiene-il-talento-del-futuro",
+   "path": "/teleconsys-sostiene-il-talento-del-futuro",
+   "decisione": "Importare",
+   "destinazione": "/teleconsys-sostiene-il-talento-del-futuro/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/passwordprotection",
+   "path": "/passwordprotection",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/digital-collaboration-perche-scegliere-teleconsys-come-partner",
+   "path": "/digital-collaboration-perche-scegliere-teleconsys-come-partner",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/decreto-cura-italia-pmi-innovative-supporto-pubblica-amministrazione",
+   "path": "/decreto-cura-italia-pmi-innovative-supporto-pubblica-amministrazione",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/il-ruolo-delle-criptomonete-nelle-future-architetture-applicative",
+   "path": "/il-ruolo-delle-criptomonete-nelle-future-architetture-applicative",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/nis2-continua-il-consolidamento-della-cyber-security-nellunione-europea",
+   "path": "/nis2-continua-il-consolidamento-della-cyber-security-nellunione-europea",
+   "decisione": "Unire a www",
+   "destinazione": "/nis2-continua-il-consolidamento-della-cyber-security-nellunione-europea/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/digital-workplace",
+   "path": "/digital-workplace",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/vantaggi-gestione-digitale-documenti",
+   "path": "/vantaggi-gestione-digitale-documenti",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/perché-la-blockchain-produce-diversi-risultati-in-diversi-contesti",
+   "path": "/perché-la-blockchain-produce-diversi-risultati-in-diversi-contesti",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/borderless-enterprise",
+   "path": "/borderless-enterprise",
+   "decisione": "Importare",
+   "destinazione": "/borderless-enterprise/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/iota-tangle-quali-sono-i-benefici-nellagrifood",
+   "path": "/iota-tangle-quali-sono-i-benefici-nellagrifood",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/software-digitalizzazione-documenti-come-sceglierlo",
+   "path": "/software-digitalizzazione-documenti-come-sceglierlo",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/ux-e-cloud-le-chiavi-per-semplificare-la-gestione-documentale",
+   "path": "/ux-e-cloud-le-chiavi-per-semplificare-la-gestione-documentale",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/enterprise-mobility-security-come-rendere-sicuro-ufficio-4.0",
+   "path": "/enterprise-mobility-security-come-rendere-sicuro-ufficio-4.0",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/acquisti-pa-decreto-17-marzo",
+   "path": "/acquisti-pa-decreto-17-marzo",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/monitoraggio-processo-di-firma-il-percorso-approvativo-con-tcsign",
+   "path": "/monitoraggio-processo-di-firma-il-percorso-approvativo-con-tcsign",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/la-tecnologia-emotiva",
+   "path": "/la-tecnologia-emotiva",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/il-nostro-viaggio-verso-la-sostenibilità",
+   "path": "/il-nostro-viaggio-verso-la-sostenibilità",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/operational-technology-security-discovery-and-management-0",
+   "path": "/operational-technology-security-discovery-and-management-0",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/desktop-on-demand-collaborazione-in-mobilità-con-teleconsys",
+   "path": "/desktop-on-demand-collaborazione-in-mobilità-con-teleconsys",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/intelligenza-artificiale-innovazione",
+   "path": "/intelligenza-artificiale-innovazione",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/enterprise-mobility-tra-it-governance-e-user-experience",
+   "path": "/enterprise-mobility-tra-it-governance-e-user-experience",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/le-cinque-funzionalità-che-deve-avere-un-virtual-office-sicuro",
+   "path": "/le-cinque-funzionalità-che-deve-avere-un-virtual-office-sicuro",
+   "decisione": "Unire a www",
+   "destinazione": "/le-cinque-funzionalita-che-deve-avere-un-virtual-office-sicuro/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/document-management-vantaggi-azienda",
+   "path": "/document-management-vantaggi-azienda",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/piano-sicurezza-dati-aziendali",
+   "path": "/piano-sicurezza-dati-aziendali",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/digital-workplace-data-loss-prevention",
+   "path": "/digital-workplace-data-loss-prevention",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/dlt_industrial_applications-0-0-0",
+   "path": "/dlt_industrial_applications-0-0-0",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/tcsign-p-processi-approvativi-automatizzati-con-il-machine-learning-per-il-cliente-di-teleconsys",
+   "path": "/tcsign-p-processi-approvativi-automatizzati-con-il-machine-learning-per-il-cliente-di-teleconsys",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/il-vantaggio-devsecops",
+   "path": "/il-vantaggio-devsecops",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/digital-workspace-teleconsys-tecnologia-consulenza",
+   "path": "/digital-workspace-teleconsys-tecnologia-consulenza",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/iota-la-dlt-come-risposta-sullanticontraffazione-dei-beni-di-lusso",
+   "path": "/iota-la-dlt-come-risposta-sullanticontraffazione-dei-beni-di-lusso",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/gestione-documenti-mobile",
+   "path": "/gestione-documenti-mobile",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/processi-approvativi-rapidi-e-sicuri-con-il-machine-learning",
+   "path": "/processi-approvativi-rapidi-e-sicuri-con-il-machine-learning",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  },
+  {
+   "url": "https://magazine.teleconsys.it/smart-working-pa-digitalizzare-processi",
+   "path": "/smart-working-pa-digitalizzare-processi",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/"
+  }
+ ]
+}

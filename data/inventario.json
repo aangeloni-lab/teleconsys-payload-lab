@@ -1,0 +1,2688 @@
+{
+ "generato": "2026-11-15",
+ "fonte": "Foglio 'Inventario URL teleconsys.it – migrazione Payload'",
+ "inventario": [
+  {
+   "row": 2,
+   "path": "/argus-linnovazione-di-teleconsys-per-una-gestione-intelligente-del-rischio-cyber/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 3,
+   "path": "/sostenibilita-e-performance-esg-il-percorso-di-teleconsys-su-open-es/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 4,
+   "path": "/ai-genomica-e-antibiotico-resistenza-una-collaborazione-tra-teleconsys-e-universita-di-catania/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 5,
+   "path": "/ai-act-dal-2-agosto-2026-si-cambia/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 6,
+   "path": "/ai-nella-sanita-il-difficile-equilibrio-tra-automazione-e-tocco-umano/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 7,
+   "path": "/magnifica-humanitas-cosa-significa-essere-umani-nellera-dellai/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 8,
+   "path": "/il-2-agosto-resta-perche-il-rinvio-dellai-act-non-e-il-via-libera-che-sembra/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 9,
+   "path": "/ai-nel-settore-cinematografico-e-artistico/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 10,
+   "path": "/social-engineering-e-dispositivi-mobili/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 11,
+   "path": "/olimpiadi-e-ai-lallenatore-che-non-dorme-mai/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 12,
+   "path": "/ogni-organizzazione-gestisce-richieste-poche-riescono-davvero-a-governarle/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 13,
+   "path": "/ai-omnibus-leuropa-ridisegna-i-confini-dellintelligenza-artificiale/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 14,
+   "path": "/sicurezza-nazionale-e-innovazione-tecnologica-un-dialogo-aperto-sul-futuro-del-paese/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 15,
+   "path": "/marco-massenzi-un-imprenditore-nel-cuore-del-dibattito-sullintelligenza-artificiale/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 16,
+   "path": "/cybersecurity-innovazione-e-ai-il-futuro-e-adesso/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 17,
+   "path": "/donne-digitale-e-difesa-protagoniste-della-sicurezza-in-europa/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 18,
+   "path": "/teleconsys-unico-partner-italiano-allevento-solarwinds-emea-partner-summit/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 19,
+   "path": "/il-diversity-manager-un-ruolo-chiave-per-un-ambiente-di-lavoro-inclusivo/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 20,
+   "path": "/teleconsys-e-il-suo-percorso-di-sostenibilita-con-open-es-risultati-di-eccellenza-e-obiettivi-futuri/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Esiste un articolo più recente sullo stesso tema (ottobre 2026): tenere entrambi, collegandoli tra loro."
+  },
+  {
+   "row": 21,
+   "path": "/cosa-pensano-gli-italiani-dello-smart-working/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 22,
+   "path": "/artskills-un-progetto-europeo-per-lo-sviluppo-di-competenze-digitali/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 23,
+   "path": "/crescita-e-inclusivita-limportanza-della-parita-di-genere-nel-successo-di-teleconsys/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 24,
+   "path": "/welcome-day-2024-al-via-la-prima-edizione-di-questa-nuova-iniziativa-di-teleconsys/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 25,
+   "path": "/un-premio-alleccellenza-il-riconoscimento-della-gestione-responsabile-dei-valori-dimpresa/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 26,
+   "path": "/lacn-ha-presentato-al-parlamento-la-relazione-annuale-2023/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 27,
+   "path": "/digital-sustainability-day-2024-insieme-per-il-futuro-digitale-dellitalia/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 28,
+   "path": "/relazione-dis-al-parlamento/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 29,
+   "path": "/piano-triennale-per-linformatica/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 30,
+   "path": "/architettura-zero-trust-rivoluzione-nella-sicurezza-informatica/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 31,
+   "path": "/innovazione-digitale-siglato-accordo-tra-teleconsys-e-unipa/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 32,
+   "path": "/il-contributo-di-teleconsys-e-di-ucbm-alla-formazione-di-specialisti-in-blockchain/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 33,
+   "path": "/vulnerability-assessment-una-guida-essenziale/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 34,
+   "path": "/la-relazione-annuale-acnleggi-della-robotica-explainable-artificial-intelligencela-relazione-annuale-acn/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Slug e titolo fusi per errore (due titoli incollati). Verificare il contenuto: se è un duplicato di /la-relazione-annuale-acn/ fare 301, altrimenti tenere l'URL e correggere solo il titolo."
+  },
+  {
+   "row": 35,
+   "path": "/la-relazione-annuale-acn/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 36,
+   "path": "/teleconsys-e-partner-del-master-in-cybersecurity-management/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 37,
+   "path": "/lobbligo-di-notifica-degli-incidenti-e-la-nuova-tassonomia-acn/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 38,
+   "path": "/la-cybersecurity-arriva-in-parlamento/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 39,
+   "path": "/teleconsys-entra-nel-programma-touchpoint/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 40,
+   "path": "/next-maritime-technology-day-2023-la-nostra-proposta-per-il-cluster-del-mare/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 41,
+   "path": "/la-gestione-degli-incidenti/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 42,
+   "path": "/nis2-continua-il-consolidamento-della-cyber-security-nellunione-europea/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 43,
+   "path": "/il-dih-lazio-di-cui-teleconsys-e-socio-fondatore-e-membro-attivo-aderisce-ad-artes-5-0/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 44,
+   "path": "/teleconsys-partecipa-al-progetto-its-4us-di-unindustria-per-avvicinare-studenti-al-mondo-del-lavoro-e-della-sostenibilita/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 45,
+   "path": "/teleconsys-sigla-un-accordo-strategico-con-nvidia-leader-globale-in-ambito-ai-e-ml/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 46,
+   "path": "/teleconsys-aiuta-gli-studenti-di-oggi-a-risolvere-le-sfide-di-domani/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 47,
+   "path": "/teleconsys-fornisce-docenze-qualificate-e-sponsorizzail-master-in-homeland-security-del-campus-biomedico-di-roma/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Refuso nello slug ('sponsorizzail'): tenere comunque l'URL, correggere solo il titolo."
+  },
+  {
+   "row": 48,
+   "path": "/le-cinque-funzionalita-che-deve-avere-un-virtual-office-sicuro/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 49,
+   "path": "/come-avere-un-perfetto-software-di-gestione-documentale-a-prova-di-gdpr/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 50,
+   "path": "/i-cinque-motivi-per-adottare-una-digital-collaboration-platform/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 51,
+   "path": "/perche-adottare-digital-workspace/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 52,
+   "path": "/quanto-consuma-la-rete-bitcoin/",
+   "tipo": "Articolo",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Tema del 2021 (blockchain/IOTA) non più centrale nel posizionamento. Decidere con i dati di Search Console: se porta traffico o link, tenere; altrimenti 410."
+  },
+  {
+   "row": 53,
+   "path": "/pnrr-nella-pa-quale-ruolo-gioca-il-digitale-nella-strategia-a-venire/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 54,
+   "path": "/efficienza-pubblica-amministrazione-perche-lai-e-quello-che-ci-serve/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso URL, contenuto migrato così com'è."
+  },
+  {
+   "row": 55,
+   "path": "/bitcoin-vs-iota-analisi-comparata/",
+   "tipo": "Articolo",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Tema del 2021 (blockchain/IOTA) non più centrale nel posizionamento. Decidere con i dati di Search Console: se porta traffico o link, tenere; altrimenti 410."
+  },
+  {
+   "row": 56,
+   "path": "/protocollo-iota-perche-chi-si-occupa-di-iot-deve-conoscerlo/",
+   "tipo": "Articolo",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Tema del 2021 (blockchain/IOTA) non più centrale nel posizionamento. Decidere con i dati di Search Console: se porta traffico o link, tenere; altrimenti 410."
+  },
+  {
+   "row": 57,
+   "path": "/iota-la-dlt-come-risposta-sullanticontraffazione-dei-beni-di-lusso/",
+   "tipo": "Articolo",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Tema del 2021 (blockchain/IOTA) non più centrale nel posizionamento. Decidere con i dati di Search Console: se porta traffico o link, tenere; altrimenti 410."
+  },
+  {
+   "row": 58,
+   "path": "/iota-tangle-quali-sono-i-benefici-nellagrifood/",
+   "tipo": "Articolo",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Tema del 2021 (blockchain/IOTA) non più centrale nel posizionamento. Decidere con i dati di Search Console: se porta traffico o link, tenere; altrimenti 410."
+  },
+  {
+   "row": 59,
+   "path": "/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Nella nuova livrea. Lo slug interno WordPress contiene un refuso ('teleconys'), irrilevante per l'URL."
+  },
+  {
+   "row": 60,
+   "path": "/our-company/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 61,
+   "path": "/a-success-story/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 62,
+   "path": "/top-management/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 63,
+   "path": "/business-unit/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Testo da aggiornare: descrive ancora cinque business unit. Diventa la pagina di Aurora e Zenith e la destinazione dei redirect delle vecchie BU."
+  },
+  {
+   "row": 64,
+   "path": "/negis/",
+   "tipo": "Pagina",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/business-unit/",
+   "note": "Vecchia business unit (struttura a cinque BU superata da Aurora e Zenith)."
+  },
+  {
+   "row": 65,
+   "path": "/adux/",
+   "tipo": "Pagina",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/business-unit/",
+   "note": "Vecchia business unit (struttura a cinque BU superata da Aurora e Zenith)."
+  },
+  {
+   "row": 66,
+   "path": "/cygo/",
+   "tipo": "Pagina",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/business-unit/",
+   "note": "Vecchia business unit (struttura a cinque BU superata da Aurora e Zenith). In alternativa 301 verso /cybersecurity/."
+  },
+  {
+   "row": 67,
+   "path": "/seop/",
+   "tipo": "Pagina",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/business-unit/",
+   "note": "Vecchia business unit (struttura a cinque BU superata da Aurora e Zenith)."
+  },
+  {
+   "row": 68,
+   "path": "/stin/",
+   "tipo": "Pagina",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/business-unit/",
+   "note": "Vecchia business unit (struttura a cinque BU superata da Aurora e Zenith)."
+  },
+  {
+   "row": 69,
+   "path": "/striker-team/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Legato alla vecchia BU CyGo. Tenere se il team esiste ancora con questo nome, altrimenti 301 a /cybersecurity/."
+  },
+  {
+   "row": 70,
+   "path": "/open-innovation/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 71,
+   "path": "/funded-projects/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 72,
+   "path": "/funded-projects/distributed-content-security/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Pagina figlia: l'URL ha due livelli. Il routing di Payload deve gestire anche i percorsi annidati."
+  },
+  {
+   "row": 73,
+   "path": "/consulting/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 74,
+   "path": "/digital-innovation/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Pagina di offerta. Valutare se allineare le sei aree di offerta alla nuova organizzazione."
+  },
+  {
+   "row": 75,
+   "path": "/cybersecurity/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 76,
+   "path": "/digital-application/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 77,
+   "path": "/modern-workplace/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 78,
+   "path": "/digital-infrastructure/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 79,
+   "path": "/digital-services/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 80,
+   "path": "/attack-simulation-exercise/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Pagina servizio cyber."
+  },
+  {
+   "row": 81,
+   "path": "/business-impact-analisys/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Refuso nello slug e nel titolo ('analisys'). Tenere l'URL, correggere il titolo. Se si vuole anche l'URL corretto: nuova pagina /business-impact-analysis/ e 301 dalla vecchia."
+  },
+  {
+   "row": 82,
+   "path": "/certificazioni-iso/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Pagina servizio di consulenza (diversa da /certifications/, che riguarda le certificazioni di Teleconsys)."
+  },
+  {
+   "row": 83,
+   "path": "/compliance-normativa/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 84,
+   "path": "/dpo-as-a-service/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 85,
+   "path": "/risk-assessment/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 86,
+   "path": "/zeus/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Pagina prodotto prioritaria."
+  },
+  {
+   "row": 87,
+   "path": "/haven/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Indicizzata su Google."
+  },
+  {
+   "row": 88,
+   "path": "/onboarding-nel-metaverso/",
+   "tipo": "Pagina",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/case-studies/",
+   "note": "Caso d'uso del 2025. Tenere se ancora rappresentativo, altrimenti 301 a /case-studies/."
+  },
+  {
+   "row": 89,
+   "path": "/tcsign-per-luniversita-di-tor-vergata/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Case study."
+  },
+  {
+   "row": 90,
+   "path": "/apply-now/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Pagina prodotto ApplyNow. Esiste anche il sottodominio applynow.teleconsys.it."
+  },
+  {
+   "row": 91,
+   "path": "/sustainability/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 92,
+   "path": "/certifications/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Ricontrollare i link ai PDF: diversi certificati esistono in due versioni (vedi sezione documenti)."
+  },
+  {
+   "row": 93,
+   "path": "/organizational-model/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Modello 231: deve puntare alla sola versione vigente."
+  },
+  {
+   "row": 94,
+   "path": "/code-of-ethics/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 95,
+   "path": "/annual-report/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Mai modificata dopo la creazione: probabilmente vuota o segnaposto. Verificare il contenuto: se vuota, pubblicarla con contenuti reali oppure 410."
+  },
+  {
+   "row": 96,
+   "path": "/sustainability-report/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Mai modificata dopo la creazione: probabilmente vuota. Il Bilancio 2024 è un PDF linkato dalla home. Se vuota, 301 a /sustainability/."
+  },
+  {
+   "row": 97,
+   "path": "/policy-cybersecurity/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 98,
+   "path": "/whistleblowing/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Pagina con obblighi di legge (D.Lgs. 24/2023): tenere e verificare i link ai PDF."
+  },
+  {
+   "row": 99,
+   "path": "/accessibility/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Dichiarazione di accessibilità: da aggiornare per il nuovo sito."
+  },
+  {
+   "row": 100,
+   "path": "/workplace-safety/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 101,
+   "path": "/privacy-and-policy/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Da aggiornare con cookie e strumenti del nuovo stack (Mautic, analytics)."
+  },
+  {
+   "row": 102,
+   "path": "/news/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Pagina elenco: in Payload diventa una pagina generata dalla collection articoli."
+  },
+  {
+   "row": 103,
+   "path": "/magazine/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Come sopra."
+  },
+  {
+   "row": 104,
+   "path": "/events/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 105,
+   "path": "/events/connect-and-elevate/",
+   "tipo": "Pagina",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/events/",
+   "note": "Evento passato (novembre 2025), URL a due livelli. Tenere come archivio eventi oppure 301 a /events/."
+  },
+  {
+   "row": 106,
+   "path": "/secure-innovation-summit-2025/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Evento passato ma di peso: probabili link da stampa e partner. Tenere come archivio."
+  },
+  {
+   "row": 107,
+   "path": "/newsletter/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Il modulo di iscrizione va ricollegato a Mautic."
+  },
+  {
+   "row": 108,
+   "path": "/case-studies/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 109,
+   "path": "/recruitment/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 110,
+   "path": "/job-positions/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 111,
+   "path": "/openacademy/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 112,
+   "path": "/live-in-teleconsys/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 113,
+   "path": "/gender-equality/",
+   "tipo": "Pagina",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": ""
+  },
+  {
+   "row": 114,
+   "path": "/pagina-di-esempio/",
+   "tipo": "Pagina",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Pagina demo di WordPress, pubblica e nella sitemap."
+  },
+  {
+   "row": 115,
+   "path": "/blog/",
+   "tipo": "Pagina",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Pagina demo del tema Flatsome (2013)."
+  },
+  {
+   "row": 116,
+   "path": "/elements/",
+   "tipo": "Pagina",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Pagina demo del tema Flatsome, indicizzata su Google."
+  },
+  {
+   "row": 117,
+   "path": "/blocks/features-overview/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Blocco demo del tema (2016), pubblico e nella sitemap."
+  },
+  {
+   "row": 118,
+   "path": "/blocks/demos/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Blocco demo del tema (2016), pubblico e nella sitemap."
+  },
+  {
+   "row": 119,
+   "path": "/blocks/footer-newsletter-signup/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Blocco demo del tema (2016), pubblico e nella sitemap."
+  },
+  {
+   "row": 120,
+   "path": "/blocks/footer-about-us/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Frammento di layout (menu o footer) esposto come pagina pubblica e indicizzata. Il contenuto va ricostruito come componente in Payload; l'URL va eliminato."
+  },
+  {
+   "row": 121,
+   "path": "/blocks/shop-category-slider/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Blocco demo del tema (2016), pubblico e nella sitemap."
+  },
+  {
+   "row": 122,
+   "path": "/blocks/shop-header/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Blocco demo del tema (2016), pubblico e nella sitemap."
+  },
+  {
+   "row": 123,
+   "path": "/blocks/blog-header/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Blocco demo del tema (2016), pubblico e nella sitemap."
+  },
+  {
+   "row": 124,
+   "path": "/blocks/elements-overview/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Blocco demo del tema (2016), pubblico e nella sitemap."
+  },
+  {
+   "row": 125,
+   "path": "/blocks/footer-sede/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Frammento di layout (menu o footer) esposto come pagina pubblica e indicizzata. Il contenuto va ricostruito come componente in Payload; l'URL va eliminato."
+  },
+  {
+   "row": 126,
+   "path": "/blocks/footer-contatti/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Frammento di layout (menu o footer) esposto come pagina pubblica e indicizzata. Il contenuto va ricostruito come componente in Payload; l'URL va eliminato."
+  },
+  {
+   "row": 127,
+   "path": "/blocks/footer-social/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Frammento di layout (menu o footer) esposto come pagina pubblica e indicizzata. Il contenuto va ricostruito come componente in Payload; l'URL va eliminato."
+  },
+  {
+   "row": 128,
+   "path": "/blocks/footer-last/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Frammento di layout (menu o footer) esposto come pagina pubblica e indicizzata. Il contenuto va ricostruito come componente in Payload; l'URL va eliminato."
+  },
+  {
+   "row": 129,
+   "path": "/blocks/about-us-desk/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Frammento di layout (menu o footer) esposto come pagina pubblica e indicizzata. Il contenuto va ricostruito come componente in Payload; l'URL va eliminato."
+  },
+  {
+   "row": 130,
+   "path": "/blocks/offering-desk/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Frammento di layout (menu o footer) esposto come pagina pubblica e indicizzata. Il contenuto va ricostruito come componente in Payload; l'URL va eliminato."
+  },
+  {
+   "row": 131,
+   "path": "/blocks/governance-desk/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Frammento di layout (menu o footer) esposto come pagina pubblica e indicizzata. Il contenuto va ricostruito come componente in Payload; l'URL va eliminato."
+  },
+  {
+   "row": 132,
+   "path": "/blocks/insights-desk/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Frammento di layout (menu o footer) esposto come pagina pubblica e indicizzata. Il contenuto va ricostruito come componente in Payload; l'URL va eliminato."
+  },
+  {
+   "row": 133,
+   "path": "/blocks/careers-desk/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Frammento di layout (menu o footer) esposto come pagina pubblica e indicizzata. Il contenuto va ricostruito come componente in Payload; l'URL va eliminato."
+  },
+  {
+   "row": 134,
+   "path": "/blocks/footer-offering/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Frammento di layout (menu o footer) esposto come pagina pubblica e indicizzata. Il contenuto va ricostruito come componente in Payload; l'URL va eliminato."
+  },
+  {
+   "row": 135,
+   "path": "/blocks/footer-governance/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Frammento di layout (menu o footer) esposto come pagina pubblica e indicizzata. Il contenuto va ricostruito come componente in Payload; l'URL va eliminato."
+  },
+  {
+   "row": 136,
+   "path": "/blocks/footer-insights/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Frammento di layout (menu o footer) esposto come pagina pubblica e indicizzata. Il contenuto va ricostruito come componente in Payload; l'URL va eliminato."
+  },
+  {
+   "row": 137,
+   "path": "/blocks/footer-careers/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Frammento di layout (menu o footer) esposto come pagina pubblica e indicizzata. Il contenuto va ricostruito come componente in Payload; l'URL va eliminato."
+  },
+  {
+   "row": 138,
+   "path": "/blocks/footer-careers_2/",
+   "tipo": "Blocco tema",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Frammento di layout (menu o footer) esposto come pagina pubblica e indicizzata. Il contenuto va ricostruito come componente in Payload; l'URL va eliminato."
+  },
+  {
+   "row": 139,
+   "path": "/featured_item/lookbook-summer/",
+   "tipo": "Portfolio demo",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto demo del tema Flatsome, pubblico e nella sitemap."
+  },
+  {
+   "row": 140,
+   "path": "/featured_item/another-print-package/",
+   "tipo": "Portfolio demo",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto demo del tema Flatsome, pubblico e nella sitemap."
+  },
+  {
+   "row": 141,
+   "path": "/featured_item/fl3-print-package/",
+   "tipo": "Portfolio demo",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto demo del tema Flatsome, pubblico e nella sitemap."
+  },
+  {
+   "row": 142,
+   "path": "/featured_item/awesome-pencil-poster/",
+   "tipo": "Portfolio demo",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto demo del tema Flatsome, pubblico e nella sitemap."
+  },
+  {
+   "row": 143,
+   "path": "/featured_item/portfolio-typography/",
+   "tipo": "Portfolio demo",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto demo del tema Flatsome, pubblico e nella sitemap."
+  },
+  {
+   "row": 144,
+   "path": "/featured_item/flatsome-poster-print/",
+   "tipo": "Portfolio demo",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto demo del tema Flatsome, pubblico e nella sitemap."
+  },
+  {
+   "row": 145,
+   "path": "/featured_item/magazine/",
+   "tipo": "Portfolio demo",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto demo del tema Flatsome, pubblico e nella sitemap."
+  },
+  {
+   "row": 146,
+   "path": "/featured_item/flat-t-shirt-company/",
+   "tipo": "Portfolio demo",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto demo del tema Flatsome, pubblico e nella sitemap."
+  },
+  {
+   "row": 147,
+   "path": "/featured_item_category/lookbook/",
+   "tipo": "Categoria demo",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Tassonomia demo del tema, indicizzata su Google."
+  },
+  {
+   "row": 148,
+   "path": "/featured_item_category/design/",
+   "tipo": "Categoria demo",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Tassonomia demo del tema, indicizzata su Google."
+  },
+  {
+   "row": 149,
+   "path": "/category/insights/",
+   "tipo": "Archivio categoria",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio automatico di WordPress. In Payload le pagine elenco sono /news/ e /magazine/."
+  },
+  {
+   "row": 150,
+   "path": "/category/insights/news/",
+   "tipo": "Archivio categoria",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": ""
+  },
+  {
+   "row": 151,
+   "path": "/category/insights/magazine/",
+   "tipo": "Archivio categoria",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/",
+   "note": ""
+  },
+  {
+   "row": 152,
+   "path": "/category/news/",
+   "tipo": "Archivio categoria",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Non in sitemap ma indicizzato su Google."
+  },
+  {
+   "row": 153,
+   "path": "/tag/social-engineering-e-dispositivi-mobili-perche-oggi-piu-che-mai-non-possiamo-abbassare-la-guardia/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/social-engineering-e-dispositivi-mobili/",
+   "note": "Tag creato con il titolo dell'articolo: pratica da non ripetere. 301 all'articolo corrispondente."
+  },
+  {
+   "row": 154,
+   "path": "/tag/il-2-agosto-resta-perche-il-rinvio-dellai-act-non-e-il-via-libera-che-sembra/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/il-2-agosto-resta-perche-il-rinvio-dellai-act-non-e-il-via-libera-che-sembra/",
+   "note": "Tag creato con il titolo dell'articolo: pratica da non ripetere. 301 all'articolo corrispondente."
+  },
+  {
+   "row": 155,
+   "path": "/tag/ai-nel-settore-cinematografico-e-artistico/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/ai-nel-settore-cinematografico-e-artistico/",
+   "note": "Tag creato con il titolo dell'articolo: pratica da non ripetere. 301 all'articolo corrispondente."
+  },
+  {
+   "row": 156,
+   "path": "/tag/marco-massenzi-un-imprenditore-nel-cuore-del-dibattito-sullintelligenza-artificiale/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/marco-massenzi-un-imprenditore-nel-cuore-del-dibattito-sullintelligenza-artificiale/",
+   "note": "Tag creato con il titolo dell'articolo: pratica da non ripetere. 301 all'articolo corrispondente."
+  },
+  {
+   "row": 157,
+   "path": "/tag/magnifica-humanitas-cosa-significa-essere-umani-nellera-dellai/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magnifica-humanitas-cosa-significa-essere-umani-nellera-dellai/",
+   "note": "Tag creato con il titolo dell'articolo: pratica da non ripetere. 301 all'articolo corrispondente."
+  },
+  {
+   "row": 158,
+   "path": "/tag/ai-nella-sanita-il-difficile-equilibrio-tra-automazione-e-tocco-umano/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/ai-nella-sanita-il-difficile-equilibrio-tra-automazione-e-tocco-umano/",
+   "note": "Tag creato con il titolo dell'articolo: pratica da non ripetere. 301 all'articolo corrispondente."
+  },
+  {
+   "row": 159,
+   "path": "/tag/ai-act-dal-2-agosto-2026-si-cambia/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/ai-act-dal-2-agosto-2026-si-cambia/",
+   "note": "Tag creato con il titolo dell'articolo: pratica da non ripetere. 301 all'articolo corrispondente."
+  },
+  {
+   "row": 160,
+   "path": "/tag/genomica-e-antibiotico-resistenza-una-collaborazione-tra-teleconsys-e-universita-di-catania/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/ai-genomica-e-antibiotico-resistenza-una-collaborazione-tra-teleconsys-e-universita-di-catania/",
+   "note": "Tag creato con il titolo dell'articolo: pratica da non ripetere. 301 all'articolo corrispondente."
+  },
+  {
+   "row": 161,
+   "path": "/tag/sostenibilita-e-performance-esg-il-percorso-di-teleconsys-su-open-es/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/sostenibilita-e-performance-esg-il-percorso-di-teleconsys-su-open-es/",
+   "note": "Tag creato con il titolo dell'articolo: pratica da non ripetere. 301 all'articolo corrispondente."
+  },
+  {
+   "row": 162,
+   "path": "/tag/argus-linnovazione-di-teleconsys-per-una-gestione-intelligente-del-rischio-cyber/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/argus-linnovazione-di-teleconsys-per-una-gestione-intelligente-del-rischio-cyber/",
+   "note": "Tag creato con il titolo dell'articolo: pratica da non ripetere. 301 all'articolo corrispondente."
+  },
+  {
+   "row": 163,
+   "path": "/tag/ai/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/",
+   "note": "Tag generico con pochissimi articoli. In Payload decidere se servono davvero i tag."
+  },
+  {
+   "row": 164,
+   "path": "/tag/innovation/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/",
+   "note": "Tag generico con pochissimi articoli. In Payload decidere se servono davvero i tag."
+  },
+  {
+   "row": 165,
+   "path": "/tag/networking/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/teleconsys-unico-partner-italiano-allevento-solarwinds-emea-partner-summit/",
+   "note": "Tag generico con pochissimi articoli. In Payload decidere se servono davvero i tag."
+  },
+  {
+   "row": 166,
+   "path": "/tag/strategicgrowth/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/teleconsys-unico-partner-italiano-allevento-solarwinds-emea-partner-summit/",
+   "note": "Tag generico con pochissimi articoli. In Payload decidere se servono davvero i tag."
+  },
+  {
+   "row": 167,
+   "path": "/tag/solarwinds/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/teleconsys-unico-partner-italiano-allevento-solarwinds-emea-partner-summit/",
+   "note": "Tag generico con pochissimi articoli. In Payload decidere se servono davvero i tag."
+  },
+  {
+   "row": 168,
+   "path": "/tag/emeapartnersummit/",
+   "tipo": "Archivio tag",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/teleconsys-unico-partner-italiano-allevento-solarwinds-emea-partner-summit/",
+   "note": "Tag generico con pochissimi articoli. In Payload decidere se servono davvero i tag."
+  },
+  {
+   "row": 169,
+   "path": "/AAAA/MM/ (es. /2024/06/, /2025/06/)",
+   "tipo": "Regola generica",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Generati automaticamente e indicizzati su Google (visti /2024/06/, /2024/09/, /2024/10/, /2025/06/). Una regola unica nel middleware."
+  },
+  {
+   "row": 170,
+   "path": "/author/*",
+   "tipo": "Regola generica",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Da verificare se esistono e se sono indicizzati."
+  },
+  {
+   "row": 171,
+   "path": "/page/N/, /?p=ID, /feed/",
+   "tipo": "Regola generica",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Le paginazioni degli elenchi e i link brevi ?p=ID vanno gestiti con una regola; il feed RSS conviene mantenerlo allo stesso indirizzo se qualcuno lo usa."
+  },
+  {
+   "row": 172,
+   "path": "/connect-solarwinds/",
+   "tipo": "Landing statica",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/events/",
+   "note": "Landing HTML statica (generata con HubSpot) in una cartella del server, fuori da WordPress: non comparirà in nessuna esportazione. È noindex ed era per un evento passato: 301 alla pagina evento o 410."
+  },
+  {
+   "row": 173,
+   "path": "/wp-content/uploads/2026/11/LIBRICINO-25-NOVEMBRE.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 174,
+   "path": "/wp-content/uploads/2026/10/INFORMATIVA-Trattamento-dati.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 175,
+   "path": "/wp-content/uploads/2026/10/Brochure_ISAAC.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 176,
+   "path": "/wp-content/uploads/2026/10/POLITICA_DIVERSITA_EQUITA_INCLUSIONE.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 177,
+   "path": "/wp-content/uploads/2026/09/INFORMATIVA-BEYOND-THE-GREEN-1.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Duplicato di INFORMATIVA-BEYOND-THE-GREEN.pdf caricato a 5 secondi di distanza: tenere quello linkato, 301 sull'altro."
+  },
+  {
+   "row": 178,
+   "path": "/wp-content/uploads/2026/09/INFORMATIVA-BEYOND-THE-GREEN.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 179,
+   "path": "/wp-content/uploads/2026/09/Agenda-BEYOND-THE-GREEN.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 180,
+   "path": "/wp-content/uploads/2026/09/Agenda-ARTSKILLS.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 181,
+   "path": "/wp-content/uploads/2026/09/ABSTRACT_Politica-di-sicurezza-informatica_v.1.0.0.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Indicizzato su Google."
+  },
+  {
+   "row": 182,
+   "path": "/wp-content/uploads/2026/09/Come-raggiungerci.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 183,
+   "path": "/wp-content/uploads/2026/09/INFORMATIVA-Artskills.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Esiste una versione precedente (2026/07)."
+  },
+  {
+   "row": 184,
+   "path": "/wp-content/uploads/2026/09/Brochure_Zeus_8pag.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 185,
+   "path": "/wp-content/uploads/2026/08/Presentazione-Artskills-QR.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Contiene un QR code: l'URL deve restare identico."
+  },
+  {
+   "row": 186,
+   "path": "/wp-content/uploads/2026/07/INFORMATIVA-Artskills.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/wp-content/uploads/2026/09/INFORMATIVA-Artskills.pdf",
+   "note": "Sostituita dalla versione 2026/09. Destinazione: /wp-content/uploads/2026/09/INFORMATIVA-Artskills.pdf"
+  },
+  {
+   "row": 187,
+   "path": "/wp-content/uploads/2026/07/Teleconsys-SpA-Modello231-Ver-2.0-16.07.2026.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Due file del Modello 231 v2.0 caricati a un giorno di distanza: tenere quello linkato da /organizational-model/, 301 sull'altro."
+  },
+  {
+   "row": 188,
+   "path": "/wp-content/uploads/2026/07/Teleconsys-SpA-Modello-231-Ver-2.0-16.07.2026.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/wp-content/uploads/2026/07/Teleconsys-SpA-Modello231-Ver-2.0-16.07.2026.pdf",
+   "note": "Vedi riga precedente."
+  },
+  {
+   "row": 189,
+   "path": "/wp-content/uploads/2026/06/CERT_42001.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Indicizzato su Google."
+  },
+  {
+   "row": 190,
+   "path": "/wp-content/uploads/2026/06/Cert_ISO_22301.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 191,
+   "path": "/wp-content/uploads/2026/04/UNI_31000.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 192,
+   "path": "/wp-content/uploads/2026/04/ISO_9001.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 193,
+   "path": "/wp-content/uploads/2026/04/UNI-PdR-125-ITA-Certificate-IT351623-scad-30-11-2026.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "ATTENZIONE: il nome del file indica scadenza 30/11/2026. Verificare il rinnovo e caricare il nuovo certificato."
+  },
+  {
+   "row": 194,
+   "path": "/wp-content/uploads/2026/04/ISO_56001.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 195,
+   "path": "/wp-content/uploads/2026/04/ISO_20000.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 196,
+   "path": "/wp-content/uploads/2026/04/POLITICA-SGI.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Indicizzato su Google."
+  },
+  {
+   "row": 197,
+   "path": "/wp-content/uploads/2026/02/BROCHURE-UFFICIALE-ARTSKILLS.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 198,
+   "path": "/wp-content/uploads/2026/01/CGC-FORNITURA-SERVIZI.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 199,
+   "path": "/wp-content/uploads/2026/01/CGC-FORNITURA-BENI.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 200,
+   "path": "/wp-content/uploads/2025/12/Position-Paper-2025-IA-CYBER-SECURITY.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 201,
+   "path": "/wp-content/uploads/2025/12/TABLEAU.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Nome generico: verificare cos'è e se è linkato."
+  },
+  {
+   "row": 202,
+   "path": "/wp-content/uploads/2025/11/CartaPariOpportunita_TELECONSYS.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 203,
+   "path": "/wp-content/uploads/2025/11/Regolamento-Tutela-della-Diversita-e-Gestione-Segnalazioni.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 204,
+   "path": "/wp-content/uploads/2025/11/Informativa-privacy-Whistleblowing.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Obbligo di legge."
+  },
+  {
+   "row": 205,
+   "path": "/wp-content/uploads/2025/11/Regolamento-Whistleblowing.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Obbligo di legge."
+  },
+  {
+   "row": 206,
+   "path": "/wp-content/uploads/2025/11/Teleconsys_Modello-231.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/wp-content/uploads/2026/07/Teleconsys-SpA-Modello231-Ver-2.0-16.07.2026.pdf",
+   "note": "Versione precedente del Modello 231, sostituita dalla v2.0 di luglio 2026: 301 verso la versione vigente."
+  },
+  {
+   "row": 207,
+   "path": "/wp-content/uploads/2025/11/GUIDA-SEGNALAZIONE.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 208,
+   "path": "/wp-content/uploads/2025/11/Teleconsys_Codice-Etico.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Indicizzato su Google."
+  },
+  {
+   "row": 209,
+   "path": "/wp-content/uploads/2025/10/PRIVACY-POLICY.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Stesso percorso: i PDF sono linkati da fuori e indicizzati."
+  },
+  {
+   "row": 210,
+   "path": "/wp-content/uploads/2025/09/Bilancio_di_Sostenibilita_2024.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Linkato dalla home."
+  },
+  {
+   "row": 211,
+   "path": "/wp-content/uploads/2025/09/TELECONSYS-S.p.A.-UNI-125-_2002.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/wp-content/uploads/2026/04/UNI-PdR-125-ITA-Certificate-IT351623-scad-30-11-2026.pdf",
+   "note": "Probabile versione precedente del certificato UNI PdR 125 (aprile 2026). Se superato: 301 al nuovo."
+  },
+  {
+   "row": 212,
+   "path": "/wp-content/uploads/2025/09/TELECONSYS-S.P.A.-56002_2019.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/wp-content/uploads/2026/04/ISO_56001.pdf",
+   "note": "ISO 56002 sostituita da ISO 56001 (aprile 2026)? Se superato: 301 al nuovo."
+  },
+  {
+   "row": 213,
+   "path": "/wp-content/uploads/2025/09/TELECONSYS-S.P.A.-31000_2018.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/wp-content/uploads/2026/04/UNI_31000.pdf",
+   "note": "Probabile versione precedente di UNI_31000 (aprile 2026)."
+  },
+  {
+   "row": 214,
+   "path": "/wp-content/uploads/2025/09/Certificate-IT343775-TELECONSYS-S.P.A-27001.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Unico certificato ISO 27001 trovato: verificare che sia quello vigente."
+  },
+  {
+   "row": 215,
+   "path": "/wp-content/uploads/2025/09/Certificate-ISO42001-2023_TELECONSYS-SPA_ITA.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/wp-content/uploads/2026/06/CERT_42001.pdf",
+   "note": "Tre file ISO 42001 (2025/07, 2025/09, 2026/06): tenere il vigente, 301 sugli altri."
+  },
+  {
+   "row": 216,
+   "path": "/wp-content/uploads/2025/09/Certificate-IT333237-TELECONSYS-S.P.A-ISO9001.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/wp-content/uploads/2026/04/ISO_9001.pdf",
+   "note": "Probabile versione precedente di ISO_9001 (aprile 2026)."
+  },
+  {
+   "row": 217,
+   "path": "/wp-content/uploads/2025/09/Certificate-IT322364-TELECONSYS-S.P.A-ISO20000-.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/wp-content/uploads/2026/04/ISO_20000.pdf",
+   "note": "Probabile versione precedente di ISO_20000 (aprile 2026)."
+  },
+  {
+   "row": 218,
+   "path": "/wp-content/uploads/2025/09/Certificate-IT341232-TELECONSYS-S.P.A-ISO14001.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Unico ISO 14001 trovato: verificare la validità."
+  },
+  {
+   "row": 219,
+   "path": "/wp-content/uploads/2025/09/Certificate-IT339425-TELECONSYS-S.P.A-ISO45001-VER-2.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Unico ISO 45001 trovato: verificare la validità."
+  },
+  {
+   "row": 220,
+   "path": "/wp-content/uploads/2025/07/ISO_42001_ita_eng.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/wp-content/uploads/2026/06/CERT_42001.pdf",
+   "note": "Vedi ISO 42001."
+  },
+  {
+   "row": 221,
+   "path": "/wp-content/uploads/2025/07/FLYER-PROGRAMMA.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Programma di un evento passato (probabilmente il Summit 2025): tenere se linkato dalla pagina evento."
+  },
+  {
+   "row": 222,
+   "path": "/wp-content/uploads/2023/10/TCS_CATALOGO_vers_1_0.pdf",
+   "tipo": "Documento PDF",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Catalogo offerta 2024, linkato dalla home e indicizzato. Riflette l'offerta precedente: aggiornare il catalogo o togliere il link."
+  },
+  {
+   "row": 223,
+   "path": "/wp-content/uploads/* (immagini e altri file)",
+   "tipo": "Regola generica",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Servire i file allo stesso percorso o con una regola 301 verso il nuovo archivio media. L'elenco completo va estratto dall'API (questa è solo la prima pagina di PDF)."
+  },
+  {
+   "row": 224,
+   "path": "https://magazine.teleconsys.it/",
+   "tipo": "Sottodominio",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/",
+   "note": "Sito separato, ancora online e indicizzato. Non fa parte della migrazione Payload, ma è la principale occasione di pulizia: valutare chiusura con 301 verso le pagine equivalenti di www."
+  },
+  {
+   "row": 225,
+   "path": "https://seop.teleconsys.it/",
+   "tipo": "Sottodominio",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/business-unit/",
+   "note": "Sito separato, ancora online e indicizzato. Non fa parte della migrazione Payload, ma è la principale occasione di pulizia: valutare chiusura con 301 verso le pagine equivalenti di www."
+  },
+  {
+   "row": 226,
+   "path": "https://negis.teleconsys.it/",
+   "tipo": "Sottodominio",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/business-unit/",
+   "note": "Sito separato, ancora online e indicizzato. Non fa parte della migrazione Payload, ma è la principale occasione di pulizia: valutare chiusura con 301 verso le pagine equivalenti di www."
+  },
+  {
+   "row": 227,
+   "path": "https://adux.teleconsys.it/",
+   "tipo": "Sottodominio",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/business-unit/",
+   "note": "Sito separato, ancora online e indicizzato. Non fa parte della migrazione Payload, ma è la principale occasione di pulizia: valutare chiusura con 301 verso le pagine equivalenti di www."
+  },
+  {
+   "row": 228,
+   "path": "https://dix.teleconsys.it/",
+   "tipo": "Sottodominio",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/open-innovation/",
+   "note": "Sito separato, ancora online e indicizzato. Non fa parte della migrazione Payload, ma è la principale occasione di pulizia: valutare chiusura con 301 verso le pagine equivalenti di www."
+  },
+  {
+   "row": 229,
+   "path": "https://applynow.teleconsys.it/",
+   "tipo": "Sottodominio",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Sito separato, ancora online e indicizzato. Non fa parte della migrazione Payload, ma è la principale occasione di pulizia: valutare chiusura con 301 verso le pagine equivalenti di www."
+  },
+  {
+   "row": 230,
+   "path": "https://tcsign.teleconsys.it/",
+   "tipo": "Sottodominio",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Sito separato, ancora online e indicizzato. Non fa parte della migrazione Payload, ma è la principale occasione di pulizia: valutare chiusura con 301 verso le pagine equivalenti di www."
+  },
+  {
+   "row": 231,
+   "path": "https://sanitrust.teleconsys.it/",
+   "tipo": "Sottodominio",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Sito separato, ancora online e indicizzato. Non fa parte della migrazione Payload, ma è la principale occasione di pulizia: valutare chiusura con 301 verso le pagine equivalenti di www."
+  }
+ ],
+ "storici": [
+  {
+   "path": "/wp-content/uploads/2024/08/Teleconsys-_SpA_Bilancio_Sostenibilita_2023.pdf",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Bilancio di sostenibilità 2023, 147 pagine, ancora online ma assente dalla libreria media di WordPress: non uscirebbe da nessuna esportazione. È il PDF con più clic dopo la home.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/teleconsys-entra-nella-space-economy/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Articolo del vecchio sito, già perso. Google lo mostra ancora (1.321 impressioni): un 301 recupera quel valore.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/ecosistema/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/open-innovation/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/author/admin/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Archivio autore: coperto dalla regola generica /author/*.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/target/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/sharing-solution/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/digital-innovation/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/privacy-policy/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/privacy-and-policy/",
+   "note": "WordPress ha già dei redirect attivi (plugin o vecchi slug): vanno esportati e riportati nel nuovo sito.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/category/news/page/2/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio categoria o sua paginazione.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/wp-content/uploads/2025/11/POLITICA_DIVERSITA_EQUITA_INCLUSIONE.pdf",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/wp-content/uploads/2026/10/POLITICA_DIVERSITA_EQUITA_INCLUSIONE.pdf",
+   "note": "Versione precedente della politica DEI, sostituita a ottobre 2026.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/cyber-poker/informativa_privacy.html",
+   "decisione": "Da valutare",
+   "destinazione": "",
+   "note": "Informativa privacy della landing Cyber Poker: segue la decisione sulla landing.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/author/maria/page/3/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Archivio autore: coperto dalla regola generica /author/*.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/cyber-poker/",
+   "decisione": "Da valutare",
+   "destinazione": "",
+   "note": "Seconda landing statica fuori da WordPress (evento del 16 aprile 2024, con modulo di iscrizione). Come /connect-solarwinds/: non uscirebbe da nessuna esportazione.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/teleconsys-organizza-la-prima-talent-scouting-day-aziendale/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Notizia del vecchio sito ancora nota a Google: 301 all'elenco news (o all'articolo equivalente, se esiste).",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/category/magazine/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/",
+   "note": "Archivio categoria o sua paginazione.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/consulenza/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/consulting/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/governance/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/certifications/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2026/01/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/our-vision/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/our-company/",
+   "note": "Pagina del vecchio sito, già persa.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/author/ginevra/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Archivio autore: coperto dalla regola generica /author/*.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/author/maria/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Archivio autore: coperto dalla regola generica /author/*.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/staff/giulia-ronga/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Vecchia scheda personale ora rediretta a una foto: da chiudere.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/sharing-news/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/next-generation-data-center-per-un-ospedale-pediatrico/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/case-studies/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/vulnerability-assessment-una-guide-essenziale/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/vulnerability-assessment-una-guida-essenziale/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2025/02/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/category/insights/page/2/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Paginazione archivio categoria.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2025/06/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/category/insights/page/5/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Paginazione archivio categoria.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2025/11/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/category/insights/page/4/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Paginazione archivio categoria.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2025/05/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2024/06/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/category/insights/page/3/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Paginazione archivio categoria.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/category/insights/magazine/page/2/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/",
+   "note": "Archivio categoria o sua paginazione.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/author/maria/page/2/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Archivio autore: coperto dalla regola generica /author/*.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2026/06/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2024/07/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2024/09/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/staff/luigi-scognamiglio/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto del vecchio tema (schede staff, testimonianze, portfolio).",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2024/08/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/category/insights/magazine/page/3/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/",
+   "note": "Archivio categoria o sua paginazione.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/renewable-energy-for-business/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/case-studies/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/next-generation-network-per-luxury-retail/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/case-studies/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/gallery/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto demo del tema.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/author/maria/page/4/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Archivio autore: coperto dalla regola generica /author/*.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/adeguare-le-mie-soluzioni-di-cybersecurity-al-framework-nazionale/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/cybersecurity/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/piano-nazionale-ripresa-resilienza/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/funded-projects/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2026/08/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/wp-content/uploads/newsletter/2021/TN_01_02.pdf",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/newsletter/",
+   "note": "Vecchio numero della newsletter, già cancellato da WordPress: 301 alla pagina di iscrizione.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/author/maria/page/5/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Archivio autore: coperto dalla regola generica /author/*.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/zeus-app/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/zeus/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/webcasting-casting-televisivi/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/case-studies/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/wp-content/uploads/newsletter/2022/TN_02_05.pdf",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/newsletter/",
+   "note": "Vecchio numero della newsletter, già cancellato da WordPress: 301 alla pagina di iscrizione.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/wp-content/uploads/2023/05/Certificato-ISO-56002_TELECONSYS-S.P.A-REV1-ITA.pdf",
+   "decisione": "Da valutare",
+   "destinazione": "",
+   "note": "File caricato fuori dalla libreria media o versione precedente di un documento: verificare se è online e se è superato.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/wp-content/uploads/2023/07/TN_03_05.pdf",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/newsletter/",
+   "note": "Vecchio numero della newsletter, già cancellato da WordPress: 301 alla pagina di iscrizione.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/teleconsys-e-lopen-innovation-partnership-con-mare-fvg/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Notizia del vecchio sito ancora nota a Google: 301 all'elenco news (o all'articolo equivalente, se esiste).",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2026/03/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/portfolio/ascc/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto del vecchio tema (schede staff, testimonianze, portfolio).",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2026/07/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2026/05/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/teleconsys-aggiudicato-accordo-quadro-sicurezza-per-la-pa-centrale/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Notizia del vecchio sito ancora nota a Google: 301 all'elenco news (o all'articolo equivalente, se esiste).",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/author/michela/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Archivio autore: coperto dalla regola generica /author/*.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2021/07/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/author/maria-salerno/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Archivio autore: coperto dalla regola generica /author/*.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/staff/team-member-2/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto del vecchio tema (schede staff, testimonianze, portfolio).",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2026/04/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/competence-center-iota/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/open-innovation/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/ferc-takes-a-firm-stand-in-pge/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto demo del tema.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/wp-content/uploads/newsletter/2022/TN_02_10.pdf",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/newsletter/",
+   "note": "Vecchio numero della newsletter, già cancellato da WordPress: 301 alla pagina di iscrizione.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2023/07/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2024/10/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/category/magazine/page/4/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/",
+   "note": "Archivio categoria o sua paginazione.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/certificazioni",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/certifications/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/documenti-approvati-e-firmati-in-digitale-ecco-la-soluzione/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/tcsign-per-luniversita-di-tor-vergata/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2024/02/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/data-governance-per-la-grande-distribuzione/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/case-studies/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/teleconsys-entra-a-far-parte-del-gruppo-soci-di-clust-er/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Notizia del vecchio sito ancora nota a Google: 301 all'elenco news (o all'articolo equivalente, se esiste).",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/i-cinque-motivi-per-adottare-una-digital-collaboration-platform-2/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/i-cinque-motivi-per-adottare-una-digital-collaboration-platform/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2023/10/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/wp-content/uploads/2023/05/31000-ITA-Certificate-IT322373-1.pdf",
+   "decisione": "Da valutare",
+   "destinazione": "",
+   "note": "File caricato fuori dalla libreria media o versione precedente di un documento: verificare se è online e se è superato.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/without-image/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto demo del tema.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/wp-content/uploads/2025/01/TELECONSYS_27001.pdf",
+   "decisione": "Da valutare",
+   "destinazione": "",
+   "note": "File caricato fuori dalla libreria media o versione precedente di un documento: verificare se è online e se è superato.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/blog/page/6/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Paginazione della pagina demo /blog/.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2024/04/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/wp-content/uploads/2023/12/SCPG-23-47_certificato_rev.00_231201.pdf",
+   "decisione": "Da valutare",
+   "destinazione": "",
+   "note": "File caricato fuori dalla libreria media o versione precedente di un documento: verificare se è online e se è superato.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/secure-innovation-summit-",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/secure-innovation-summit-2025/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/punti-organico-per-luniversita-di-tor-vergata/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/case-studies/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/insights/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/author/giordano-pescetelli/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Archivio autore: coperto dalla regola generica /author/*.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2022/11/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/teleconsys-firma-accordo-con-universita-della-tuscia/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Notizia del vecchio sito ancora nota a Google: 301 all'elenco news (o all'articolo equivalente, se esiste).",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2023/05/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2023/12/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/testimonial/sarah-doe/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto del vecchio tema (schede staff, testimonianze, portfolio).",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/magazine/?_page=2",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/zeus/Brochure_ZEUS_singole_pagine.pdf",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/wp-content/uploads/2026/09/Brochure_Zeus_8pag.pdf",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/author/admin/page/6/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Archivio autore: coperto dalla regola generica /author/*.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/category/insights/magazine/page/4/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/magazine/",
+   "note": "Archivio categoria o sua paginazione.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/blog/page/3/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Paginazione della pagina demo /blog/.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2023/06/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/artskills-un-progetto-europeo-per-lo-sviluppo-digitali/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/artskills-un-progetto-europeo-per-lo-sviluppo-di-competenze-digitali/",
+   "note": "URL del vecchio sito o variante errata ancora noto a Google: 301 alla pagina più vicina.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/author/maria/page/1/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Archivio autore: coperto dalla regola generica /author/*.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2024/03/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/blog/page/5/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Paginazione della pagina demo /blog/.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/staff_entries/gestione/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto del vecchio tema (schede staff, testimonianze, portfolio).",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2022/10/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/blog/page/4/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Paginazione della pagina demo /blog/.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/teleconsys-partner-ufficiale-di-vre21-festival/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Notizia del vecchio sito ancora nota a Google: 301 all'elenco news (o all'articolo equivalente, se esiste).",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/wp-content/uploads/newsletter/2021/TN_01_03.pdf",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/newsletter/",
+   "note": "Vecchio numero della newsletter, già cancellato da WordPress: 301 alla pagina di iscrizione.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/teleconsys-partecipa-al-sapienza-career-days/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Notizia del vecchio sito ancora nota a Google: 301 all'elenco news (o all'articolo equivalente, se esiste).",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/tag/nature/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto demo del tema.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/author/valeria/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Archivio autore: coperto dalla regola generica /author/*.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/2021/04/",
+   "decisione": "Accorpare (301)",
+   "destinazione": "/news/",
+   "note": "Archivio mensile: coperto dalla regola generica.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "/staff/massimiliano-righi/",
+   "decisione": "Eliminare (410)",
+   "destinazione": "",
+   "note": "Contenuto del vecchio tema (schede staff, testimonianze, portfolio).",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "https://content.teleconsys.it/ (landing HubSpot, 7 URL)",
+   "decisione": "Da valutare",
+   "destinazione": "",
+   "note": "Landing page e white paper su HubSpot. Con il passaggio da HubSpot a Mautic spariranno: decidere quali ricreare sul nuovo sito e fare i 301.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "https://support.teleconsys.it/",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Portale di supporto clienti: fuori dalla migrazione, non toccare.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "https://t-rack.teleconsys.it/",
+   "decisione": "Da valutare",
+   "destinazione": "",
+   "note": "Sottodominio prodotto T-Rack.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "https://cygo.teleconsys.it/",
+   "decisione": "Da valutare",
+   "destinazione": "",
+   "note": "Sito della vecchia BU CyGo: stessa decisione degli altri sottodomini delle BU.",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "https://infobox.teleconsys.it/",
+   "decisione": "Da valutare",
+   "destinazione": "",
+   "note": "",
+   "tipo": "URL storico"
+  },
+  {
+   "path": "https://teleconsys.it/ (senza www) e http://",
+   "decisione": "Tenere",
+   "destinazione": "",
+   "note": "Il dominio senza www e la versione http devono continuare a portare a https://www: verificarlo sul nuovo server. Google conosce anche teleconsys.it/cygo/, /seop/ e un PDF in /wp-content/uploads/certificazioni/.",
+   "tipo": "URL storico"
+  }
+ ]
+}

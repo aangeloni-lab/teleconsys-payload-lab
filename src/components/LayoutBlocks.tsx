@@ -1,0 +1,320 @@
+import Link from 'next/link'
+import React from 'react'
+
+import { Actions } from '@/components/ActionLink'
+import { BackgroundVideo } from '@/components/BackgroundVideo'
+import { CallToAction } from '@/components/blocks/CallToAction'
+import { RichContent } from '@/components/RichContent'
+import { Section } from '@/components/Section'
+import { contactHref, solutionLinks } from '@/lib/nav'
+import { mediaInfo, slugify } from '@/lib/strati-data'
+import type { Action, Surface } from '@/lib/types'
+import type { Page } from '@/payload-types'
+
+type LayoutBlock = NonNullable<Page['layout']>[number]
+type Crumb = { label: string; href?: string }
+
+function Img({ media, className, sizes }: { media: unknown; className?: string; sizes?: string }) {
+  const m = mediaInfo(media)
+  if (!m) return null
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img className={className} src={m.url} alt={m.alt} loading="lazy" sizes={sizes} />
+}
+
+const toActions = (a?: { label: string; href: string; priority?: string | null }[] | null): Action[] =>
+  (a ?? []).map((x) => ({ label: x.label, href: x.href, priority: (x.priority as Action['priority']) || 'primary' }))
+
+const isSolution = (path: string) => solutionLinks.some((l) => l.href === path && l.href !== '/consulting/')
+
+function HeroView({ block, crumbs, path, hasCapabilities }: { block: Extract<LayoutBlock, { blockType: 'hero' }>; crumbs: Crumb[]; path: string; hasCapabilities: boolean }) {
+  const solution = isSolution(path)
+  const actions = toActions(block.actions)
+  if (solution && !actions.length) {
+    actions.push({ label: 'Richiedi una consulenza', href: contactHref, priority: 'primary' })
+    if (hasCapabilities) actions.push({ label: 'Vedi le capacità', href: '#capacita', priority: 'secondary' })
+  }
+  const image = mediaInfo(block.image)
+  const video = mediaInfo(block.videoFile)
+  return (
+    <section className={`hero hero--${solution ? 'solution' : 'page'} surface-${solution ? 'deep' : 'base'}`} aria-labelledby="page-title">
+      <div className={`container hero__inner ${solution ? 'hero__inner--with-visual' : ''}`}>
+        <div className="hero__text">
+          <nav aria-label="Percorso" className="breadcrumbs">
+            <ol>
+              {crumbs.map((b, i) => (
+                <li key={b.label + i}>
+                  {b.href ? <Link href={b.href}>{b.label}</Link> : <span aria-current={i === crumbs.length - 1 ? 'page' : undefined}>{b.label}</span>}
+                </li>
+              ))}
+            </ol>
+          </nav>
+          {block.cue && <p className="hero__cue">{block.cue}</p>}
+          <h1 id="page-title" className="hero__title">{block.heading}</h1>
+          {block.intro && <p className="hero__intro">{block.intro}</p>}
+          <Actions actions={actions} />
+        </div>
+        {solution && (
+          <nav className="stack" aria-label="Aree di offerta">
+            <ul className="stack__list">
+              {solutionLinks
+                .filter((l) => l.href !== '/consulting/')
+                .map((item, i) => (
+                  <li key={item.href} className={`stack__plate ${item.href === path ? 'is-current' : ''}`} style={{ ['--i' as string]: i }}>
+                    <Link href={item.href} aria-current={item.href === path ? 'page' : undefined}>{item.label}</Link>
+                  </li>
+                ))}
+            </ul>
+          </nav>
+        )}
+      </div>
+      {video && (
+        <div className="container">
+          <BackgroundVideo className="bgvideo--page" src={video.url} poster={image?.url} />
+        </div>
+      )}
+      {image && !video && !solution && (
+        <div className="container">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="lab-hero__img" src={image.url} alt={image.alt} />
+        </div>
+      )}
+    </section>
+  )
+}
+
+function Head({ id, cue, heading }: { id: string; cue?: string | null; heading?: string | null }) {
+  return (
+    <div className="lab-head">
+      {cue && <p className="lab-cue">{cue}</p>}
+      {heading ? (
+        <h2 id={`${id}-title`} className="lab-head__title">{heading}</h2>
+      ) : (
+        <h2 id={`${id}-title`} className="visually-hidden">{cue || 'Contenuto'}</h2>
+      )}
+    </div>
+  )
+}
+
+function SectionView({ block, id, surface }: { block: Extract<LayoutBlock, { blockType: 'section' }>; id: string; surface: Surface }) {
+  const side = block.aside || block.image
+  return (
+    <Section id={id} surface={surface} className="lab-section">
+      <div className={`lab-text ${side ? 'lab-text--aside' : ''} ${!block.heading && !block.cue ? 'lab-text--plain' : ''}`}>
+        <Head id={id} cue={block.cue} heading={block.heading} />
+        {block.body && (
+          <div className="lab-text__body article-body">
+            <RichContent data={block.body} />
+          </div>
+        )}
+        {!!block.actions?.length && (
+          <div className="lab-text__actions">
+            <Actions actions={toActions(block.actions)} />
+          </div>
+        )}
+        {block.aside && (
+          <aside className="lab-text__aside article-body">
+            <RichContent data={block.aside} />
+          </aside>
+        )}
+        {!block.aside && block.image && (
+          <div className="lab-text__aside">
+            <Img media={block.image} className="lab-img" />
+          </div>
+        )}
+      </div>
+    </Section>
+  )
+}
+
+function FeaturesView({ block, id, surface }: { block: Extract<LayoutBlock, { blockType: 'features' }>; id: string; surface: Surface }) {
+  return (
+    <Section id={id} surface={surface} className="lab-features">
+      {block.heading ? (
+        <div className="section-head">
+          <div className="lab-head">
+            {block.cue && <p className="lab-cue">{block.cue}</p>}
+            <h2 id={`${id}-title`} className="section-head__title">{block.heading}</h2>
+          </div>
+        </div>
+      ) : (
+        <h2 id={`${id}-title`} className="visually-hidden">{block.items?.[0]?.heading || 'Approfondimenti'}</h2>
+      )}
+      <div className="lab-features__list">
+        {block.items?.map((it, i) => (
+          <article key={it.id ?? i} className={`lab-feature ${i % 2 ? 'lab-feature--flip' : ''}`}>
+            <div className="lab-feature__media">
+              <Img media={it.image} className="lab-img lab-img--cover" />
+            </div>
+            <div className="lab-feature__text article-body">
+              {it.cue && <p className="lab-cue">{it.cue}</p>}
+              {it.heading && <h3 className="lab-feature__title">{it.href ? <Link href={it.href}>{it.heading}</Link> : it.heading}</h3>}
+              <RichContent data={it.body} />
+              {it.href && (
+                <Link className="lab-more" href={it.href}>
+                  Approfondisci
+                </Link>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
+    </Section>
+  )
+}
+
+function CardsView({ block, id, surface }: { block: Extract<LayoutBlock, { blockType: 'cards' }>; id: string; surface: Surface }) {
+  const items = block.items ?? []
+  const head = (
+    <div className="section-head">
+      <div className="lab-head">
+        {block.cue && <p className="lab-cue">{block.cue}</p>}
+        <h2 id={`${id}-title`} className={block.heading || block.variant === 'capabilities' ? 'section-head__title' : 'visually-hidden'}>
+          {block.heading || (block.variant === 'capabilities' ? 'Soluzioni e servizi' : block.cue || 'Schede')}
+        </h2>
+      </div>
+      {block.intro && <p className="section-head__intro">{block.intro}</p>}
+    </div>
+  )
+  const title = (t?: string | null, href?: string | null) => (href ? <Link href={href}>{t}</Link> : t)
+
+  if (block.variant === 'capabilities') {
+    return (
+      <Section id={id} surface={surface} className="section--capabilityIndex">
+        {head}
+        <ol className="capabilities">
+          {items.map((c, i) => (
+            <li key={c.id ?? i} className={`capability ${c.href ? 'capability--link' : ''}`}>
+              <span className="capability__num" aria-hidden="true">{c.position || String(i + 1).padStart(2, '0')}</span>
+              <h3 className="capability__title">{title(c.title, c.href)}</h3>
+              {c.body ? <p className="capability__note lab-capability__body">{c.body}</p> : c.href ? <span className="capability__note lab-capability__go" aria-hidden="true">Approfondisci</span> : <span />}
+            </li>
+          ))}
+        </ol>
+      </Section>
+    )
+  }
+
+  if (block.variant === 'people') {
+    return (
+      <Section id={id} surface={surface} className="lab-people-section">
+        {head}
+        <ul className="lab-people">
+          {items.map((c, i) => (
+            <li key={c.id ?? i} className="lab-person">
+              <Img media={c.image} className="lab-person__img" />
+              {c.position && <p className="lab-cue">{c.position}</p>}
+              <h3 className="lab-person__name">{c.title}</h3>
+              {c.body && <p className="lab-person__bio">{c.body}</p>}
+            </li>
+          ))}
+        </ul>
+      </Section>
+    )
+  }
+
+  return (
+    <Section id={id} surface={surface} className={`lab-cards-section lab-cards-section--${block.variant}`}>
+      {head}
+      <ul className={`lab-cards lab-cards--${block.variant} lab-cards--n${Math.min(items.length, 6)}`}>
+        {items.map((c, i) => (
+          <li key={c.id ?? i} className="lab-card">
+            {block.variant === 'media' && <Img media={c.image} className="lab-card__img" />}
+            {c.position && <p className="lab-card__position">{c.position}</p>}
+            {c.title && <h3 className="lab-card__title">{title(c.title, c.href)}</h3>}
+            {c.body && (
+              <div className="lab-card__body">
+                {c.body.split(/\n\n+/).map((p, k) => (
+                  <p key={k}>{p}</p>
+                ))}
+              </div>
+            )}
+          </li>
+        ))}
+      </ul>
+    </Section>
+  )
+}
+
+function GalleryView({ block, id, surface }: { block: Extract<LayoutBlock, { blockType: 'gallery' }>; id: string; surface: Surface }) {
+  const imgs = block.images ?? []
+  return (
+    <section id={id} className={`section section--tight surface-${surface} lab-gallery-section`} aria-label={block.heading || 'Immagini'}>
+      <div className="container">
+        {block.heading && (
+          <div className="section-head">
+            <div className="lab-head">
+              {block.cue && <p className="lab-cue">{block.cue}</p>}
+              <h2 className="section-head__title">{block.heading}</h2>
+            </div>
+          </div>
+        )}
+        <div className={`lab-gallery lab-gallery--${Math.min(imgs.length, 3)}`}>
+          {imgs.map((g, i) => (
+            <Img key={g.id ?? i} media={g.image} className="lab-img lab-img--cover" />
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+export function LayoutBlocks({ page, crumbs }: { page: Page; crumbs: Crumb[] }) {
+  const blocks = page.layout ?? []
+  const path = page.path || '/'
+  const hasCapabilities = blocks.some((b) => b.blockType === 'cards' && b.variant === 'capabilities')
+  const usedIds = new Set<string>()
+  const idFor = (b: LayoutBlock, i: number) => {
+    let base =
+      b.blockType === 'cards' && b.variant === 'capabilities' && !usedIds.has('capacita')
+        ? 'capacita'
+        : slugify(('heading' in b && b.heading) || ('cue' in b && b.cue) || `${b.blockType}-${i}`) || `blocco-${i}`
+    while (usedIds.has(base)) base += '-' + i
+    usedIds.add(base)
+    return base
+  }
+  // ritmo delle superfici: le schede su fondo rialzato, il resto su fondo base, senza due fondi rialzati di fila
+  let prev: Surface = 'base'
+  const surfaceFor = (b: LayoutBlock): Surface => {
+    const s: Surface = b.blockType === 'cards' && prev !== 'raised' ? 'raised' : prev === 'raised' ? 'base' : b.blockType === 'gallery' ? prev : 'base'
+    prev = s
+    return s
+  }
+
+  const out: React.ReactNode[] = []
+  if (blocks[0]?.blockType !== 'hero') {
+    out.push(
+      <HeroView
+        key="hero"
+        block={{ blockType: 'hero', heading: page.title } as any}
+        crumbs={crumbs}
+        path={path}
+        hasCapabilities={hasCapabilities}
+      />,
+    )
+  }
+  blocks.forEach((b, i) => {
+    const key = b.id ?? String(i)
+    if (b.blockType === 'hero') {
+      out.push(<HeroView key={key} block={b} crumbs={crumbs} path={path} hasCapabilities={hasCapabilities} />)
+      prev = isSolution(path) ? 'deep' as Surface : 'base'
+      return
+    }
+    if (b.blockType === 'cta') {
+      out.push(
+        <CallToAction
+          key={key}
+          block={{ id: idFor(b, i), blockType: 'cta', variant: 'closing', surface: 'deep', heading: b.heading, body: b.body || undefined, actions: toActions(b.actions) }}
+        />,
+      )
+      prev = 'deep'
+      return
+    }
+    const id = idFor(b, i)
+    const surface = surfaceFor(b)
+    if (b.blockType === 'section') out.push(<SectionView key={key} block={b} id={id} surface={surface} />)
+    if (b.blockType === 'features') out.push(<FeaturesView key={key} block={b} id={id} surface={surface} />)
+    if (b.blockType === 'cards') out.push(<CardsView key={key} block={b} id={id} surface={surface} />)
+    if (b.blockType === 'gallery') out.push(<GalleryView key={key} block={b} id={id} surface={surface} />)
+  })
+  return <>{out}</>
+}

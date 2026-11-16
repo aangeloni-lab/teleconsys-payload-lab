@@ -1,0 +1,212 @@
+'use client';
+
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { useEffect, useRef, useState, type FocusEvent } from 'react';
+import { contactHref, primaryNav, type NavSection } from '@/lib/nav';
+
+/*
+ * Desktop: disclosure pattern (button + aria-expanded + panel), not ARIA menu roles.
+ * Mobile: native <dialog> opened with showModal(): focus containment and Escape come from the platform.
+ */
+
+function pathOf(href: string) {
+  return href.split(/[?#]/)[0] || '/';
+}
+
+function sectionIsActive(section: NavSection, pathname: string) {
+  return section.groups.some((g) =>
+    g.links.some((l) => {
+      const p = pathOf(l.href);
+      return p !== '/' && (pathname === p || pathname.startsWith(`${p}/`));
+    }),
+  );
+}
+
+export function SiteNav() {
+  const pathname = usePathname();
+  const [openId, setOpenId] = useState<string | null>(null);
+  const [mobileSection, setMobileSection] = useState<string | null>(null);
+  const desktopRef = useRef<HTMLDivElement>(null);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const toggleRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    setOpenId(null);
+    if (dialogRef.current?.open) dialogRef.current.close();
+  }, [pathname]);
+
+  useEffect(() => {
+    if (!openId) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      const trigger = document.getElementById(`nav-trigger-${openId}`);
+      setOpenId(null);
+      trigger?.focus();
+    };
+    const onPointer = (e: PointerEvent) => {
+      if (desktopRef.current && !desktopRef.current.contains(e.target as Node)) setOpenId(null);
+    };
+    document.addEventListener('keydown', onKey);
+    document.addEventListener('pointerdown', onPointer);
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      document.removeEventListener('pointerdown', onPointer);
+    };
+  }, [openId]);
+
+  const onDesktopBlur = (e: FocusEvent<HTMLDivElement>) => {
+    if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setOpenId(null);
+  };
+
+  const closeMobile = () => dialogRef.current?.close();
+
+  return (
+    <>
+      <div className="nav-desktop" ref={desktopRef} onBlur={onDesktopBlur}>
+        <nav aria-label="Principale">
+          <ul className="nav-desktop__list">
+            {primaryNav.map((section) => {
+              const open = openId === section.id;
+              return (
+                <li key={section.id}>
+                  <button
+                    id={`nav-trigger-${section.id}`}
+                    type="button"
+                    className={`nav-trigger ${sectionIsActive(section, pathname) ? 'is-active' : ''}`}
+                    aria-expanded={open}
+                    aria-controls={`mega-${section.id}`}
+                    onClick={() => setOpenId(open ? null : section.id)}
+                  >
+                    {section.label}
+                    <span className="chevron" aria-hidden="true" />
+                  </button>
+                  <div id={`mega-${section.id}`} className="mega" hidden={!open}>
+                    <div className="container mega__inner">
+                      <div className="mega__overview">
+                        <p className="mega__section">{section.label}</p>
+                        <Link href={section.overview.href} className="mega__overview-link">
+                          {section.overview.label}
+                        </Link>
+                      </div>
+                      <div className="mega__groups">
+                        {section.groups.map((g) => (
+                          <div key={g.label} className={`mega__group ${g.links.length > 6 ? 'mega__group--wide' : ''}`}>
+                            <h2 className="mega__group-label">{g.label}</h2>
+                            <ul>
+                              {g.links.map((l) => (
+                                <li key={l.href}>
+                                  <Link href={l.href} aria-current={pathname === pathOf(l.href) && !l.href.includes('?') ? 'page' : undefined}>
+                                    {l.label}
+                                  </Link>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </nav>
+      </div>
+
+      <div className="header-actions">
+        <Link href={contactHref} className="btn btn--primary btn--header">
+          Contatti
+        </Link>
+        <button
+          ref={toggleRef}
+          type="button"
+          className="nav-toggle"
+          aria-haspopup="dialog"
+          onClick={() => dialogRef.current?.showModal()}
+        >
+          <span className="nav-toggle__bars" aria-hidden="true" />
+          Menu
+        </button>
+      </div>
+
+      <dialog
+        ref={dialogRef}
+        className="mobile-nav surface-deep"
+        aria-labelledby="mobile-nav-title"
+        onClose={() => toggleRef.current?.focus()}
+      >
+        <div className="mobile-nav__top">
+          <p id="mobile-nav-title" className="mobile-nav__title">
+            Menu
+          </p>
+          <button type="button" className="mobile-nav__close" onClick={closeMobile}>
+            Chiudi
+          </button>
+        </div>
+        <nav aria-label="Principale" className="mobile-nav__body">
+          <ul className="mobile-nav__sections">
+            {primaryNav.map((section) => {
+              const open = mobileSection === section.id;
+              return (
+                <li key={section.id} className="mobile-nav__section">
+                  <button
+                    type="button"
+                    className="mobile-nav__trigger"
+                    aria-expanded={open}
+                    aria-controls={`m-${section.id}`}
+                    onClick={() => setMobileSection(open ? null : section.id)}
+                  >
+                    {section.label}
+                    <span className="chevron" aria-hidden="true" />
+                  </button>
+                  <div id={`m-${section.id}`} className="mobile-nav__panel" hidden={!open}>
+                    <Link href={section.overview.href} className="mobile-nav__overview" onClick={closeMobile}>
+                      {section.overview.label}
+                    </Link>
+                    {section.groups.map((g) =>
+                      g.collapsibleOnMobile ? (
+                        <details key={g.label} className="mobile-nav__details">
+                          <summary>{g.label}</summary>
+                          <ul>
+                            {g.links.map((l) => (
+                              <li key={l.href}>
+                                <Link href={l.href} onClick={closeMobile}>
+                                  {l.label}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </details>
+                      ) : (
+                        <div key={g.label} className="mobile-nav__group">
+                          <p className="mobile-nav__group-label">{g.label}</p>
+                          <ul>
+                            {g.links
+                              .filter((l) => l.href !== section.overview.href)
+                              .map((l) => (
+                                <li key={l.href}>
+                                  <Link href={l.href} onClick={closeMobile}>
+                                    {l.label}
+                                  </Link>
+                                </li>
+                              ))}
+                          </ul>
+                        </div>
+                      ),
+                    )}
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </nav>
+        <div className="mobile-nav__footer">
+          <Link href={contactHref} className="btn btn--primary btn--block" onClick={closeMobile}>
+            Richiedi una consulenza
+          </Link>
+        </div>
+      </dialog>
+    </>
+  );
+}
