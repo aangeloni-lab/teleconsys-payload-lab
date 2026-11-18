@@ -418,3 +418,20 @@
   .hero__scrim { background: rgba(14, 36, 64, 0.78); }
   .hero--overlay { min-height: 0; }
 }
+
+/* Form HubSpot incorporati (consulenza, newsletter, candidatura) */
+.hsform { max-width: 44rem; }
+.hsform .hs-form fieldset { max-width: none; }
+.hsform .hs-form-field { margin-bottom: var(--space-4); }
+.hsform .hs-form-field > label { display: block; font-weight: 500; margin-bottom: var(--space-2); }
+.hsform input[type='text'], .hsform input[type='email'], .hsform input[type='tel'], .hsform select, .hsform textarea {
+  width: 100% !important; font: inherit; padding: var(--space-3); border: 1px solid #c8ccd2; border-radius: var(--radius-control); background: #fff;
+}
+.hsform textarea { min-height: 8rem; }
+.hsform .hs-error-msgs { list-style: none; padding: 0; margin: var(--space-1) 0 0; color: #b20000; font-size: 0.875rem; }
+.hsform .legal-consent-container { font-size: 0.875rem; color: #5b6470; }
+.hsform .legal-consent-container .hs-form-booleancheckbox-display { display: flex; gap: var(--space-2); align-items: flex-start; }
+.hsform .hs-button { font: inherit; font-weight: 600; background: var(--accent); color: #fff; border: 0; border-radius: var(--radius-control); padding: var(--space-3) var(--space-6); cursor: pointer; }
+.hsform .hs-button:hover { filter: brightness(0.95); }
+.hsform__filenote { font-size: 0.8125rem; color: #5b6470; margin: var(--space-1) 0 0; }
+.hsform__filenote--error { color: #b20000; }

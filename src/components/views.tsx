@@ -2,6 +2,8 @@ import Link from 'next/link'
 import React from 'react'
 
 import { Hero } from '@/components/blocks/Hero'
+import { HubspotForm } from '@/components/HubspotForm'
+import { Section, SectionHead } from '@/components/Section'
 import { EntryCard } from '@/components/blocks/ContentList'
 import { LayoutBlocks } from '@/components/LayoutBlocks'
 import { RichContent } from '@/components/RichContent'
@@ -157,6 +159,17 @@ export function ListingView({ page, posts, kind, video }: { page: Page; posts: P
   )
 }
 
+function PageForm({ page }: { page: Page }) {
+  const f = page.hubspotForm
+  if (!f?.formId) return null
+  return (
+    <Section id="modulo" surface="raised" className="section--form">
+      <SectionHead id="modulo" heading={f.heading || 'Compila il modulo'} intro={f.intro || undefined} hidden={!f.heading} />
+      <HubspotForm formId={f.formId} />
+    </Section>
+  )
+}
+
 // Pagine generiche: blocchi Strati ricavati da Flatsome; se mancano, il contenuto migrato in una colonna.
 export function PageView({ page, crumbs }: { page: Page; crumbs: Crumb[] }) {
   if (page.layout?.length) {
@@ -168,6 +181,7 @@ export function PageView({ page, crumbs }: { page: Page; crumbs: Crumb[] }) {
           </div>
         )}
         <LayoutBlocks page={page} crumbs={[{ label: 'Home', href: '/' }, ...crumbs]} />
+        <PageForm page={page} />
       </>
     )
   }
@@ -191,6 +205,7 @@ export function PageView({ page, crumbs }: { page: Page; crumbs: Crumb[] }) {
           </div>
         </div>
       </section>
+      <PageForm page={page} />
     </>
   )
 }

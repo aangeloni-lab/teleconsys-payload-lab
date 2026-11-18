@@ -54,6 +54,26 @@ export const Pages: CollectionConfig = {
       label: 'Contenuto originale (WordPress)',
       admin: { description: 'Testo migrato così com\'era, usato solo se l\'impaginazione è vuota.' },
     },
+    {
+      name: 'hubspotForm',
+      type: 'group',
+      label: 'Modulo HubSpot',
+      admin: { description: 'Form HubSpot mostrato in fondo alla pagina. Campi, consensi e notifiche si modificano in HubSpot.' },
+      fields: [
+        {
+          name: 'formId',
+          type: 'select',
+          label: 'Modulo',
+          options: [
+            { label: 'Richiesta di consulenza', value: '8daa82c7-cd9a-44a7-9aa9-037409e86734' },
+            { label: 'Iscrizione Teleconsys NOW', value: '3d199733-5963-466e-aa72-bdb766eb2017' },
+            { label: 'Candidatura', value: '7fcd17e9-751e-4ca5-90ed-2d96aa5d8d47' },
+          ],
+        },
+        { name: 'heading', type: 'text', label: 'Titolo sopra il modulo' },
+        { name: 'intro', type: 'textarea', label: 'Testo sopra il modulo' },
+      ],
+    },
     { name: 'publishedAt', type: 'date', label: 'Pubblicata il', admin: { position: 'sidebar' } },
     { name: 'wpId', type: 'number', index: true, label: 'ID WordPress', admin: { position: 'sidebar', readOnly: true } },
     {

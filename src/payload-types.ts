@@ -334,6 +334,20 @@ export interface Page {
     };
     [k: string]: unknown;
   } | null;
+  /**
+   * Form HubSpot mostrato in fondo alla pagina. Campi, consensi e notifiche si modificano in HubSpot.
+   */
+  hubspotForm?: {
+    formId?:
+      | (
+          | '8daa82c7-cd9a-44a7-9aa9-037409e86734'
+          | '3d199733-5963-466e-aa72-bdb766eb2017'
+          | '7fcd17e9-751e-4ca5-90ed-2d96aa5d8d47'
+        )
+      | null;
+    heading?: string | null;
+    intro?: string | null;
+  };
   publishedAt?: string | null;
   wpId?: number | null;
   /**
@@ -708,6 +722,13 @@ export interface PagesSelect<T extends boolean = true> {
             };
       };
   content?: T;
+  hubspotForm?:
+    | T
+    | {
+        formId?: T;
+        heading?: T;
+        intro?: T;
+      };
   publishedAt?: T;
   wpId?: T;
   migrationNotes?: T;
