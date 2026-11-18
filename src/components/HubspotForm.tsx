@@ -40,12 +40,13 @@ function loadScript() {
   return loading
 }
 
-function guardFiles(root: HTMLElement) {
+function guardFiles(root: HTMLElement | Document) {
+  const doc = root instanceof Document ? root : root.ownerDocument
   root.querySelectorAll<HTMLInputElement>('input[type="file"]').forEach((input) => {
     if (input.dataset.guarded) return
     input.dataset.guarded = '1'
     input.accept = ALLOWED.join(',')
-    const note = document.createElement('p')
+    const note = doc.createElement('p')
     note.className = 'hsform__filenote'
     note.textContent = 'Formati accettati: PDF, DOC, DOCX. Dimensione massima 5 MB.'
     input.insertAdjacentElement('afterend', note)
@@ -87,9 +88,23 @@ export function HubspotForm({ formId }: { formId: string }) {
           onFormReady: () => {
             const el = document.getElementById(id)
             if (!el) return
-            guardFiles(el)
+            // HubSpot può disegnare il form direttamente nella pagina o in un iframe della stessa origine
+            const roots = (): (HTMLElement | Document)[] => [
+              el,
+              ...Array.from(el.querySelectorAll('iframe'))
+                .map((f) => {
+                  try {
+                    return f.contentDocument
+                  } catch {
+                    return null
+                  }
+                })
+                .filter((d): d is Document => !!d),
+            ]
+            const run = () => roots().forEach(guardFiles)
+            run()
             // il form può aggiungere campi dopo il caricamento (campi dipendenti)
-            new MutationObserver(() => guardFiles(el)).observe(el, { childList: true, subtree: true })
+            roots().forEach((r) => new MutationObserver(run).observe(r instanceof Document ? r.documentElement : r, { childList: true, subtree: true }))
           },
         })
       })
