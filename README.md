@@ -85,6 +85,11 @@ All'avvio di ogni nuova versione, `npm run start:online` fa una copia del databa
 `/backup` le elenca e permette di scaricarle o di farne una al momento. Pagine e articoli hanno lo storico delle
 versioni in admin (scheda Versioni, fino a 50 per documento), con confronto e ripristino.
 
+Copia completa a fine sessione: `/backup?completa=1` (pulsante "Scarica copia completa" su `/backup`) scarica un
+archivio `.tar` con il database e tutti i file caricati (`/data/media`), costruito mentre si scarica. Le copie si
+tengono sul Mac nella cartella "Backup sito Teleconsys" della Scrivania, sincronizzata con iCloud; si tengono le
+ultime dieci.
+
 Da quando il sito è online, il database buono è quello su Railway: i contenuti si modificano dall'admin online, e
 `npm run migrate` / `npm run layout` in locale non toccano il sito online.
 

@@ -15,7 +15,7 @@ export function backupDir() {
   return process.env.BACKUP_DIR || path.join(path.dirname(path.resolve(db || './data/payload.db')), 'backups')
 }
 
-export async function backupNow(kind: 'avvio' | 'giornaliero' | 'manuale') {
+export async function backupNow(kind: 'avvio' | 'giornaliero' | 'manuale' | 'completa') {
   const dbUrl = process.env.DATABASE_URL
   if (!dbUrl?.startsWith('file:')) return null
   const dir = backupDir()
