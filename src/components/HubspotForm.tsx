@@ -41,15 +41,16 @@ function loadScript() {
 }
 
 function guardFiles(root: HTMLElement | Document) {
-  const doc = root instanceof Document ? root : root.ownerDocument
+  // nodeType 9 = documento; instanceof non funziona tra pagina e iframe (contesti diversi)
+  const doc = root.nodeType === 9 ? (root as Document) : (root as HTMLElement).ownerDocument
   root.querySelectorAll<HTMLInputElement>('input[type="file"]').forEach((input) => {
     if (input.dataset.guarded) return
-    input.dataset.guarded = '1'
     input.accept = ALLOWED.join(',')
     const note = doc.createElement('p')
     note.className = 'hsform__filenote'
     note.textContent = 'Formati accettati: PDF, DOC, DOCX. Dimensione massima 5 MB.'
     input.insertAdjacentElement('afterend', note)
+    input.dataset.guarded = '1'
     input.addEventListener('change', () => {
       const file = input.files?.[0]
       let error = ''
@@ -104,7 +105,7 @@ export function HubspotForm({ formId }: { formId: string }) {
             const run = () => roots().forEach(guardFiles)
             run()
             // il form può aggiungere campi dopo il caricamento (campi dipendenti)
-            roots().forEach((r) => new MutationObserver(run).observe(r instanceof Document ? r.documentElement : r, { childList: true, subtree: true }))
+            roots().forEach((r) => new MutationObserver(run).observe(r.nodeType === 9 ? (r as Document).documentElement : r, { childList: true, subtree: true }))
           },
         })
       })
