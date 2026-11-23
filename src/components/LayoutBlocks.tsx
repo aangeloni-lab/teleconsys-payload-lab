@@ -31,7 +31,7 @@ function HeroView({ block, crumbs, path, hasCapabilities }: { block: Extract<Lay
   const actions = toActions(block.actions)
   if (solution && !actions.length) {
     actions.push({ label: 'Richiedi una consulenza', href: contactHref, priority: 'primary' })
-    if (hasCapabilities) actions.push({ label: 'Vedi le capacità', href: '#capacita', priority: 'secondary' })
+    if (hasCapabilities) actions.push({ label: 'Esplora soluzioni e servizi', href: '#capacita', priority: 'secondary' })
   }
   const image = mediaInfo(block.image)
   const video = mediaInfo(block.videoFile)
@@ -104,7 +104,7 @@ function SectionView({ block, id, surface }: { block: Extract<LayoutBlock, { blo
         <Head id={id} cue={block.cue} heading={block.heading} />
         {block.body && (
           <div className="lab-text__body article-body">
-            <RichContent data={block.body} />
+            <RichContent data={block.body} faq />
           </div>
         )}
         {!!block.actions?.length && (
@@ -249,7 +249,7 @@ function GalleryView({ block, id, surface }: { block: Extract<LayoutBlock, { blo
             </div>
           </div>
         )}
-        <div className={`lab-gallery lab-gallery--${Math.min(imgs.length, 3)}`}>
+        <div className={`lab-gallery lab-gallery--${imgs.length === 4 ? 2 : Math.min(imgs.length, 3)}`}>
           {imgs.map((g, i) => (
             <Img key={g.id ?? i} media={g.image} className="lab-img lab-img--cover" />
           ))}
@@ -259,7 +259,7 @@ function GalleryView({ block, id, surface }: { block: Extract<LayoutBlock, { blo
   )
 }
 
-export function LayoutBlocks({ page, crumbs }: { page: Page; crumbs: Crumb[] }) {
+export function LayoutBlocks({ page, crumbs, form }: { page: Page; crumbs: Crumb[]; form?: React.ReactNode }) {
   const blocks = page.layout ?? []
   const path = page.path || '/'
   const hasCapabilities = blocks.some((b) => b.blockType === 'cards' && b.variant === 'capabilities')
@@ -317,5 +317,12 @@ export function LayoutBlocks({ page, crumbs }: { page: Page; crumbs: Crumb[] }) 
     if (b.blockType === 'cards') out.push(<CardsView key={key} block={b} id={id} surface={surface} />)
     if (b.blockType === 'gallery') out.push(<GalleryView key={key} block={b} id={id} surface={surface} />)
   })
+  // il modulo HubSpot va prima dell'invito finale, non dopo
+  if (form) {
+    const last = blocks.length - 1
+    const closing = last >= 0 && blocks[last].blockType === 'cta'
+    if (closing) out.splice(out.length - 1, 0, <React.Fragment key="form">{form}</React.Fragment>)
+    else out.push(<React.Fragment key="form">{form}</React.Fragment>)
+  }
   return <>{out}</>
 }

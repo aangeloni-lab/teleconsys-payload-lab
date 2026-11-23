@@ -13,8 +13,9 @@ import type { Category, Page, Post } from '@/payload-types'
 
 type Crumb = { label: string; href?: string }
 
-function MigrationNote({ text }: { text?: string | null }) {
-  return text ? <p className="notice notice--lab">Nota di migrazione: {text}</p> : null
+// Le note di migrazione restano nell'admin (barra laterale) e non compaiono più sulle pagine.
+function MigrationNote(_: { text?: string | null }) {
+  return null
 }
 
 // Modello articolo Strati, con dati reali.
@@ -175,13 +176,7 @@ export function PageView({ page, crumbs }: { page: Page; crumbs: Crumb[] }) {
   if (page.layout?.length) {
     return (
       <>
-        {page.migrationNotes && (
-          <div className="container lab-note-bar">
-            <MigrationNote text={page.migrationNotes} />
-          </div>
-        )}
-        <LayoutBlocks page={page} crumbs={[{ label: 'Home', href: '/' }, ...crumbs]} />
-        <PageForm page={page} />
+        <LayoutBlocks page={page} crumbs={[{ label: 'Home', href: '/' }, ...crumbs]} form={<PageForm page={page} />} />
       </>
     )
   }

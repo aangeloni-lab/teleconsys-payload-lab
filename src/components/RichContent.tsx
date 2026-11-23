@@ -15,7 +15,91 @@ const converters: JSXConvertersFunction = ({ defaultConverters }) => ({
   },
 })
 
-export function RichContent({ data }: { data: any }) {
-  if (!data) return null
-  return <RichText data={data} converters={converters} className="rich" disableContainer={false} />
+type Node = { type: string; children?: Node[]; text?: string; [k: string]: unknown }
+
+const BULLET = /^\s*[•·▪●◦–]\s*/
+const plain = (n: Node) => (textOf(n as any) || '').replace(/\s+/g, ' ').trim()
+
+/**
+ * Su WordPress molti elenchi erano paragrafi che iniziano con "•": li trasformiamo in un vero elenco puntato,
+ * con la spaziatura delle liste e la semantica giusta per i lettori di schermo.
+ */
+function bulletsToList(children: Node[]): Node[] {
+  const out: Node[] = []
+  let run: Node[] = []
+  const flush = () => {
+    if (run.length >= 2) {
+      out.push({
+        type: 'list',
+        listType: 'bullet',
+        tag: 'ul',
+        start: 1,
+        direction: 'ltr',
+        format: '',
+        indent: 0,
+        version: 1,
+        children: run.map((p, i) => ({ ...p, type: 'listitem', value: i + 1, children: stripBullet(p.children ?? []) })),
+      })
+    } else out.push(...run)
+    run = []
+  }
+  for (const n of children) {
+    if (n.type === 'paragraph' && BULLET.test(plain(n))) run.push(n)
+    else {
+      flush()
+      out.push(n)
+    }
+  }
+  flush()
+  return out
+}
+
+function stripBullet(children: Node[]): Node[] {
+  const [first, ...rest] = children
+  if (first?.type === 'text' && typeof first.text === 'string') {
+    const text = first.text.replace(BULLET, '')
+    return text ? [{ ...first, text }, ...rest] : rest
+  }
+  return children
+}
+
+/**
+ * Domande frequenti scritte come paragrafi alternati (domanda che finisce con "?", poi la risposta):
+ * se tutto il testo segue questo schema, lo mostriamo come elenco a fisarmonica.
+ */
+function faqPairs(children: Node[]): { q: Node; a: Node[] }[] | null {
+  const nodes = children.filter((n) => plain(n))
+  const pairs: { q: Node; a: Node[] }[] = []
+  for (const n of nodes) {
+    const t = plain(n)
+    const isQ = n.type === 'paragraph' && t.endsWith('?') && t.length <= 200
+    if (isQ) pairs.push({ q: n, a: [] })
+    else if (pairs.length) pairs[pairs.length - 1].a.push(n)
+    else return null
+  }
+  if (pairs.length < 2 || pairs.some((p) => !p.a.length)) return null
+  return pairs
+}
+
+const wrap = (data: any, children: Node[]) => ({ ...data, root: { ...data.root, children } })
+
+export function RichContent({ data, faq = false }: { data: any; faq?: boolean }) {
+  if (!data?.root) return null
+  const children = bulletsToList(data.root.children ?? [])
+  const pairs = faq ? faqPairs(children) : null
+  if (pairs) {
+    return (
+      <div className="rich faq">
+        {pairs.map((p, i) => (
+          <details key={i} className="faq__item">
+            <summary className="faq__q">{plain(p.q)}</summary>
+            <div className="faq__a">
+              <RichText data={wrap(data, p.a)} converters={converters} disableContainer />
+            </div>
+          </details>
+        ))}
+      </div>
+    )
+  }
+  return <RichText data={wrap(data, children)} converters={converters} className="rich" disableContainer={false} />
 }

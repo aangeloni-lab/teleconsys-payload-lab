@@ -44,9 +44,11 @@ export function ContentList({ block }: { block: ContentListBlock }) {
               ))}
             </div>
           </div>
-          {block.footerAction && (
+          {(block.footerActions?.length || block.footerAction) && (
             <div className="section-foot">
-              <ActionLink action={block.footerAction} />
+              {(block.footerActions ?? [block.footerAction!]).map((a) => (
+                <ActionLink key={a.href} action={a} />
+              ))}
             </div>
           )}
         </>

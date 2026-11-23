@@ -111,6 +111,7 @@ export type ContentListBlock = BlockBase & {
   emptySlots?: { label: string; body: string }[];
   emptyState?: { heading: string; body: string; action?: Action };
   footerAction?: Action;
+  footerActions?: Action[];
 };
 
 /* Payload: CallToAction */

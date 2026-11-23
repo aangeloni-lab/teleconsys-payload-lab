@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { LogoLink } from './Logo';
-import { contactHref, primaryNav } from '@/lib/nav';
+import { legalLinks, offices, primaryNav, company } from '@/lib/nav';
 
 export function Footer() {
   return (
@@ -9,15 +9,7 @@ export function Footer() {
         <div className="site-footer__top">
           <div className="site-footer__brand">
             <LogoLink negative size={52} />
-            <p>Combiniamo innovazione e affidabilità per creare valore in ogni progetto.</p>
-            <div className="actions">
-              <Link href={contactHref} className="btn btn--primary">
-                Richiedi una consulenza
-              </Link>
-              <Link href="/newsletter/" className="btn btn--secondary">
-                Newsletter
-              </Link>
-            </div>
+            <p>Teleconsys S.p.A. Secure Innovation per la trasformazione digitale di imprese e istituzioni.</p>
           </div>
           <nav className="site-footer__nav" aria-label="Mappa del sito">
             {primaryNav.map((s) => (
@@ -37,20 +29,42 @@ export function Footer() {
             ))}
           </nav>
         </div>
+        <div className="site-footer__contacts" aria-label="Sedi e recapiti">
+          {offices.map((o) => (
+            <address key={o.label} className="site-footer__office">
+              <span className="site-footer__heading">{o.label}</span>
+              {o.lines.map((l) => (
+                <span key={l}>{l}</span>
+              ))}
+            </address>
+          ))}
+          <address className="site-footer__office">
+            <span className="site-footer__heading">Contatti</span>
+            <span>
+              Email <a href={`mailto:${company.email}`}>{company.email}</a>
+            </span>
+            <span>
+              PEC <a href={`mailto:${company.pec}`}>{company.pec}</a>
+            </span>
+            <span>
+              Tel. <a href={`tel:${company.phone.replace(/\s/g, '')}`}>{company.phone}</a>
+            </span>
+            <span>Fax {company.fax}</span>
+          </address>
+        </div>
         <nav className="site-footer__legal" aria-label="Governance e note legali">
           <ul>
-            <li><Link href="/certifications/">Certifications</Link></li>
-            <li><Link href="/code-of-ethics/">Code of Ethics</Link></li>
-            <li><Link href="/organizational-model/">Organizational Model</Link></li>
-            <li><Link href="/whistleblowing/">Whistleblowing</Link></li>
-            <li><Link href="/accessibility/">Accessibility</Link></li>
-            <li><Link href="/privacy-and-policy/">Privacy</Link></li>
-            <li><Link href="/policy-cybersecurity/">Policy Cybersecurity</Link></li>
+            {legalLinks.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href}>{l.label}</Link>
+              </li>
+            ))}
           </ul>
         </nav>
         <div className="site-footer__bottom">
-          <p>© {new Date().getFullYear()} Teleconsys S.p.A. Tutti i diritti riservati.</p>
-          <p>Laboratorio di migrazione: contenuti reali da WordPress, livrea Strati, nessun tracciamento.</p>
+          <p>
+            © {new Date().getFullYear()} Teleconsys S.p.A. · C.F. e P.IVA {company.vat}
+          </p>
         </div>
       </div>
     </footer>

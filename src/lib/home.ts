@@ -10,7 +10,7 @@ import { contactHref, solutionLinks } from './nav'
 const offering = [
   ['Digital Innovation', 'Soluzioni realizzate con l’utilizzo dei principali digital enabler, volte a realizzare progetti sperimentali e soluzioni innovative.'],
   ['Cybersecurity', 'Consulenza strategica e di supporto operativo in ambito cybersecurity, integrazione di prodotti leader nella sicurezza ed erogazione di servizi gestiti.'],
-  ['Digital Application', 'Applicazioni software già disponibili, disegnate per digitalizzare processi di vario tipo per clienti di differenti settori economici.'],
+  ['Digital Applications', 'Applicazioni software già disponibili, disegnate per digitalizzare processi di vario tipo per clienti di differenti settori economici.'],
   ['Modern Workplace', 'Soluzioni volte a digitalizzare processi e postazioni di lavoro, abilitando lo smart working in modo efficiente, collaborativo, sicuro e ubiquo.'],
   ['Digital Infrastructure', 'Soluzioni integrate e ingegnerizzate, servizi gestiti e consulenza in ambito infrastrutture abilitanti.'],
   ['Digital Services', 'Servizi IT che si sviluppano lungo l’intera service value chain, da quelli gestiti a quelli on-premise, supportati da tecnologie innovative.'],
@@ -126,7 +126,7 @@ export const homeLayout = (latest: ContentEntry[], assets: HomeAssets = { areas:
         key: 'zenith',
         title: 'Zenith',
         subtitle: 'Cybersecurity, governance e infrastrutture',
-        body: 'Proteggiamo e teniamo in esercizio l’infrastruttura digitale: consulenza di governance, servizi gestiti di sicurezza, reti e data center progettati per restare in piedi anche nel giorno storto.',
+        body: 'Proteggiamo e teniamo in esercizio l’infrastruttura digitale: consulenza di governance, servizi gestiti di sicurezza, reti e data center progettati per garantire continuità operativa, affidabilità e resilienza anche in situazioni critiche.',
       },
     ],
   },
@@ -138,7 +138,10 @@ export const homeLayout = (latest: ContentEntry[], assets: HomeAssets = { areas:
           variant: 'feed',
           heading: 'Approfondimenti e tendenze',
           entries: latest,
-          footerAction: { label: 'Tutte le news', href: '/news/', priority: 'secondary' },
+          footerActions: [
+            { label: 'Tutte le news', href: '/news/', priority: 'secondary' },
+            { label: 'Tutto il Magazine', href: '/magazine/', priority: 'secondary' },
+          ],
         },
       ] as Block[])
     : []),

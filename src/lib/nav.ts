@@ -9,7 +9,7 @@ export type NavSection = { id: string; label: string; overview: NavLink; groups:
 export const solutionLinks: NavLink[] = [
   { label: 'Digital Innovation', href: '/digital-innovation/' },
   { label: 'Cybersecurity', href: '/cybersecurity/' },
-  { label: 'Digital Application', href: '/digital-application/' },
+  { label: 'Digital Applications', href: '/digital-application/' },
   { label: 'Modern Workplace', href: '/modern-workplace/' },
   { label: 'Digital Infrastructure', href: '/digital-infrastructure/' },
   { label: 'Digital Services', href: '/digital-services/' },
@@ -24,8 +24,27 @@ export const governanceLinks: NavLink[] = [
   { label: 'Whistleblowing', href: '/whistleblowing/' },
   { label: 'Accessibility', href: '/accessibility/' },
   { label: 'Workplace Safety', href: '/workplace-safety/' },
-  { label: 'Annual Report', href: '/annual-report/' },
-  { label: 'Sustainability Report', href: '/sustainability-report/' },
+];
+
+// Fascia legale del footer: la governance del menu, più privacy e policy, così header e footer non divergono.
+export const legalLinks: NavLink[] = [
+  ...governanceLinks,
+  { label: 'Privacy', href: '/privacy-and-policy/' },
+  { label: 'Policy Cybersecurity', href: '/policy-cybersecurity/' },
+];
+
+// Recapiti ufficiali, come sul sito attuale (confermati da Agostino il 23/11/2026).
+export const company = {
+  email: 'info@teleconsys.it',
+  pec: 'teleconsys.mail@postecert.it',
+  phone: '+39 06 20396767',
+  fax: '+39 06 92912491',
+  vat: '07059981006',
+};
+export const offices = [
+  { label: 'Sede legale e operativa', lines: ['Via Groenlandia 31', '00144 Roma RM'] },
+  { label: 'Sede operativa Nord', lines: ['Via Copernico 38', 'c/o Business Center Copernico Centrale', '20125 Milano MI'] },
+  { label: 'Sede operativa Sud', lines: ['Via G. Agnelli 8', '70056 Molfetta BA'] },
 ];
 
 export const primaryNav: NavSection[] = [

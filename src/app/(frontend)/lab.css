@@ -135,7 +135,7 @@
   padding: var(--space-6);
 }
 .lab-text__aside:has(> .lab-img) { background: none; border: 0; padding: 0; }
-.lab-text__aside .rich img { max-width: 72px; }
+.lab-text__aside .rich img { width: 100%; height: auto; border-radius: var(--radius-tile); margin-block: var(--space-4); }
 
 /* Immagine e testo, alternati */
 .lab-features__list { display: grid; gap: clamp(2.5rem, 2rem + 3vw, 5rem); }
@@ -234,7 +234,7 @@
 .lab-gallery { display: grid; gap: var(--gap); }
 .lab-gallery--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .lab-gallery--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.lab-gallery--1 .lab-img { max-height: 520px; object-fit: cover; }
+.lab-gallery--1 .lab-img { max-height: 520px; object-fit: cover; object-position: 50% 25%; }
 .lab-gallery--2 .lab-img,
 .lab-gallery--3 .lab-img { aspect-ratio: 4 / 3; }
 
@@ -435,3 +435,52 @@
 .hsform .hs-button:hover { filter: brightness(0.95); }
 .hsform__filenote { font-size: 0.8125rem; color: #5b6470; margin: var(--space-1) 0 0; }
 .hsform__filenote--error { color: #b20000; }
+
+
+/* Correzioni dell'audit del 23/11/2026 */
+/* foto di persone ritagliate: si privilegia la parte alta, dove stanno i volti */
+.lab-img--cover,
+.lab-feature-photos img { object-position: 50% 25%; }
+
+/* elenchi puntati compatti, anche quelli ricavati dai paragrafi con "•" */
+.article-body .rich ul,
+.article-body .rich ol { padding-left: 1.25em; margin-block: var(--space-4); }
+.article-body .rich li { margin-block: var(--space-2); }
+.article-body .rich li > p { margin: 0; }
+
+/* domande frequenti a fisarmonica */
+.faq { display: grid; gap: var(--space-3); max-width: 72ch; }
+.faq__item { border: 1px solid var(--line); border-radius: var(--radius-tile); background: var(--bg-tile); }
+.faq__q {
+  cursor: pointer;
+  list-style: none;
+  padding: var(--space-4) var(--space-5);
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+.faq__q::-webkit-details-marker { display: none; }
+.faq__q::after { content: '+'; color: var(--accent); font-weight: 600; }
+.faq__item[open] > .faq__q::after { content: '−'; }
+.faq__q:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.faq__a { padding: 0 var(--space-5) var(--space-4); }
+.faq__a p { margin-block: var(--space-2); }
+
+/* il modulo segue da vicino la sua introduzione */
+.lab-section:has(+ .section--form) { padding-bottom: var(--space-6); }
+.section--form { padding-top: var(--space-7); }
+
+/* recapiti nel footer */
+.site-footer__contacts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-5) var(--gap);
+  padding-block: var(--space-6);
+  border-bottom: 1px solid var(--line);
+  font-style: normal;
+}
+.site-footer__office { display: grid; gap: var(--space-1); font-style: normal; font-size: 0.95rem; color: var(--text-muted); align-content: start; }
+.site-footer__office a { color: inherit; }
+@media (max-width: 899px) { .site-footer__contacts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 599px) { .site-footer__contacts { grid-template-columns: minmax(0, 1fr); } }
