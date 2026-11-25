@@ -21,6 +21,12 @@ function Img({ media, className, sizes }: { media: unknown; className?: string; 
   return <img className={className} src={m.url} alt={m.alt} loading="lazy" sizes={sizes} />
 }
 
+// loghi piccoli (PNG o SVG sotto i 700 px): restano contenuti; i pannelli grandi occupano tutta la scheda
+const isLogo = (m: unknown) => {
+  const x = m as { mimeType?: string | null; width?: number | null } | null
+  return !!x && /png|svg/.test(x.mimeType || '') && (!x.width || x.width < 700)
+}
+
 const toActions = (a?: { label: string; href: string; priority?: string | null }[] | null): Action[] =>
   (a ?? []).map((x) => ({ label: x.label, href: x.href, priority: (x.priority as Action['priority']) || 'primary' }))
 
@@ -224,7 +230,12 @@ function CardsView({ block, id, surface }: { block: Extract<LayoutBlock, { block
       <ul className={`lab-cards lab-cards--${block.variant} lab-cards--n${Math.min(items.length, 6)}`}>
         {items.map((c, i) => (
           <li key={c.id ?? i} className="lab-card">
-            {block.variant === 'media' && <Img media={c.image} className="lab-card__img" />}
+            {block.variant === 'media' && (
+              <Img
+                media={c.image}
+                className={`lab-card__img${isLogo(c.image) ? ' lab-card__img--logo' : ''}`}
+              />
+            )}
             {c.position && <p className="lab-card__position">{c.position}</p>}
             {c.title && <h3 className="lab-card__title">{title(c.title, c.href)}</h3>}
             {c.body && (

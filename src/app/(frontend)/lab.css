@@ -196,8 +196,7 @@
 .lab-cards--media .lab-card { border-left: 0; padding: 0 0 var(--space-6); overflow: hidden; }
 .lab-cards--media .lab-card > :not(img) { padding-inline: var(--space-6); }
 .lab-card__img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
-.lab-cards--media .lab-card__img[src$=".png"],
-.lab-cards--media .lab-card__img[src$=".svg"] { aspect-ratio: auto; max-height: 120px; object-fit: contain; padding: var(--space-6) var(--space-6) 0; }
+.lab-cards--media .lab-card__img--logo { aspect-ratio: auto; max-height: 120px; object-fit: contain; padding: var(--space-6) var(--space-6) 0; }
 .lab-card__position {
   font-size: var(--step-2);
   font-weight: 600;
