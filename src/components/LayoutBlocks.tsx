@@ -21,10 +21,15 @@ function Img({ media, className, sizes }: { media: unknown; className?: string; 
   return <img className={className} src={m.url} alt={m.alt} loading="lazy" sizes={sizes} />
 }
 
-// loghi piccoli (PNG o SVG sotto i 700 px): restano contenuti; i pannelli grandi occupano tutta la scheda
+// PNG e SVG sono di solito icone o loghi: restano contenuti. Fanno eccezione i pannelli orizzontali grandi
+// (almeno 1000 px, proporzioni da 4:3 a 16:9, come i loghi dei partner di Open Innovation), che occupano la scheda.
 const isLogo = (m: unknown) => {
-  const x = m as { mimeType?: string | null; width?: number | null } | null
-  return !!x && /png|svg/.test(x.mimeType || '') && (!x.width || x.width < 700)
+  const x = m as { mimeType?: string | null; width?: number | null; height?: number | null } | null
+  if (!x || !/png|svg/.test(x.mimeType || '')) return false
+  const w = x.width || 0
+  const r = w && x.height ? w / x.height : 0
+  const panel = w >= 1000 && r >= 1.3 && r <= 1.8
+  return !panel
 }
 
 const toActions = (a?: { label: string; href: string; priority?: string | null }[] | null): Action[] =>
