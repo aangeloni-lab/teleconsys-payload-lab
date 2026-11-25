@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState, type FocusEvent } from 'react';
-import { contactHref, primaryNav, type NavSection } from '@/lib/nav';
+import { contactsHref, primaryNav, type NavSection } from '@/lib/nav';
 
 /*
  * Desktop: disclosure pattern (button + aria-expanded + panel), not ARIA menu roles.
@@ -115,7 +115,7 @@ export function SiteNav() {
       </div>
 
       <div className="header-actions">
-        <Link href={contactHref} className="btn btn--primary btn--header">
+        <Link href={contactsHref} className="btn btn--primary btn--header">
           Contatti
         </Link>
         <button
@@ -202,7 +202,7 @@ export function SiteNav() {
           </ul>
         </nav>
         <div className="mobile-nav__footer">
-          <Link href={contactHref} className="btn btn--primary btn--block" onClick={closeMobile}>
+          <Link href={contactsHref} className="btn btn--primary btn--block" onClick={closeMobile}>
             Richiedi una consulenza
           </Link>
         </div>

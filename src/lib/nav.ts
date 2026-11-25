@@ -120,3 +120,12 @@ export const primaryNav: NavSection[] = [
 ];
 
 export const contactHref = '/consulting/';
+// Il pulsante "Contatti" porta ai recapiti nel footer, presenti su ogni pagina.
+export const contactsHref = '#contatti';
+
+// Pulsante in apertura per le pagine con un modulo HubSpot (porta al modulo in fondo alla pagina).
+export const formButtonLabels: Record<string, string> = {
+  '8daa82c7-cd9a-44a7-9aa9-037409e86734': 'Richiedi una consulenza',
+  '3d199733-5963-466e-aa72-bdb766eb2017': 'Iscriviti alla newsletter',
+  '7fcd17e9-751e-4ca5-90ed-2d96aa5d8d47': 'Invia la tua candidatura',
+};

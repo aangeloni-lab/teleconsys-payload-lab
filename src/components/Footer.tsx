@@ -29,7 +29,7 @@ export function Footer() {
             ))}
           </nav>
         </div>
-        <div className="site-footer__contacts" aria-label="Sedi e recapiti">
+        <div id="contatti" className="site-footer__contacts" aria-label="Sedi e recapiti">
           {offices.map((o) => (
             <address key={o.label} className="site-footer__office">
               <span className="site-footer__heading">{o.label}</span>

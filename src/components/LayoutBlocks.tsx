@@ -6,7 +6,7 @@ import { BackgroundVideo } from '@/components/BackgroundVideo'
 import { CallToAction } from '@/components/blocks/CallToAction'
 import { RichContent } from '@/components/RichContent'
 import { Section } from '@/components/Section'
-import { contactHref, solutionLinks } from '@/lib/nav'
+import { contactHref, formButtonLabels, solutionLinks } from '@/lib/nav'
 import { mediaInfo, slugify } from '@/lib/strati-data'
 import type { Action, Surface } from '@/lib/types'
 import type { Page } from '@/payload-types'
@@ -26,9 +26,14 @@ const toActions = (a?: { label: string; href: string; priority?: string | null }
 
 const isSolution = (path: string) => solutionLinks.some((l) => l.href === path && l.href !== '/consulting/')
 
-function HeroView({ block, crumbs, path, hasCapabilities }: { block: Extract<LayoutBlock, { blockType: 'hero' }>; crumbs: Crumb[]; path: string; hasCapabilities: boolean }) {
+function HeroView({ block, crumbs, path, hasCapabilities, formId }: { block: Extract<LayoutBlock, { blockType: 'hero' }>; crumbs: Crumb[]; path: string; hasCapabilities: boolean; formId?: string | null }) {
   const solution = isSolution(path)
   const actions = toActions(block.actions)
+  // pagine con un modulo: un pulsante in apertura porta direttamente al modulo
+  if (formId && formButtonLabels[formId] && !actions.some((a) => a.href === '#modulo')) {
+    actions.forEach((a) => (a.priority = 'secondary'))
+    actions.unshift({ label: formButtonLabels[formId], href: '#modulo', priority: 'primary' })
+  }
   if (solution && !actions.length) {
     actions.push({ label: 'Richiedi una consulenza', href: contactHref, priority: 'primary' })
     if (hasCapabilities) actions.push({ label: 'Esplora soluzioni e servizi', href: '#capacita', priority: 'secondary' })
@@ -290,13 +295,14 @@ export function LayoutBlocks({ page, crumbs, form }: { page: Page; crumbs: Crumb
         crumbs={crumbs}
         path={path}
         hasCapabilities={hasCapabilities}
+        formId={page.hubspotForm?.formId}
       />,
     )
   }
   blocks.forEach((b, i) => {
     const key = b.id ?? String(i)
     if (b.blockType === 'hero') {
-      out.push(<HeroView key={key} block={b} crumbs={crumbs} path={path} hasCapabilities={hasCapabilities} />)
+      out.push(<HeroView key={key} block={b} crumbs={crumbs} path={path} hasCapabilities={hasCapabilities} formId={page.hubspotForm?.formId} />)
       prev = isSolution(path) ? 'deep' as Surface : 'base'
       return
     }

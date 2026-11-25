@@ -484,3 +484,6 @@
 .site-footer__office a { color: inherit; }
 @media (max-width: 899px) { .site-footer__contacts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 599px) { .site-footer__contacts { grid-template-columns: minmax(0, 1fr); } }
+
+.site-footer__contacts { scroll-margin-top: 6rem; }
+#modulo { scroll-margin-top: 6rem; }
