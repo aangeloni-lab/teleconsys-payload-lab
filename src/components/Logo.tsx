@@ -1,10 +1,10 @@
 import Link from 'next/link';
 
 /*
- * Il marchio è servito come SVG statico, generato dai file Illustrator originali.
- * Due file soltanto: positivo per le superfici chiare, negativo per quelle profonde.
- * Il payoff "Secure Innovation" è ricomposto nel carattere istituzionale e
- * giustificato alla larghezza esatta del wordmark.
+ * Il marchio è l'SVG ricavato senza modifiche dal file ufficiale Logo_TCS_SecureInnovation_1.pdf
+ * (Illustrator, payoff in Montserrat SemiBold convertito in tracciati), con i colori ufficiali
+ * #1E3F68 e #F46928. Positivo per le superfici chiare; negativo (scritte bianche) per quelle scure.
+ * Il marchio non va ricomposto né modificato.
  */
 
 export function LogoLink({ negative = false, size = 44 }: { negative?: boolean; size?: number }) {
@@ -14,7 +14,7 @@ export function LogoLink({ negative = false, size = 44 }: { negative?: boolean; 
       <img
         src={negative ? '/brand/teleconsys-lockup-negativo.svg' : '/brand/teleconsys-lockup.svg'}
         alt=""
-        width={size * 2.766}
+        width={Math.round(size * 3.306)}
         height={size}
         style={{ height: size, width: 'auto' }}
       />

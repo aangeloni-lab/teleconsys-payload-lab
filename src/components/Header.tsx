@@ -5,7 +5,7 @@ export function Header() {
   return (
     <header className="site-header">
       <div className="container site-header__bar">
-        <LogoLink size={40} />
+        <LogoLink size={48} />
         <SiteNav />
       </div>
     </header>
