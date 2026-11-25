@@ -45,7 +45,6 @@ export const listingVideoPaths = {
 export const allHomeAssetPaths = [
   homeAssetPaths.heroVideo,
   homeAssetPaths.wave,
-  ...homeAssetPaths.metalab,
   ...homeAssetPaths.areas,
   ...homeAssetPaths.people,
   listingVideoPaths.news,
@@ -92,22 +91,7 @@ export const homeLayout = (latest: ContentEntry[], assets: HomeAssets = { areas:
     items: offering,
     images: assets.areas,
   },
-  ...(assets.metalab.length
-    ? ([
-        {
-          id: 'metalab',
-          blockType: 'media',
-          variant: 'feature',
-          surface: 'base',
-          label: 'Metalab',
-          heading: 'Uno spazio virtuale per la formazione e la collaborazione',
-          body: 'MetaLab è lo spazio virtuale di Teleconsys dedicato a esperienze immersive di formazione, onboarding e condivisione, pensato per sperimentare nuove modalità di apprendimento e collaborazione.',
-          mediaAlt: '',
-          images: assets.metalab.map((m) => ({ ...m, alt: '' })),
-          // niente pulsante verso Spatial.io: la pagina esterna si apre nera (audit, punti 6 e 13)
-        },
-      ] as Block[])
-    : []),
+  // sezione MetaLab tolta il 25/11/2026: lo spazio su Spatial.io non si carica e non c'era un modo per entrarci
   {
     id: 'business-units',
     blockType: 'cardGrid',
