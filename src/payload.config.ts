@@ -22,6 +22,20 @@ export default buildConfig({
   admin: {
     user: Users.slug,
     importMap: { baseDir: path.resolve(dirname) },
+    // marchio Teleconsys nell'admin: logo nella pagina di accesso, simbolo nel menu, icona e titolo delle schede
+    components: {
+      graphics: {
+        Logo: '/components/admin/AdminLogo',
+        Icon: '/components/admin/AdminIcon',
+      },
+    },
+    meta: {
+      titleSuffix: ' – Teleconsys',
+      icons: [
+        { rel: 'icon', type: 'image/svg+xml', url: '/brand/teleconsys-icon.svg' },
+        { rel: 'apple-touch-icon', url: '/brand/teleconsys-apple-icon.png' },
+      ],
+    },
   },
   collections: [Pages, Posts, Categories, Media, Gone, Users],
   editor: lexicalEditor(),

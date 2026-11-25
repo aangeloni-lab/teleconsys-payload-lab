@@ -1,0 +1,7 @@
+
+/* Marchio Teleconsys nella pagina di accesso: positivo sul tema chiaro, negativo sul tema scuro */
+.tcs-admin-logo { display: inline-block; }
+.tcs-admin-logo img { width: 264px; height: auto; display: block; }
+.tcs-admin-logo__dark { display: none !important; }
+html[data-theme='dark'] .tcs-admin-logo__light { display: none !important; }
+html[data-theme='dark'] .tcs-admin-logo__dark { display: block !important; }
