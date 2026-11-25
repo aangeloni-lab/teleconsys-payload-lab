@@ -8,12 +8,12 @@ import { contactHref, solutionLinks } from './nav'
  */
 // Le sei aree con i testi del sito attuale; le foto sono quelle accanto alle aree nella home di WordPress.
 const offering = [
-  ['Digital Innovation', 'Soluzioni realizzate con l’utilizzo dei principali digital enabler, volte a realizzare progetti sperimentali e soluzioni innovative.'],
-  ['Cybersecurity', 'Consulenza strategica e di supporto operativo in ambito cybersecurity, integrazione di prodotti leader nella sicurezza ed erogazione di servizi gestiti.'],
-  ['Digital Applications', 'Applicazioni software già disponibili, disegnate per digitalizzare processi di vario tipo per clienti di differenti settori economici.'],
-  ['Modern Workplace', 'Soluzioni volte a digitalizzare processi e postazioni di lavoro, abilitando lo smart working in modo efficiente, collaborativo, sicuro e ubiquo.'],
-  ['Digital Infrastructure', 'Soluzioni integrate e ingegnerizzate, servizi gestiti e consulenza in ambito infrastrutture abilitanti.'],
-  ['Digital Services', 'Servizi IT che si sviluppano lungo l’intera service value chain, da quelli gestiti a quelli on-premise, supportati da tecnologie innovative.'],
+  ['Digital Innovation', 'Intelligenza artificiale, blockchain ed extended reality per progetti sperimentali, prototipi e soluzioni innovative ad alto impatto.'],
+  ['Cybersecurity', 'Protezione integrata di ambienti IT e OT con approccio Zero Trust, test di sicurezza e supporto alla compliance normativa.'],
+  ['Digital Applications', 'Applicazioni cloud-native, mobile e low-code per digitalizzare i processi di imprese e pubbliche amministrazioni.'],
+  ['Modern Workplace', 'Desktop virtuali, collaborazione digitale e gestione degli spazi per un lavoro agile sicuro ed efficiente.'],
+  ['Digital Infrastructure', 'Cloud ed edge computing, reti software-defined e IoT: infrastrutture scalabili, sicure e performanti.'],
+  ['Digital Services', 'Servizi IT gestiti, automazione e monitoraggio intelligente per operations digitali semplici e affidabili.'],
 ].map(([title, body]) => ({ title, body, href: solutionLinks.find((l) => l.label === title)?.href }))
 
 /** Percorsi su WordPress dei file della home attuale, riusati qui (si migrano con `npm run layout`). */
@@ -61,7 +61,7 @@ export const homeLayout = (latest: ContentEntry[], assets: HomeAssets = { areas:
     variant: 'home',
     cue: 'Secure Innovation',
     heading: 'Guidiamo le organizzazioni verso il futuro tecnologico',
-    intro: 'Combiniamo innovazione e affidabilità per creare valore in ogni progetto.',
+    intro: 'Siamo una Digital Innovation Company: affianchiamo imprese e pubbliche amministrazioni nella trasformazione digitale unendo sicurezza, innovazione e sostenibilità.',
     actions: [
       { label: 'Richiedi una consulenza', href: contactHref, priority: 'primary' },
       { label: 'Esplora le aree', href: '#offerta', priority: 'secondary' },
@@ -74,9 +74,9 @@ export const homeLayout = (latest: ContentEntry[], assets: HomeAssets = { areas:
     blockType: 'metricGroup',
     heading: 'Teleconsys in numeri',
     items: [
-      { value: 130, qualifier: 'plus', label: 'Persone', description: 'Persone impegnate nella trasformazione digitale, fra dipendenti e collaboratori.' },
-      { value: 20, qualifier: 'plus', label: 'Anni', description: 'Anni di esperienza e di attività nel settore tecnologico.' },
-      { value: 50, qualifier: 'plus', label: 'Certificazioni', description: 'Certificazioni aziendali e individuali, a garanzia della qualità e dell’innovazione.' },
+      { value: 135, qualifier: 'plus', label: 'Persone', description: 'Persone impegnate nella trasformazione digitale, fra dipendenti e collaboratori. Una su quattro ha meno di 32 anni.' },
+      { value: 20, qualifier: 'plus', label: 'Anni', description: 'Anni di esperienza nel settore tecnologico: Teleconsys è nata a Roma nel 2002.' },
+      { value: 12, label: 'Certificazioni', description: 'Certificazioni dei sistemi di gestione: qualità, sicurezza, continuità, innovazione, intelligenza artificiale e responsabilità sociale.' },
       { value: 200, qualifier: 'plus', label: 'Progetti', description: 'Progetti completati ogni anno in ambito pubblico e privato.' },
     ],
     // l'immagine dell'onda accanto ai numeri non aggiungeva informazioni (audit, punto 4)
@@ -98,19 +98,19 @@ export const homeLayout = (latest: ContentEntry[], assets: HomeAssets = { areas:
     variant: 'businessUnits',
     surface: 'raised',
     heading: 'Due business unit',
-    intro: 'Due unità specializzate che lavorano in sinergia sugli stessi progetti.',
+    intro: 'Due unità specializzate che coprono l’intero ciclo di vita del servizio, dalla consulenza alla gestione, e lavorano in sinergia sugli stessi progetti.',
     items: [
       {
         key: 'aurora',
-        title: 'Aurora',
-        subtitle: 'Applicazioni, dati ed esperienza d’uso',
-        body: 'Progettiamo e realizziamo il software che digitalizza i processi: applicazioni su misura, integrazione dei dati e interfacce che le persone usano davvero, dalla prima analisi fino all’esercizio.',
+        title: 'AURORA',
+        subtitle: 'Digital Transformation & AI',
+        body: 'Accompagniamo le organizzazioni nella trasformazione digitale con consulenza, sviluppo cloud-native, intelligenza artificiale e architetture dati, per costruire servizi digitali moderni, efficienti e orientati all’utente.',
       },
       {
         key: 'zenith',
-        title: 'Zenith',
-        subtitle: 'Cybersecurity, governance e infrastrutture',
-        body: 'Proteggiamo e teniamo in esercizio l’infrastruttura digitale: consulenza di governance, servizi gestiti di sicurezza, reti e data center progettati per garantire continuità operativa, affidabilità e resilienza anche in situazioni critiche.',
+        title: 'ZENITH',
+        subtitle: 'Cybersecurity & Infrastructure',
+        body: 'Progettiamo, proteggiamo e gestiamo infrastrutture digitali, dati e utenti con un approccio Zero Trust, garantendo continuità operativa, sicurezza e resilienza con servizi di cybersecurity, network management e hybrid cloud.',
       },
     ],
   },

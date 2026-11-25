@@ -10,11 +10,13 @@ export function MetricGroup({ block }: { block: MetricGroupBlock }) {
           <div key={m.label} className="metric">
             <dt className="metric__label">{m.label}</dt>
             <dd className="metric__value">
-              <span className="visually-hidden">Oltre </span>
+              {m.qualifier === 'plus' && <span className="visually-hidden">Oltre </span>}
               {m.value}
-              <span className="metric__qualifier" aria-hidden="true">
-                +
-              </span>
+              {m.qualifier === 'plus' && (
+                <span className="metric__qualifier" aria-hidden="true">
+                  +
+                </span>
+              )}
             </dd>
             <dd className="metric__desc">{m.description}</dd>
           </div>

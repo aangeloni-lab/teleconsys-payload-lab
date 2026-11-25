@@ -44,7 +44,8 @@ export type RichTextBlock = BlockBase & {
 /* Payload: MetricGroup (proposed new typed block, see concept doc section E) */
 export type Metric = {
   value: number;
-  qualifier: 'plus';
+  /** 'plus' mostra "Oltre N+"; assente = numero esatto */
+  qualifier?: 'plus';
   label: string;
   description: string;
 };
