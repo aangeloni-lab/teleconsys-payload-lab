@@ -3,7 +3,7 @@ import Link from 'next/link';
 /*
  * Il marchio è l'SVG ricavato senza modifiche dal file ufficiale Logo_TCS_SecureInnovation_1.pdf
  * (Illustrator, payoff in Montserrat SemiBold convertito in tracciati), con i colori ufficiali
- * #1E3F68 e #F46928. Positivo per le superfici chiare; negativo (scritte bianche) per quelle scure.
+ * #1E3F68 e #F46928. Positivo per le superfici chiare; negativo tutto bianco (file ufficiale Logo_TCS_SecureInnovation_white.pdf) per quelle scure.
  * Il marchio non va ricomposto né modificato.
  */
 
