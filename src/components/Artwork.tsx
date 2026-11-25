@@ -4,10 +4,10 @@
  * Quando arrivano le fotografie approvate prendono il loro posto senza toccare l'impaginazione.
  */
 
-const BLU = '#173a63';
+const BLU = '#1e3f68';
 const BLU_MEDIO = '#245a8f';
 const BLU_SCURO = '#0e2440';
-const ARANCIO = '#ef7d00';
+const ARANCIO = '#f46928';
 
 export function TileArtwork({ index }: { index: number }) {
   const variants = [
