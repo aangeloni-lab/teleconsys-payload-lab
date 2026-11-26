@@ -505,6 +505,8 @@
   height: auto;
   transform: scaleX(-1);
   opacity: 0.5;
+  /* prova del 26/11: reticolo bianco (il file resta arancione; per tornare all'arancione basta togliere questa riga) */
+  filter: brightness(0) invert(1);
 }
 .hero__inner { position: relative; z-index: 2; }
 /* su smartphone resta, più piccolo: copre l'angolo in alto a sinistra sopra il percorso */
