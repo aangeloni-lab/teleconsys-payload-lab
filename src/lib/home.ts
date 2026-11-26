@@ -76,7 +76,7 @@ export const homeLayout = (latest: ContentEntry[], assets: HomeAssets = { areas:
     items: [
       { value: 135, qualifier: 'plus', label: 'Persone', description: 'Persone impegnate nella trasformazione digitale, fra dipendenti e collaboratori. Una su quattro ha meno di 32 anni.' },
       { value: 20, qualifier: 'plus', label: 'Anni', description: 'Anni di esperienza nel settore tecnologico: Teleconsys è nata a Roma nel 2002.' },
-      { value: 12, label: 'Certificazioni', description: 'Certificazioni dei sistemi di gestione: qualità, sicurezza, continuità, innovazione, intelligenza artificiale e responsabilità sociale.' },
+      { value: 12, label: 'Certificazioni', description: 'Certificazioni e attestazioni di conformità dei sistemi di gestione: qualità, sicurezza, continuità, innovazione, intelligenza artificiale e responsabilità sociale.' },
       { value: 200, qualifier: 'plus', label: 'Progetti', description: 'Progetti completati ogni anno in ambito pubblico e privato.' },
     ],
     // l'immagine dell'onda accanto ai numeri non aggiungeva informazioni (audit, punto 4)

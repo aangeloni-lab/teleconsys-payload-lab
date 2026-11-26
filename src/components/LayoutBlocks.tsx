@@ -253,7 +253,7 @@ function CardsView({ block, id, surface }: { block: Extract<LayoutBlock, { block
             {/* schede che puntano a un PDF (es. i certificati ISO): il link va reso esplicito, il titolo da solo non basta */}
             {c.href && /\.pdf($|\?)/i.test(c.href) && (
               <a className="lab-more" href={c.href} target="_blank" rel="noopener">
-                {/^(ISO|UNI)/i.test(c.title ?? '') ? 'Visualizza il certificato' : 'Apri il PDF'}
+                {/attestazione di conformità/i.test(c.body ?? '') ? 'Visualizza l’attestazione' : /^(ISO|UNI)/i.test(c.title ?? '') ? 'Visualizza il certificato' : 'Apri il PDF'}
               </a>
             )}
           </li>
