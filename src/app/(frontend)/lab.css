@@ -341,7 +341,7 @@
 .bgvideo__toggle {
   position: absolute;
   right: var(--space-4);
-  bottom: var(--space-4);
+  top: var(--space-4); /* in basso a destra c'è il reticolo */
   padding: 0.45rem 0.9rem;
   border: 0;
   border-radius: 999px;
@@ -487,19 +487,25 @@
 .site-footer__contacts { scroll-margin-top: 6rem; }
 #modulo { scroll-margin-top: 6rem; }
 
-/* Reticolo arancione (dalle testate di NOW e INSIDE): pende dal bordo inferiore della hero, a destra */
+/* Reticolo arancione (dalle testate di NOW e INSIDE): a cavallo del bordo inferiore della hero,
+   a destra. Per metà sopra il banner, per metà pende sulla pagina. */
 .reticolo {
   position: relative;
-  z-index: 1;
+  z-index: 3;
   height: 0;
   pointer-events: none;
 }
 .reticolo__img {
   position: absolute;
-  top: -1px;
+  top: 0;
   right: 0;
-  width: clamp(18rem, 30vw, 32rem);
+  width: clamp(22rem, 44vw, 48rem);
   height: auto;
+  transform: translateY(-48%);
+  filter: drop-shadow(0 0 1px rgba(10, 25, 45, 0.25));
+  /* le linee tagliate in alto sfumano nel banner invece di finire di netto */
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 30%);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 30%);
 }
 @media (max-width: 48rem) {
   .reticolo { display: none; }
