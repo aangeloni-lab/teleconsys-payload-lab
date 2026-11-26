@@ -60,7 +60,7 @@ export const homeLayout = (latest: ContentEntry[], assets: HomeAssets = { areas:
     blockType: 'hero',
     variant: 'home',
     cue: 'Secure Innovation',
-    heading: 'Guidiamo le organizzazioni verso il futuro tecnologico',
+    heading: 'Innoviamo con responsabilità. Proteggiamo ciò che conta.',
     intro: 'Siamo una Digital Innovation Company: affianchiamo imprese e pubbliche amministrazioni nella trasformazione digitale unendo sicurezza, innovazione e sostenibilità.',
     actions: [
       { label: 'Richiedi una consulenza', href: contactHref, priority: 'primary' },
