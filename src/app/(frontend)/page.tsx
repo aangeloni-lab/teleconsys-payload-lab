@@ -1,14 +1,37 @@
+import { HighlightsCarousel } from '@/components/home/HighlightsCarousel'
+import { CaseStudy, Needs, NewsletterBand, Products, Proofs, Spotlight } from '@/components/home/HomeSections'
 import { RenderBlocks } from '@/components/blocks/RenderBlocks'
 import { allHomeAssetPaths, homeAssetPaths, homeLayout } from '@/lib/home'
+import { homeDefaults } from '@/lib/home-defaults'
 import { payloadClient } from '@/lib/payload'
 import { mediaInfo, toEntry } from '@/lib/strati-data'
 
 export const dynamic = 'force-dynamic'
 
+const nonEmpty = <T,>(v: T[] | null | undefined, fallback: T[]) => (v && v.length ? v : fallback)
+
 export default async function Home() {
   const payload = await payloadClient()
-  const latest = await payload.find({ collection: 'posts', sort: '-publishedAt', limit: 4, depth: 1 })
-  const files = await payload.find({ collection: 'media', where: { wpPath: { in: allHomeAssetPaths } }, limit: 20, depth: 0 })
+  const now = new Date().toISOString()
+  const [latest, files, highlights, settings] = await Promise.all([
+    payload.find({ collection: 'posts', sort: '-publishedAt', limit: 4, depth: 1 }),
+    payload.find({ collection: 'media', where: { wpPath: { in: allHomeAssetPaths } }, limit: 20, depth: 0 }),
+    // schede "In evidenza" attive e nel loro periodo di visibilità
+    payload.find({
+      collection: 'highlights',
+      depth: 1,
+      limit: 8,
+      sort: 'order',
+      where: {
+        and: [
+          { active: { equals: true } },
+          { or: [{ startsAt: { exists: false } }, { startsAt: { less_than_equal: now } }] },
+          { or: [{ endsAt: { exists: false } }, { endsAt: { greater_than_equal: now } }] },
+        ],
+      },
+    }),
+    payload.findGlobal({ slug: 'home-settings', depth: 1 }),
+  ])
   const pick = (p: string) => mediaInfo(files.docs.find((d) => d.wpPath === p)) ?? undefined
   const list = (ps: string[]) => ps.map(pick).filter((m): m is NonNullable<typeof m> => !!m)
   const assets = {
@@ -18,5 +41,55 @@ export default async function Home() {
     areas: list(homeAssetPaths.areas),
     people: list(homeAssetPaths.people),
   }
-  return <RenderBlocks blocks={homeLayout(latest.docs.map(toEntry), assets)} />
+  const blocks = homeLayout(latest.docs.map(toEntry), assets)
+  const block = (id: string) => blocks.filter((b) => b.id === id)
+
+  // immagini predefinite, cercate per nome file quando nell'admin non ne è scelta una
+  const byName = async (filename: string) =>
+    mediaInfo((await payload.find({ collection: 'media', where: { filename: { equals: filename } }, limit: 1, depth: 0 })).docs[0])
+
+  const sp = settings.spotlight ?? {}
+  const d = homeDefaults
+  const spotlightImage = mediaInfo(sp.image) ?? (await byName(d.spotlight.imageFile))
+  const cs = settings.caseStudy ?? {}
+  const caseImage = mediaInfo(cs.image) ?? (await byName(d.caseStudy.imageFile))
+
+  return (
+    <>
+      <RenderBlocks blocks={block('hero')} />
+      <HighlightsCarousel
+        slides={highlights.docs.map((h) => ({
+          id: h.id,
+          kind: h.kind,
+          title: h.title,
+          text: h.text,
+          image: mediaInfo(h.image),
+          ctaLabel: h.ctaLabel,
+          href: h.href,
+        }))}
+      />
+      <RenderBlocks blocks={block('numeri')} />
+      <Proofs items={nonEmpty(settings.proofs?.map((p) => p.text), d.proofs)} />
+      <Spotlight
+        name={sp.name || d.spotlight.name}
+        tagline={sp.tagline || d.spotlight.tagline}
+        points={nonEmpty(sp.points?.map((p) => p.text), d.spotlight.points)}
+        awards={sp.awards || d.spotlight.awards}
+        image={spotlightImage}
+        href={sp.href || d.spotlight.href}
+        demoHref={sp.demoHref || d.spotlight.demoHref}
+      />
+      <Needs
+        items={nonEmpty(
+          settings.needs?.map((n) => ({ question: n.question, answer: n.answer ?? undefined, linkLabel: n.linkLabel ?? undefined, href: n.href ?? undefined })),
+          d.needs,
+        )}
+      />
+      <Products items={nonEmpty(settings.products?.map((p) => ({ name: p.name, text: p.text ?? undefined, href: p.href ?? undefined })), d.products)} />
+      <CaseStudy title={cs.title || d.caseStudy.title} text={cs.text || d.caseStudy.text} image={caseImage} href={cs.href || d.caseStudy.href} />
+      <RenderBlocks blocks={block('insights')} />
+      <NewsletterBand />
+      <RenderBlocks blocks={block('contatto')} />
+    </>
+  )
 }

@@ -10,10 +10,12 @@ import { fileURLToPath } from 'url'
 
 import { Categories } from './collections/Categories'
 import { Gone } from './collections/Gone'
+import { Highlights } from './collections/Highlights'
 import { Media } from './collections/Media'
 import { Pages } from './collections/Pages'
 import { Posts } from './collections/Posts'
 import { Users } from './collections/Users'
+import { HomeSettings } from './globals/HomeSettings'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
@@ -37,7 +39,8 @@ export default buildConfig({
       ],
     },
   },
-  collections: [Pages, Posts, Categories, Media, Gone, Users],
+  collections: [Pages, Posts, Categories, Media, Gone, Users, Highlights],
+  globals: [HomeSettings],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
   typescript: { outputFile: path.resolve(dirname, 'payload-types.ts') },

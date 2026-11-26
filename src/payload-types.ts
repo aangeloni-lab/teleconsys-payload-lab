@@ -73,6 +73,7 @@ export interface Config {
     media: Media;
     gone: Gone;
     users: User;
+    highlights: Highlight;
     redirects: Redirect;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
@@ -87,6 +88,7 @@ export interface Config {
     media: MediaSelect<false> | MediaSelect<true>;
     gone: GoneSelect<false> | GoneSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
+    highlights: HighlightsSelect<false> | HighlightsSelect<true>;
     redirects: RedirectsSelect<false> | RedirectsSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
@@ -97,8 +99,12 @@ export interface Config {
     defaultIDType: number;
   };
   fallbackLocale: null;
-  globals: {};
-  globalsSelect: {};
+  globals: {
+    'home-settings': HomeSetting;
+  };
+  globalsSelect: {
+    'home-settings': HomeSettingsSelect<false> | HomeSettingsSelect<true>;
+  };
   locale: null;
   widgets: {
     collections: CollectionsWidget;
@@ -486,6 +492,39 @@ export interface User {
   collection: 'users';
 }
 /**
+ * Schede della fascia "In evidenza" in home. Ne consigliamo al massimo 3 o 4 contemporaneamente.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "highlights".
+ */
+export interface Highlight {
+  id: number;
+  kind: 'event' | 'news' | 'greeting' | 'solution';
+  title: string;
+  /**
+   * Una o due frasi.
+   */
+  text?: string | null;
+  image?: (number | null) | Media;
+  ctaLabel?: string | null;
+  /**
+   * Es. /zeus/ oppure un indirizzo completo.
+   */
+  href?: string | null;
+  startsAt?: string | null;
+  /**
+   * Vuoto = senza scadenza.
+   */
+  endsAt?: string | null;
+  /**
+   * Numero più basso = prima scheda.
+   */
+  order?: number | null;
+  active?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "redirects".
  */
@@ -555,6 +594,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'users';
         value: number | User;
+      } | null)
+    | ({
+        relationTo: 'highlights';
+        value: number | Highlight;
       } | null)
     | ({
         relationTo: 'redirects';
@@ -839,6 +882,24 @@ export interface UsersSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "highlights_select".
+ */
+export interface HighlightsSelect<T extends boolean = true> {
+  kind?: T;
+  title?: T;
+  text?: T;
+  image?: T;
+  ctaLabel?: T;
+  href?: T;
+  startsAt?: T;
+  endsAt?: T;
+  order?: T;
+  active?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "redirects_select".
  */
 export interface RedirectsSelect<T extends boolean = true> {
@@ -892,6 +953,114 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
   batch?: T;
   updatedAt?: T;
   createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "home-settings".
+ */
+export interface HomeSetting {
+  id: number;
+  spotlight?: {
+    name?: string | null;
+    tagline?: string | null;
+    points?:
+      | {
+          text: string;
+          id?: string | null;
+        }[]
+      | null;
+    awards?: string | null;
+    image?: (number | null) | Media;
+    href?: string | null;
+    demoHref?: string | null;
+  };
+  needs?:
+    | {
+        question: string;
+        answer?: string | null;
+        linkLabel?: string | null;
+        href?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  products?:
+    | {
+        name: string;
+        text?: string | null;
+        href?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  caseStudy?: {
+    title?: string | null;
+    text?: string | null;
+    image?: (number | null) | Media;
+    href?: string | null;
+  };
+  proofs?:
+    | {
+        text: string;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "home-settings_select".
+ */
+export interface HomeSettingsSelect<T extends boolean = true> {
+  spotlight?:
+    | T
+    | {
+        name?: T;
+        tagline?: T;
+        points?:
+          | T
+          | {
+              text?: T;
+              id?: T;
+            };
+        awards?: T;
+        image?: T;
+        href?: T;
+        demoHref?: T;
+      };
+  needs?:
+    | T
+    | {
+        question?: T;
+        answer?: T;
+        linkLabel?: T;
+        href?: T;
+        id?: T;
+      };
+  products?:
+    | T
+    | {
+        name?: T;
+        text?: T;
+        href?: T;
+        id?: T;
+      };
+  caseStudy?:
+    | T
+    | {
+        title?: T;
+        text?: T;
+        image?: T;
+        href?: T;
+      };
+  proofs?:
+    | T
+    | {
+        text?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
