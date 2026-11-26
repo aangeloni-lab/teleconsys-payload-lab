@@ -281,7 +281,9 @@ function GalleryView({ block, id, surface }: { block: Extract<LayoutBlock, { blo
             </div>
           </div>
         )}
-        <div className={`lab-gallery lab-gallery--${imgs.length === 4 ? 2 : Math.min(imgs.length, 3)}`}>
+        {/* una galleria con titolo mostra un contenuto (es. lo schema della metodologia di ZEUS):
+            l'immagine va vista intera, mai ritagliata come le foto decorative */}
+        <div className={`lab-gallery lab-gallery--${imgs.length === 4 ? 2 : Math.min(imgs.length, 3)}${block.heading ? ' lab-gallery--full' : ''}`}>
           {imgs.map((g, i) => (
             <Img key={g.id ?? i} media={g.image} className="lab-img lab-img--cover" />
           ))}

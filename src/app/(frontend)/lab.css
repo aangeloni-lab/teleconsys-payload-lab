@@ -512,3 +512,6 @@
 @media print {
   .reticolo { display: none; }
 }
+
+/* gallerie con titolo: immagine intera, senza ritaglio (in fondo per vincere sulle regole sopra) */
+.lab-gallery-section .lab-gallery--full .lab-img { max-height: none; aspect-ratio: auto; height: auto; object-fit: contain; }
