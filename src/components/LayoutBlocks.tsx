@@ -67,6 +67,8 @@ function HeroView({ block, crumbs, path, hasCapabilities, formId }: { block: Ext
         <img className="hero__bgimg" src={image.url} alt="" />
       ) : null}
       {overlay && <div className="hero__scrim" aria-hidden="true" />}
+      {/* il reticolo ha senso solo sulle aperture scure, con foto o video */}
+      {(overlay || solution) && <Reticolo />}
       <div className={`container hero__inner ${solution ? 'hero__inner--with-visual' : ''}`}>
         <div className="hero__text">
           <nav aria-label="Percorso" className="breadcrumbs">
@@ -98,8 +100,6 @@ function HeroView({ block, crumbs, path, hasCapabilities, formId }: { block: Ext
         )}
       </div>
     </section>
-    {/* il reticolo ha senso solo dove la hero ha un bordo visibile: fascia scura, foto o video */}
-    {(overlay || solution) && <Reticolo />}
     </>
   )
 }

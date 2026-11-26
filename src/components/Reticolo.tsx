@@ -1,9 +1,9 @@
 /**
  * Il reticolo arancione delle testate di NOW e INSIDE, ridisegnato in vettoriale
- * (public/brand/teleconsys-reticolo.svg). Come nelle newsletter "pende" dal bordo
- * inferiore della fascia di apertura, sul lato destro. Va messo subito dopo la hero:
- * la hero ha overflow: hidden, quindi il reticolo vive in un ancoraggio alto zero.
- * Puramente decorativo: nascosto ai lettori di schermo e sotto i 768 px.
+ * (public/brand/teleconsys-reticolo.svg). Sta dentro la hero, in alto a sinistra,
+ * specchiato in orizzontale: la parte più larga va a sinistra e "pende" dal bordo
+ * superiore del banner, dietro il testo. Decorativo: nascosto ai lettori di schermo
+ * e sotto i 768 px.
  */
 export function Reticolo() {
   return (

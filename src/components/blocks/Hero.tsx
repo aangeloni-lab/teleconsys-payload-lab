@@ -23,6 +23,7 @@ export function Hero({ block }: { block: HeroBlock }) {
           <div className="hero__scrim" aria-hidden="true" />
         </>
       )}
+      {(overlay || surface === 'deep') && <Reticolo />}
       <div className={`container hero__inner ${hasVisual ? 'hero__inner--with-visual' : ''}`}>
         <div className="hero__text">
           {block.breadcrumbs && (
@@ -75,7 +76,6 @@ export function Hero({ block }: { block: HeroBlock }) {
         )}
       </div>
     </section>
-    {(overlay || surface === 'deep') && <Reticolo />}
     </>
   );
 }
