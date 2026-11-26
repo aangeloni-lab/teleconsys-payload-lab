@@ -1,3 +1,4 @@
+import { Reticolo } from './Reticolo'
 import Link from 'next/link'
 import React from 'react'
 
@@ -54,6 +55,7 @@ function HeroView({ block, crumbs, path, hasCapabilities, formId }: { block: Ext
   // con un video o un'immagine il testo sta sopra, come nei banner di WordPress
   const overlay = !!(video || image)
   return (
+    <>
     <section
       className={`hero hero--${solution ? 'solution' : 'page'} ${overlay ? 'hero--overlay surface-deep' : `surface-${solution ? 'deep' : 'base'}`}`}
       aria-labelledby="page-title"
@@ -96,6 +98,9 @@ function HeroView({ block, crumbs, path, hasCapabilities, formId }: { block: Ext
         )}
       </div>
     </section>
+    {/* il reticolo ha senso solo dove la hero ha un bordo visibile: fascia scura, foto o video */}
+    {(overlay || solution) && <Reticolo />}
+    </>
   )
 }
 

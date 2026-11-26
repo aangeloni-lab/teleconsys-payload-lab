@@ -4,6 +4,7 @@ import { Actions } from '../ActionLink';
 import { BandArtwork } from '../Artwork';
 import { BackgroundVideo } from '../BackgroundVideo';
 import { PeopleFrames } from '../PeopleFrames';
+import { Reticolo } from '../Reticolo';
 
 export function Hero({ block }: { block: HeroBlock }) {
   const surface = block.surface ?? 'base';
@@ -11,6 +12,7 @@ export function Hero({ block }: { block: HeroBlock }) {
   // con un video vero il testo sta sopra il filmato, come nei banner di WordPress
   const overlay = block.visual === 'band' && !!block.video;
   return (
+    <>
     <section
       className={`hero hero--${block.variant} ${overlay ? 'hero--overlay surface-deep' : `surface-${surface}`}`}
       aria-labelledby="page-title"
@@ -73,5 +75,7 @@ export function Hero({ block }: { block: HeroBlock }) {
         )}
       </div>
     </section>
+    {(overlay || surface === 'deep') && <Reticolo />}
+    </>
   );
 }
