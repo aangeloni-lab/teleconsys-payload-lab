@@ -504,6 +504,7 @@
   width: 100%;
   height: auto;
   transform: scaleX(-1);
+  opacity: 0.5;
 }
 .hero__inner { position: relative; z-index: 2; }
 /* su smartphone resta, più piccolo: copre l'angolo in alto a sinistra sopra il percorso */
