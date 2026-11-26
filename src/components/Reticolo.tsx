@@ -2,8 +2,7 @@
  * Il reticolo arancione delle testate di NOW e INSIDE, ridisegnato in vettoriale
  * (public/brand/teleconsys-reticolo.svg). Sta dentro la hero, in alto a sinistra,
  * specchiato in orizzontale: la parte più larga va a sinistra e "pende" dal bordo
- * superiore del banner, dietro il testo. Decorativo: nascosto ai lettori di schermo
- * e sotto i 768 px.
+ * superiore del banner, dietro il testo. Decorativo: nascosto ai lettori di schermo.
  */
 export function Reticolo() {
   return (
