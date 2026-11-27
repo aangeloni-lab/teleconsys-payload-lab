@@ -129,3 +129,12 @@ export const formButtonLabels: Record<string, string> = {
   '3d199733-5963-466e-aa72-bdb766eb2017': 'Iscriviti alla newsletter',
   '7fcd17e9-751e-4ca5-90ed-2d96aa5d8d47': 'Invia la tua candidatura',
 };
+
+// Canali social, gli stessi della barra in alto del sito WordPress (verificati il 27/11/2026)
+export const socialLinks = [
+  { label: 'LinkedIn', href: 'https://it.linkedin.com/company/teleconsys', icon: 'linkedin' },
+  { label: 'Instagram', href: 'https://www.instagram.com/teleconsys_official/', icon: 'instagram' },
+  { label: 'Facebook', href: 'https://it-it.facebook.com/teleconsys/', icon: 'facebook' },
+  { label: 'X', href: 'https://x.com/Teleconsys', icon: 'x' },
+  { label: 'YouTube', href: 'https://www.youtube.com/@teleconsysspa3284', icon: 'youtube' },
+] as const

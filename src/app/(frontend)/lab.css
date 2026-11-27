@@ -588,3 +588,18 @@
   .needs, .products { grid-template-columns: minmax(0, 1fr); }
   .highlight__img { max-height: 220px; }
 }
+
+/* Barra in alto con newsletter, email e social (come sul sito WordPress) */
+.topbar { background: var(--blu-marchio); color: #fff; font-size: var(--step--1); }
+.topbar__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); min-height: 40px; }
+.topbar__left { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); }
+.topbar__link { color: #fff; text-decoration: none; }
+.topbar__link:hover, .topbar__link:focus-visible { color: var(--arancio-chiaro); text-decoration: underline; }
+.topbar__social { list-style: none; margin: 0; padding: 0; display: flex; gap: var(--space-1); }
+.topbar__icon { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; color: #fff; }
+.topbar__icon:hover, .topbar__icon:focus-visible { color: var(--arancio-chiaro); background: rgba(255, 255, 255, 0.08); }
+.topbar a:focus-visible { outline: 2px solid var(--arancio-chiaro); outline-offset: 2px; }
+@media (max-width: 48rem) {
+  .topbar__mail, .topbar__long { display: none; }
+  .topbar__link { text-transform: capitalize; }
+}
