@@ -624,3 +624,7 @@
 .section.surface-deep:has(+ .section.surface-deep) {
   padding-bottom: calc(var(--section-space) * 0.65);
 }
+
+/* immagine e testo senza immagine: il testo prende tutta la larghezza invece di lasciare vuota metà riga */
+.lab-feature:has(> .lab-feature__media:empty) { grid-template-columns: minmax(0, 1fr); }
+.lab-feature:has(> .lab-feature__media:empty) .lab-feature__text { max-width: 72ch; }
