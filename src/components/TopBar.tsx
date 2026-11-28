@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { company, socialLinks } from '@/lib/nav'
+import { socialLinks } from '@/lib/nav'
 
 /* Icone essenziali disegnate a tratto pieno, 20x20, colore dal testo (currentColor). */
 const icons: Record<string, React.ReactNode> = {
@@ -16,7 +16,6 @@ export function TopBar() {
       <div className="container topbar__inner">
         <div className="topbar__left">
           <Link href="/newsletter/#modulo" className="topbar__link"><span className="topbar__long">Iscriviti alla </span>newsletter</Link>
-          <a href={`mailto:${company.email}`} className="topbar__link topbar__mail">{company.email}</a>
         </div>
         <ul className="topbar__social" aria-label="Teleconsys sui social">
           {socialLinks.map((s) => (
