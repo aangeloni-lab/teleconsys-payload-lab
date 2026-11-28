@@ -226,6 +226,7 @@ export interface Page {
                   id?: string | null;
                 }[]
               | null;
+            note?: string | null;
             id?: string | null;
             blockName?: string | null;
             blockType: 'section';

@@ -131,6 +131,7 @@ function SectionView({ block, id, surface }: { block: Extract<LayoutBlock, { blo
         {!!block.actions?.length && (
           <div className="lab-text__actions">
             <Actions actions={toActions(block.actions)} />
+            {block.note && <p className="lab-text__note">{block.note}</p>}
           </div>
         )}
         {block.aside && (

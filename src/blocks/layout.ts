@@ -57,6 +57,12 @@ export const SectionBlock: Block = {
     },
     { name: 'image', type: 'upload', relationTo: 'media', label: 'Immagine a lato' },
     actions,
+    {
+      name: 'note',
+      type: 'text',
+      label: 'Nota sotto i pulsanti',
+      admin: { description: 'Facoltativa: una riga breve sotto i pulsanti, per esempio garanzie o certificazioni.' },
+    },
   ],
 }
 
