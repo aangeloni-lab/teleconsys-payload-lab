@@ -151,7 +151,7 @@ function SectionView({ block, id, surface }: { block: Extract<LayoutBlock, { blo
 
 function FeaturesView({ block, id, surface }: { block: Extract<LayoutBlock, { blockType: 'features' }>; id: string; surface: Surface }) {
   return (
-    <Section id={id} surface={surface} className="lab-features">
+    <Section id={id} surface={surface} className={`lab-features${block.mediaFit === 'contain' ? ' lab-features--contain' : ''}`}>
       {block.heading ? (
         <div className="section-head">
           <div className="lab-head">

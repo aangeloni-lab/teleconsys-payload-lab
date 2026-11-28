@@ -73,6 +73,17 @@ export const FeaturesBlock: Block = {
     cue,
     heading,
     {
+      name: 'mediaFit',
+      type: 'select',
+      label: 'Formato immagini',
+      defaultValue: 'cover',
+      options: [
+        { label: 'Riempi il riquadro 4:3 (può ritagliare)', value: 'cover' },
+        { label: 'Foto intera in riquadro 3:2 (nessun taglio)', value: 'contain' },
+      ],
+      admin: { description: 'Per foto di eventi con proporzioni diverse conviene "Foto intera".' },
+    },
+    {
       name: 'items',
       type: 'array',
       label: 'Elementi',
