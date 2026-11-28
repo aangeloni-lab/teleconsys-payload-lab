@@ -80,6 +80,7 @@ export const FeaturesBlock: Block = {
       options: [
         { label: 'Riempi il riquadro 4:3 (può ritagliare)', value: 'cover' },
         { label: 'Foto intera in riquadro 3:2 (nessun taglio)', value: 'contain' },
+        { label: 'Proporzioni originali (schermate, grafici)', value: 'natural' },
       ],
       admin: { description: 'Per foto di eventi con proporzioni diverse conviene "Foto intera".' },
     },

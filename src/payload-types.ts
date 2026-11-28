@@ -264,7 +264,7 @@ export interface Page {
                   id?: string | null;
                 }[]
               | null;
-            mediaFit?: ('cover' | 'contain') | null;
+            mediaFit?: ('cover' | 'contain' | 'natural') | null;
             id?: string | null;
             blockName?: string | null;
             blockType: 'features';
