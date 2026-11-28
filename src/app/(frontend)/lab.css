@@ -611,3 +611,16 @@
 /* immagine e testo: un logo o un contrassegno resta intero (es. Qualifica QC1 su ZEUS) */
 .lab-feature__media--logo { display: flex; align-items: center; justify-content: center; background: var(--pietra); }
 .lab-feature__media--logo .lab-img { object-fit: contain; width: 78%; height: 78%; }
+
+/* Due sezioni consecutive con lo stesso sfondo: il vuoto tra le due si dimezza
+   (prima si sommavano i due margini pieni; audit 1.2, punti 7, 10 e 17) */
+.section.surface-base + .section.surface-base,
+.section.surface-raised + .section.surface-raised,
+.section.surface-deep + .section.surface-deep {
+  padding-top: calc(var(--section-space) * 0.35);
+}
+.section.surface-base:has(+ .section.surface-base),
+.section.surface-raised:has(+ .section.surface-raised),
+.section.surface-deep:has(+ .section.surface-deep) {
+  padding-bottom: calc(var(--section-space) * 0.65);
+}
