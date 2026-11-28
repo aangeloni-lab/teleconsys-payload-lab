@@ -603,3 +603,7 @@
   .topbar__mail, .topbar__long { display: none; }
   .topbar__link { text-transform: capitalize; }
 }
+
+/* paragrafo di soli link mostrato come pulsanti (RichContent) */
+.rich .rich__actions { margin-block: var(--space-4); }
+.rich .rich__actions .btn { text-decoration: none; }

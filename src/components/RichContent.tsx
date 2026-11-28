@@ -5,6 +5,30 @@ import { slugify, textOf } from '@/lib/strati-data'
 // I titoli h2 ricevono un id, così l'indice "In questo articolo" porta alla sezione giusta.
 const converters: JSXConvertersFunction = ({ defaultConverters }) => ({
   ...defaultConverters,
+  // Un paragrafo fatto solo di link (es. "Bilancio 2024  Bilancio 2023") diventa una fila di pulsanti:
+  // scritti in riga sembravano un unico collegamento (audit 1.2, punto 1).
+  paragraph: (args) => {
+    const kids = ((args.node.children ?? []) as any[]).filter((c) => !(c.type === 'text' && !String(c.text).trim()))
+    const links = kids.filter((c) => (c.type === 'link' || c.type === 'autolink') && c.fields?.url)
+    if (kids.length > 1 && links.length === kids.length) {
+      return (
+        <div className="actions rich__actions">
+          {links.map((l, i) => (
+            <a
+              key={i}
+              className={`btn ${i === 0 ? 'btn--primary' : 'btn--secondary'}`}
+              href={l.fields.url}
+              {...(l.fields.newTab ? { target: '_blank', rel: 'noopener' } : {})}
+            >
+              {plain(l).trim()}
+            </a>
+          ))}
+        </div>
+      )
+    }
+    const P = defaultConverters.paragraph as any
+    return typeof P === 'function' ? P(args) : <p>{args.nodesToJSX({ nodes: args.node.children })}</p>
+  },
   heading: ({ node, nodesToJSX }) => {
     const Tag = node.tag as 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
     const level = Tag === 'h1' ? 'h2' : Tag // un solo h1 per pagina: quello del titolo
