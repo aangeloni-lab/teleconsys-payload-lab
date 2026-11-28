@@ -164,7 +164,8 @@ function FeaturesView({ block, id, surface }: { block: Extract<LayoutBlock, { bl
       <div className="lab-features__list">
         {block.items?.map((it, i) => (
           <article key={it.id ?? i} className={`lab-feature ${i % 2 ? 'lab-feature--flip' : ''}`}>
-            <div className="lab-feature__media">
+            {/* loghi e contrassegni (PNG/SVG non panoramici) si vedono interi, non ritagliati */}
+            <div className={`lab-feature__media${isLogo(it.image) ? ' lab-feature__media--logo' : ''}`}>
               <Img media={it.image} className="lab-img lab-img--cover" />
             </div>
             <div className="lab-feature__text article-body">

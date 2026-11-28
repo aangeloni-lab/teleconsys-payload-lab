@@ -607,3 +607,7 @@
 /* paragrafo di soli link mostrato come pulsanti (RichContent) */
 .rich .rich__actions { margin-block: var(--space-4); }
 .rich .rich__actions .btn { text-decoration: none; }
+
+/* immagine e testo: un logo o un contrassegno resta intero (es. Qualifica QC1 su ZEUS) */
+.lab-feature__media--logo { display: flex; align-items: center; justify-content: center; background: var(--pietra); }
+.lab-feature__media--logo .lab-img { object-fit: contain; width: 78%; height: 78%; }
