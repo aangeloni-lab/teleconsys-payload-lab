@@ -67,7 +67,7 @@ export const primaryNav: NavSection[] = [
   {
     id: 'solutions',
     label: 'Solutions',
-    overview: { label: 'Tutte le aree', href: '/#offerta' },
+    overview: { label: 'Tutte le aree', href: '/#da-dove-partire' },
     groups: [{ label: 'Aree di offerta', links: solutionLinks }],
   },
   {

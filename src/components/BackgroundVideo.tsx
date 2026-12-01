@@ -36,7 +36,7 @@ export function BackgroundVideo({ src, poster, className }: { src: string; poste
     <div className={`bgvideo ${className ?? ''}`}>
       <video ref={ref} src={src} poster={poster} muted loop playsInline preload="metadata" aria-hidden="true" tabIndex={-1} />
       <button type="button" className="bgvideo__toggle" onClick={toggle}>
-        {playing ? 'Pausa video' : 'Avvia video'}
+        {playing ? 'Pausa video' : 'Riproduci video'}
       </button>
     </div>
   )

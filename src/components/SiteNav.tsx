@@ -92,8 +92,9 @@ export function SiteNav() {
                       <div className="mega__groups">
                         {section.groups.map((g) => (
                           <div key={g.label} className={`mega__group ${g.links.length > 6 ? 'mega__group--wide' : ''}`}>
-                            <h2 className="mega__group-label">{g.label}</h2>
-                            <ul>
+                            {/* con un solo gruppo l'etichetta non aggiunge nulla (audit 1.3, punto 7) */}
+                            {section.groups.length > 1 && <h2 className="mega__group-label">{g.label}</h2>}
+                            <ul aria-label={g.label}>
                               {g.links.map((l) => (
                                 <li key={l.href}>
                                   <Link href={l.href} aria-current={pathname === pathOf(l.href) && !l.href.includes('?') ? 'page' : undefined}>
@@ -180,8 +181,8 @@ export function SiteNav() {
                         </details>
                       ) : (
                         <div key={g.label} className="mobile-nav__group">
-                          <p className="mobile-nav__group-label">{g.label}</p>
-                          <ul>
+                          {section.groups.length > 1 && <p className="mobile-nav__group-label">{g.label}</p>}
+                          <ul aria-label={g.label}>
                             {g.links
                               .filter((l) => l.href !== section.overview.href)
                               .map((l) => (

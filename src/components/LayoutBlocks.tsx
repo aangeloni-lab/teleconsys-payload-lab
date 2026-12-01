@@ -186,6 +186,12 @@ function FeaturesView({ block, id, surface }: { block: Extract<LayoutBlock, { bl
   )
 }
 
+/** Nel testo semplice delle schede, **parola** diventa grassetto (es. le Business Unit in Think, Build e Run). */
+function withBold(text: string): React.ReactNode {
+  const parts = text.split(/\*\*(.+?)\*\*/g)
+  return parts.length === 1 ? text : parts.map((p, i) => (i % 2 ? <strong key={i}>{p}</strong> : p))
+}
+
 function CardsView({ block, id, surface }: { block: Extract<LayoutBlock, { blockType: 'cards' }>; id: string; surface: Surface }) {
   const items = block.items ?? []
   const head = (
@@ -253,7 +259,7 @@ function CardsView({ block, id, surface }: { block: Extract<LayoutBlock, { block
             {c.body && (
               <div className="lab-card__body">
                 {c.body.split(/\n\n+/).map((p, k) => (
-                  <p key={k}>{p}</p>
+                  <p key={k}>{withBold(p)}</p>
                 ))}
               </div>
             )}
