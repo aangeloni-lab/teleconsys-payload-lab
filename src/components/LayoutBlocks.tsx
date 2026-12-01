@@ -88,9 +88,8 @@ function HeroView({ block, crumbs, path, hasCapabilities, formId }: { block: Ext
         {solution && (
           <nav className="stack" aria-label="Aree di offerta">
             <ul className="stack__list">
-              {solutionLinks
-                .filter((l) => l.href !== '/consulting/')
-                .map((item, i) => (
+              {/* Consulting compare nella pila anche se ha un banner suo (non è una pagina "soluzione") */}
+              {solutionLinks.map((item, i) => (
                   <li key={item.href} className={`stack__plate ${item.href === path ? 'is-current' : ''}`} style={{ ['--i' as string]: i }}>
                     <Link href={item.href} aria-current={item.href === path ? 'page' : undefined}>{item.label}</Link>
                   </li>
