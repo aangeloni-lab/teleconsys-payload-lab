@@ -498,14 +498,12 @@
   margin-block: var(--space-6);
   padding: var(--space-6);
   border-radius: var(--radius-plate);
-  background: var(--blu-scuro);
-  border-left: 4px solid var(--accent);
+  background: rgba(255, 255, 255, 0.08);
   scroll-margin-top: 6rem;
 }
 .site-footer__contacts-panel .site-footer__contacts { padding-block: 0; border-bottom: 0; }
 .site-footer__contacts-title { font-size: var(--step-1); margin-bottom: var(--space-5); }
 .site-footer__contacts-panel .site-footer__office { color: var(--text); }
-.site-footer__contacts-panel:target { outline: 2px solid var(--accent); outline-offset: 4px; }
 #modulo { scroll-margin-top: 6rem; }
 
 /* Reticolo arancione (dalle testate di NOW e INSIDE): in alto a sinistra nel banner,
