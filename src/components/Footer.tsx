@@ -29,7 +29,9 @@ export function Footer() {
             ))}
           </nav>
         </div>
-        <div id="contatti" className="site-footer__contacts" aria-label="Sedi e recapiti">
+        <section id="contatti" className="site-footer__contacts-panel" aria-labelledby="contatti-title">
+          <h2 id="contatti-title" className="site-footer__contacts-title">Contatti</h2>
+          <div className="site-footer__contacts">
           {offices.map((o) => (
             <address key={o.label} className="site-footer__office">
               <span className="site-footer__heading">{o.label}</span>
@@ -39,7 +41,7 @@ export function Footer() {
             </address>
           ))}
           <address className="site-footer__office">
-            <span className="site-footer__heading">Contatti</span>
+            <span className="site-footer__heading">Recapiti</span>
             <span>
               Email <a href={`mailto:${company.email}`}>{company.email}</a>
             </span>
@@ -51,7 +53,8 @@ export function Footer() {
             </span>
             <span>Fax {company.fax}</span>
           </address>
-        </div>
+          </div>
+        </section>
         <nav className="site-footer__legal" aria-label="Governance e note legali">
           <ul>
             {legalLinks.map((l) => (
