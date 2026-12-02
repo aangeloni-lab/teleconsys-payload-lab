@@ -214,7 +214,10 @@ function CardsView({ block, id, surface }: { block: Extract<LayoutBlock, { block
           {items.map((c, i) => (
             <li key={c.id ?? i} className={`capability ${c.href ? 'capability--link' : ''}`}>
               <span className="capability__num" aria-hidden="true">{c.position || String(i + 1).padStart(2, '0')}</span>
-              <h3 className="capability__title">{title(c.title, c.href)}</h3>
+              <h3 className="capability__title">
+                {title(c.title, c.href)}
+                {c.href && <span className="capability__arrow" aria-hidden="true"> →</span>}
+              </h3>
               {c.body ? <p className="capability__note lab-capability__body">{c.body}</p> : c.href ? <span className="capability__note lab-capability__go" aria-hidden="true">Approfondisci</span> : <span />}
             </li>
           ))}
@@ -227,7 +230,7 @@ function CardsView({ block, id, surface }: { block: Extract<LayoutBlock, { block
     return (
       <Section id={id} surface={surface} className="lab-people-section">
         {head}
-        <ul className="lab-people">
+        <ul className={`lab-people lab-people--n${items.length}`}>
           {items.map((c, i) => (
             <li key={c.id ?? i} className="lab-person">
               <Img media={c.image} className="lab-person__img" />
