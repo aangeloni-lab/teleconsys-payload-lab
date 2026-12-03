@@ -23,7 +23,7 @@ NEXT_OUTPUT=standalone PAYLOAD_SECRET=solo-compilazione DATABASE_URL=file:/tmp/c
 OUT="$WORK/pacchetto"
 cp -rL .next/standalone "$OUT"
 cp -r .next/static "$OUT/.next/static"
-cp -r public "$OUT/public"
+mkdir -p "$OUT/public" && cp -r public/. "$OUT/public/"
 cp scripts/seeweb/app.cjs "$OUT/app.cjs"
 # Contenuti e script di migrazione non servono sul server
 rm -rf "$OUT/data" "$OUT/scripts" "$OUT/railway.json" "$OUT/AGENTS.md"
