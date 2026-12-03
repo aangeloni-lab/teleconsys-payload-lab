@@ -663,3 +663,7 @@
 
 /* titolo della sezione nel menu a tendina quando non è un collegamento */
 p.mega__overview-link:hover { text-decoration: none; }
+
+/* Spazio verticale tra le sezioni ridotto di circa un quarto (audit 1.4, punto 2: spazi vuoti
+   segnalati in piu audit). Valore originale di Strati: clamp(3.5rem, 2.5rem + 5vw, 7.5rem) */
+:root { --section-space: clamp(3rem, 2rem + 3.5vw, 5rem); }
