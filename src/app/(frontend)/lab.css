@@ -660,3 +660,6 @@
 /* proporzioni originali: nessun riquadro fisso, l'immagine si vede intera (schermate, grafici) */
 .lab-features--natural .lab-feature__media { aspect-ratio: auto; }
 .lab-features--natural .lab-feature__media .lab-img { width: 100%; height: auto; object-fit: initial; }
+
+/* titolo della sezione nel menu a tendina quando non è un collegamento */
+p.mega__overview-link:hover { text-decoration: none; }

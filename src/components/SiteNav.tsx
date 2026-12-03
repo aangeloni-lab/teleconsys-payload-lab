@@ -84,11 +84,18 @@ export function SiteNav() {
                   <div id={`mega-${section.id}`} className="mega" hidden={!open}>
                     <div className="container mega__inner">
                       <div className="mega__overview">
-                        {/* titolo una sola volta quando il collegamento ripete il nome della sezione (audit 1.3, verifica del punto 7) */}
-                        {section.overview.label !== section.label && <p className="mega__section">{section.label}</p>}
-                        <Link href={section.overview.href} className="mega__overview-link">
-                          {section.overview.label}
-                        </Link>
+                        {/* Il collegamento grande a sinistra si mostra solo se porta a una pagina che non è già nell'elenco
+                            (es. "Tutte le aree"); altrimenti a sinistra resta solo il nome della sezione (audit 1.3 e 1.4) */}
+                        {section.groups.some((g) => g.links.some((l) => l.href === section.overview.href)) ? (
+                          <p className="mega__overview-link">{section.label}</p>
+                        ) : (
+                          <>
+                            {section.overview.label !== section.label && <p className="mega__section">{section.label}</p>}
+                            <Link href={section.overview.href} className="mega__overview-link">
+                              {section.overview.label}
+                            </Link>
+                          </>
+                        )}
                       </div>
                       <div className="mega__groups">
                         {section.groups.map((g) => (
