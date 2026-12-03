@@ -708,3 +708,15 @@ ul.capabilities { list-style: none; padding-left: 0; }
 .capability__num:not(.capability__num--symbol) { line-height: 1.12; }
 .lab-capability__body p { margin: 0; }
 .lab-cards--media .lab-card > .lab-more { padding-inline: 0.75rem; margin-inline: var(--space-6); }
+
+/* Intestazioni di sezione (3/12): il paragrafo a destra si allinea alla prima riga del titolo
+   (linea di base), non all'etichetta sopra il titolo né al bordo alto del blocco. */
+@media (min-width: 768px) {
+  .section-head { align-items: baseline; }
+  .section-head > .lab-head { display: contents; }
+  .section-head > .lab-head > .lab-cue,
+  .section-head .section-head__title { grid-column: 1; }
+  .section-head > .section-head__intro { grid-column: 2; grid-row: 1; }
+  .section-head:has(> .lab-head > .lab-cue) { row-gap: var(--space-3); }
+  .section-head:has(> .lab-head > .lab-cue) > .section-head__intro { grid-row: 2; }
+}
