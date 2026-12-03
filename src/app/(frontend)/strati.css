@@ -624,7 +624,7 @@ main:focus {
   display: grid;
   grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
   gap: var(--space-5) var(--gap);
-  align-items: end;
+  align-items: start; /* titolo e paragrafo allineati in alto (3/12) */
   margin-bottom: var(--space-7);
 }
 .section-head__title {
