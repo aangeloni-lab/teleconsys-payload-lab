@@ -7,6 +7,9 @@ const __filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(__filename)
 
 const nextConfig: NextConfig = {
+  // Solo per l'hosting Seeweb (Plesk/Passenger): pacchetto autonomo con le sole dipendenze usate.
+  // Su Railway la variabile non c'è e la compilazione resta quella di sempre.
+  ...(process.env.NEXT_OUTPUT === 'standalone' ? { output: 'standalone' as const } : {}),
   // Le barre finali degli URL le gestisce src/proxy.ts, come faceva WordPress
   skipTrailingSlashRedirect: true,
   // Finché il sito è privato, nessun motore di ricerca deve indicizzarlo

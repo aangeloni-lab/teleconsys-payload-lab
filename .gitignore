@@ -57,3 +57,6 @@ node_modules/
 *.zip
 /inventario.json
 /data/backups
+
+# pacchetti per Seeweb
+/dist/
