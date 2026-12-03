@@ -12,6 +12,30 @@
  */
 const http = require('node:http')
 const net = require('node:net')
+const fs = require('node:fs')
+const path = require('node:path')
+
+// Registro di avvio in un file (LOG_AVVIO), perché sull'hosting condiviso l'output di Passenger non è
+// leggibile dal pannello. Riceve anche console.log/console.error e gli errori non gestiti.
+if (process.env.LOG_AVVIO) {
+  const file = path.resolve(__dirname, process.env.LOG_AVVIO)
+  const write = (lvl, args) => {
+    try {
+      const msg = args.map((a) => (a instanceof Error ? a.stack : typeof a === 'string' ? a : JSON.stringify(a))).join(' ')
+      fs.appendFileSync(file, `${new Date().toISOString()} [${lvl}] ${msg}\n`)
+    } catch {}
+  }
+  const log = console.log.bind(console)
+  const err = console.error.bind(console)
+  console.log = (...a) => (write('info', a), log(...a))
+  console.warn = (...a) => (write('warn', a), err(...a))
+  console.error = (...a) => (write('errore', a), err(...a))
+  process.on('uncaughtException', (e) => (write('eccezione', [e]), process.exit(1)))
+  process.on('unhandledRejection', (e) => write('promessa', [e]))
+  write('info', [
+    `avvio pid ${process.pid}, node ${process.version} ${process.arch}, cwd ${process.cwd()}, passenger ${typeof PhusionPassenger !== 'undefined'}, OPENSSL_CONF=${process.env.OPENSSL_CONF}, DATABASE_URL=${process.env.DATABASE_URL}, segreto ${process.env.PAYLOAD_SECRET ? 'presente' : 'MANCANTE'}`,
+  ])
+}
 
 const underPassenger = typeof PhusionPassenger !== 'undefined'
 const PORT = Number(process.env.PORTA_INTERNA || process.env.PORT || 38471)
