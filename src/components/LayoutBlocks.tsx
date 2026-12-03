@@ -222,11 +222,12 @@ function CardsView({ block, id, surface }: { block: Extract<LayoutBlock, { block
                   <img src="/brand/teleconsys-symbol.svg" alt="" width={30} height={14} />
                 </span>
               )}
-              <h3 className="capability__title">
-                {title(c.title, c.href)}
-                {c.href && <span className="capability__arrow" aria-hidden="true"> →</span>}
-              </h3>
-              {c.body ? <p className="capability__note lab-capability__body">{c.body}</p> : c.href ? <span className="capability__note lab-capability__go" aria-hidden="true">Approfondisci</span> : <span />}
+              <h3 className="capability__title">{title(c.title, c.href)}</h3>
+              <div className="capability__note lab-capability__body">
+                {c.body && <p>{c.body}</p>}
+                {/* le voci con una pagina di approfondimento lo dicono con un pulsantino, non con la sottolineatura */}
+                {c.href && <span className="capability__btn" aria-hidden="true">Approfondisci</span>}
+              </div>
             </li>
           ))}
         </List>
@@ -279,6 +280,11 @@ function CardsView({ block, id, surface }: { block: Extract<LayoutBlock, { block
               <a className="lab-more" href={c.href} target="_blank" rel="noopener">
                 {/attestazione di conformità/i.test(c.body ?? '') ? 'Visualizza l’attestazione' : /^(ISO|UNI)/i.test(c.title ?? '') ? 'Visualizza il certificato' : 'Apri il PDF'}
               </a>
+            )}
+            {c.href && !/\.pdf($|\?)/i.test(c.href) && (
+              <Link className="lab-more" href={c.href} aria-hidden="true" tabIndex={-1}>
+                Approfondisci
+              </Link>
             )}
           </li>
         ))}

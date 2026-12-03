@@ -157,22 +157,33 @@
 .lab-feature__text { display: grid; gap: var(--space-4); align-content: start; }
 .lab-feature__title { font-size: var(--step-3); line-height: 1.12; letter-spacing: -0.024em; }
 .lab-feature__title a { text-decoration: none; }
-.lab-more {
-  justify-self: start;
-  font-weight: 600;
-  text-decoration: underline;
-  text-decoration-color: var(--accent);
-  text-underline-offset: 0.25em;
-}
+
 
 /* Elenco numerato di capacità: con il link la riga intera è cliccabile */
 .capability--link { position: relative; }
-/* le voci con una pagina di approfondimento si riconoscono anche senza passarci sopra: sottolineatura e freccia */
-.capability--link .capability__title a { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 0.15em; }
-.capability__arrow { color: var(--accent); }
+/* nessuna sottolineatura sui titoli: il collegamento è segnalato dal pulsantino "Approfondisci" */
+.capability--link .capability__title a { text-decoration: none; }
 .capability--link .capability__title a::after { content: ""; position: absolute; inset: 0; }
-.capability--link:hover .capability__title a,
-.capability--link:focus-within .capability__title a { text-decoration: underline; text-decoration-color: var(--accent); }
+/* pulsantino "Approfondisci" (elenchi e schede) */
+.capability__btn,
+.lab-more {
+  display: inline-block;
+  justify-self: start;
+  margin-top: var(--space-2);
+  padding: 0.2rem 0.75rem;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--accent-text);
+  text-decoration: none;
+}
+.capability--link:hover .capability__btn,
+.capability--link:focus-within .capability__btn,
+.lab-more:hover,
+.lab-more:focus-visible { background: var(--accent); color: var(--on-accent, #fff); }
 .lab-capability__go { font-style: normal; font-weight: 600; color: var(--accent-text); }
 .lab-capability__go::after { content: " →"; }
 .lab-capability__body { font-style: normal; justify-self: start; }
@@ -208,7 +219,7 @@
 }
 .lab-card__title { font-size: var(--step-1); line-height: 1.25; }
 .lab-card__title a { text-decoration: none; }
-.lab-card__title a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+.lab-card__title a:hover { text-decoration: none; }
 .lab-card__body { display: grid; gap: var(--space-3); color: var(--text-muted); font-size: 0.97rem; line-height: 1.55; }
 
 /* Persone */
@@ -685,3 +696,15 @@ ul.capabilities { list-style: none; padding-left: 0; }
 @media (max-width: 899px) {
   .capability { grid-template-columns: 2.75rem minmax(0, 1fr); }
 }
+
+/* simbolo allineato alla prima riga del titolo, anche quando la descrizione va su più righe */
+.capability { align-items: start; }
+.capability__num--symbol {
+  align-self: start;
+  font-size: clamp(1.15rem, 1.05rem + 0.45vw, 1.45rem);
+  line-height: 1.12;
+  height: 1.12em;
+}
+.capability__num:not(.capability__num--symbol) { line-height: 1.12; }
+.lab-capability__body p { margin: 0; }
+.lab-cards--media .lab-card > .lab-more { padding-inline: 0.75rem; margin-inline: var(--space-6); }
