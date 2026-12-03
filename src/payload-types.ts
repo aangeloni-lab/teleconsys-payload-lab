@@ -277,6 +277,7 @@ export interface Page {
             heading?: string | null;
             intro?: string | null;
             variant?: ('capabilities' | 'boxes' | 'people' | 'media') | null;
+            marker?: ('symbol' | 'numbers') | null;
             items?:
               | {
                   position?: string | null;

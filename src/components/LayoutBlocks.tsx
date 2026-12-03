@@ -210,10 +210,18 @@ function CardsView({ block, id, surface }: { block: Extract<LayoutBlock, { block
     return (
       <Section id={id} surface={surface} className="section--capabilityIndex">
         {head}
-        <ol className="capabilities">
+        {/* con il simbolo l'elenco non ha un ordine: <ul>; con i numeri resta <ol> */}
+        {(() => { const List = block.marker === 'numbers' ? 'ol' : 'ul'; return (
+        <List className="capabilities">
           {items.map((c, i) => (
             <li key={c.id ?? i} className={`capability ${c.href ? 'capability--link' : ''}`}>
-              <span className="capability__num" aria-hidden="true">{c.position || String(i + 1).padStart(2, '0')}</span>
+              {block.marker === 'numbers' ? (
+                <span className="capability__num" aria-hidden="true">{c.position || String(i + 1).padStart(2, '0')}</span>
+              ) : (
+                <span className="capability__num capability__num--symbol" aria-hidden="true">
+                  <img src="/brand/teleconsys-symbol.svg" alt="" width={30} height={14} />
+                </span>
+              )}
               <h3 className="capability__title">
                 {title(c.title, c.href)}
                 {c.href && <span className="capability__arrow" aria-hidden="true"> →</span>}
@@ -221,7 +229,8 @@ function CardsView({ block, id, surface }: { block: Extract<LayoutBlock, { block
               {c.body ? <p className="capability__note lab-capability__body">{c.body}</p> : c.href ? <span className="capability__note lab-capability__go" aria-hidden="true">Approfondisci</span> : <span />}
             </li>
           ))}
-        </ol>
+        </List>
+        ) })()}
       </Section>
     )
   }

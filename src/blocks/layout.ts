@@ -119,6 +119,20 @@ export const CardsBlock: Block = {
       ],
     },
     {
+      name: 'marker',
+      type: 'select',
+      defaultValue: 'symbol',
+      label: 'Segno davanti a ogni voce',
+      admin: {
+        condition: (_, sibling) => sibling?.variant === 'capabilities',
+        description: 'Numeri solo quando le voci sono passaggi in sequenza (fasi, passi); altrimenti il simbolo del logo.',
+      },
+      options: [
+        { label: 'Simbolo del logo', value: 'symbol' },
+        { label: 'Numeri (01, 02…)', value: 'numbers' },
+      ],
+    },
+    {
       name: 'items',
       type: 'array',
       label: 'Schede',

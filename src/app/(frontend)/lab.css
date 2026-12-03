@@ -667,3 +667,8 @@ p.mega__overview-link:hover { text-decoration: none; }
 /* Spazio verticale tra le sezioni ridotto di circa un quarto (audit 1.4, punto 2: spazi vuoti
    segnalati in piu audit). Valore originale di Strati: clamp(3.5rem, 2.5rem + 5vw, 7.5rem) */
 :root { --section-space: clamp(3rem, 2rem + 3.5vw, 5rem); }
+
+/* Elenchi senza sequenza: il simbolo del logo al posto del numero (scelta "Segno" nel blocco Schede) */
+ul.capabilities { list-style: none; padding-left: 0; }
+.capability__num--symbol { display: inline-flex; align-items: center; align-self: center; }
+.capability__num--symbol img { display: block; width: 1.9rem; height: auto; }
