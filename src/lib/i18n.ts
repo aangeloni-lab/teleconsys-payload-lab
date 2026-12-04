@@ -156,3 +156,16 @@ export function t(s: string, locale: Locale): string {
 export function alternates(pathIt: string) {
   return { it: pathIt, en: localizeHref(pathIt, 'en') }
 }
+
+/**
+ * Lingua di un indirizzo e indirizzi della stessa pagina nelle due lingue (lato client e server).
+ * `en` è null per le pagine solo italiane (Insights e articoli, elencati in `italianOnly`).
+ */
+export function languageTargets(pathname: string, italianOnly: string[] | Set<string> = []) {
+  const locale = localeFromPath(pathname)
+  const it = stripLocale(pathname) || '/'
+  const withSlash = it.endsWith('/') ? it : `${it}/`
+  const set = italianOnly instanceof Set ? italianOnly : new Set(italianOnly)
+  const onlyIt = italianOnlyPaths.includes(withSlash) || set.has(withSlash)
+  return { locale, it, en: onlyIt ? null : localizeHref(it, 'en') }
+}

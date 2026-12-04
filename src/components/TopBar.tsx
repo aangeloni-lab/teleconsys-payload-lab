@@ -12,7 +12,7 @@ const icons: Record<string, React.ReactNode> = {
   youtube: <path d="M18.6 6.2a2.2 2.2 0 0 0-1.6-1.6C15.6 4.2 10 4.2 10 4.2s-5.6 0-7 .4a2.2 2.2 0 0 0-1.6 1.6C1 7.6 1 10 1 10s0 2.4.4 3.8a2.2 2.2 0 0 0 1.6 1.6c1.4.4 7 .4 7 .4s5.6 0 7-.4a2.2 2.2 0 0 0 1.6-1.6c.4-1.4.4-3.8.4-3.8s0-2.4-.4-3.8ZM8.2 12.6V7.4l4.7 2.6-4.7 2.6Z" />,
 }
 
-export function TopBar({ locale = 'it', it = '/', en = '/en/' }: { locale?: Locale; it?: string; en?: string | null }) {
+export function TopBar({ locale = 'it', italianOnly = [] }: { locale?: Locale; italianOnly?: string[] }) {
   return (
     <div className="topbar">
       <div className="container topbar__inner">
@@ -20,7 +20,7 @@ export function TopBar({ locale = 'it', it = '/', en = '/en/' }: { locale?: Loca
           <Link href={localizeHref('/newsletter/#modulo', locale)} className="topbar__link"><span className="topbar__long">{t('Iscriviti alla', locale)} </span>{t('newsletter', locale)}</Link>
         </div>
         <div className="topbar__right">
-        <LanguageSwitch locale={locale} it={it} en={en} />
+        <LanguageSwitch italianOnly={italianOnly} />
         <ul className="topbar__social" aria-label={t('Teleconsys sui social', locale)}>
           {socialLinks.map((s) => (
             <li key={s.icon}>

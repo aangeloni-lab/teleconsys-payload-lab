@@ -1,6 +1,8 @@
-import Link from 'next/link'
+'use client'
 
-import type { Locale } from '@/lib/i18n'
+import { usePathname } from 'next/navigation'
+
+import { languageTargets } from '@/lib/i18n'
 
 /** Bandiera del Regno Unito (Union Jack), proporzioni 2:1. */
 function FlagUK() {
@@ -33,20 +35,23 @@ function FlagIT() {
 /**
  * Cambio lingua nella barra in alto, prima delle icone social: una bandierina porta
  * alla stessa pagina nell'altra lingua (Union Jack sulle pagine italiane, tricolore su quelle inglesi).
+ * Segue l'indirizzo corrente, quindi resta giusta anche dopo una navigazione interna.
+ * Collegamento normale (non Link di Next): il cambio lingua ricarica la pagina con il layout della lingua scelta.
  * Il nome della lingua è nel testo accessibile, perché la bandiera da sola indica un Paese, non una lingua.
  */
-export function LanguageSwitch({ locale, it, en }: { locale: Locale; it: string; en: string | null }) {
+export function LanguageSwitch({ italianOnly = [] }: { italianOnly?: string[] }) {
+  const { locale, it, en } = languageTargets(usePathname() || '/', italianOnly)
   if (locale === 'en') {
     return (
-      <Link href={it} lang="it" hrefLang="it" className="lang-flag" aria-label="Versione italiana" title="Versione italiana">
+      <a href={it} lang="it" hrefLang="it" className="lang-flag" aria-label="Versione italiana" title="Versione italiana">
         <FlagIT />
-      </Link>
+      </a>
     )
   }
   const label = en ? 'English version' : 'English version (home page)'
   return (
-    <Link href={en ?? '/en/'} lang="en" hrefLang="en" className="lang-flag" aria-label={label} title="English version">
+    <a href={en ?? '/en/'} lang="en" hrefLang="en" className="lang-flag" aria-label={label} title="English version">
       <FlagUK />
-    </Link>
+    </a>
   )
 }
