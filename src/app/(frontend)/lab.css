@@ -572,7 +572,7 @@
 .highlight__body { margin: 0; color: #dfe6ef; max-width: 46ch; line-height: 1.5; }
 .highlight__cta { margin-top: var(--space-2); }
 .highlight__media { position: relative; min-height: 100%; background: var(--blu-notte); }
-.highlight__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+.highlight__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block; }
 /* sfumatura che fonde la foto con il pannello blu */
 .highlight__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--blu-marchio) 0, rgba(30,63,104,0) 18%); pointer-events: none; }
 .highlights__dots { display: flex; gap: var(--space-2); margin-top: var(--space-4); }
