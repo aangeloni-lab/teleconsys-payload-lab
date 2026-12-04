@@ -1,8 +1,10 @@
 import type { Category, Media, Post } from '@/payload-types'
 import type { ContentEntry } from './types'
 
-export const fmtDate = (d?: string | null) =>
-  d ? new Date(d).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' }) : ''
+export const fmtDate = (d?: string | null, locale: 'it' | 'en' = 'it') =>
+  d
+    ? new Date(d).toLocaleDateString(locale === 'en' ? 'en-GB' : 'it-IT', { day: 'numeric', month: 'long', year: 'numeric' })
+    : ''
 
 export const mediaInfo = (m: unknown) => {
   const media = m as (Media & { focalX?: number | null; focalY?: number | null }) | null | undefined
@@ -23,13 +25,13 @@ export const shorten = (s: string, max = 220) => {
   return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,.;:–-]+$/, '') + '…'
 }
 
-export const toEntry = (post: Post): ContentEntry => ({
+export const toEntry = (post: Post, locale: 'it' | 'en' = 'it'): ContentEntry => ({
   kind: kindOf(post),
   title: post.title,
   summary: shorten(post.excerpt || ''),
   href: `/${post.slug}/`,
   image: mediaInfo(post.heroImage),
-  meta: fmtDate(post.publishedAt),
+  meta: fmtDate(post.publishedAt, locale),
 })
 
 // Testo semplice di un nodo Lexical (per indice dei contenuti e tempo di lettura).

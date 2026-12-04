@@ -47,7 +47,7 @@ export async function HomePage({ locale }: { locale: Locale }) {
   }
   const italianOnly = await italianOnlyPostPaths()
   const L = <T,>(v: T) => localizeLinks(v, locale, italianOnly)
-  const blocks = L(homeLayout(latest.docs.map(toEntry), assets, locale))
+  const blocks = L(homeLayout(latest.docs.map((d) => toEntry(d, locale)), assets, locale))
   const block = (id: string) => blocks.filter((b) => b.id === id)
 
   // immagini predefinite, cercate per nome file quando nell'admin non ne è scelta una
