@@ -87,12 +87,12 @@ function HeroView({ block, crumbs, path, hasCapabilities, formId, locale }: { bl
           <Actions actions={actions} />
         </div>
         {solution && (
-          <nav className="stack" aria-label="Aree di offerta">
+          <nav className="stack" aria-label={t('Aree di offerta', locale)}>
             <ul className="stack__list">
               {/* Consulting compare nella pila anche se ha un banner suo (non è una pagina "soluzione") */}
               {solutionLinks.map((item, i) => (
                   <li key={item.href} className={`stack__plate ${item.href === path ? 'is-current' : ''}`} style={{ ['--i' as string]: i }}>
-                    <Link href={item.href} aria-current={item.href === path ? 'page' : undefined}>{item.label}</Link>
+                    <Link href={localizeHref(item.href, locale)} aria-current={item.href === path ? 'page' : undefined}>{item.label}</Link>
                   </li>
                 ))}
             </ul>
