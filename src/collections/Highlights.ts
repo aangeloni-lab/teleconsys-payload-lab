@@ -1,5 +1,6 @@
 import type { CollectionConfig } from 'payload'
 import { publicRead } from '../access/publicRead'
+import { canPublish } from '../access/roles'
 
 /**
  * "In evidenza": le schede che scorrono nella fascia sotto l'apertura della home
@@ -14,7 +15,7 @@ export const Highlights: CollectionConfig = {
     defaultColumns: ['title', 'kind', 'startsAt', 'endsAt', 'order', 'active'],
     description: 'Schede della fascia "In evidenza" in home. Ne consigliamo al massimo 3 o 4 contemporaneamente.',
   },
-  access: { read: publicRead },
+  access: { read: publicRead, create: canPublish, update: canPublish, delete: canPublish },
   defaultSort: 'order',
   fields: [
     {

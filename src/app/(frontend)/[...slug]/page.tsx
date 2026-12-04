@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
+import { draftMode } from 'next/headers'
 import { notFound } from 'next/navigation'
 
 import { ArticleView, ListingView, PageView } from '@/components/views'
 import { listingVideoPaths } from '@/lib/home'
 import { mediaInfo } from '@/lib/strati-data'
 import { payloadClient } from '@/lib/payload'
+import { withPublished } from '@/lib/published'
 import type { Page } from '@/payload-types'
 
 export const dynamic = 'force-dynamic'
@@ -19,7 +21,15 @@ async function resolve(slug: string[]) {
   const page = await payload.find({ collection: 'pages', where: { path: { equals: path } }, limit: 1, depth: 2 })
   if (page.docs[0]) return { page: page.docs[0], payload }
   if (slug.length === 1) {
-    const post = await payload.find({ collection: 'posts', where: { slug: { equals: slug[0] } }, limit: 1, depth: 1 })
+    // in anteprima (pulsante dell'admin) si legge l'ultima bozza; altrimenti solo gli articoli pubblicati
+    const preview = (await draftMode()).isEnabled
+    const post = await payload.find({
+      collection: 'posts',
+      where: withPublished({ slug: { equals: slug[0] } }, preview),
+      draft: preview,
+      limit: 1,
+      depth: 1,
+    })
     if (post.docs[0]) return { post: post.docs[0], payload }
   }
   return { payload }
@@ -40,7 +50,7 @@ export default async function CatchAll({ params }: Props) {
   if (post) {
     const related = await payload.find({
       collection: 'posts',
-      where: { and: [{ category: { equals: (post.category as any)?.id ?? post.category } }, { id: { not_equals: post.id } }] },
+      where: withPublished({ and: [{ category: { equals: (post.category as any)?.id ?? post.category } }, { id: { not_equals: post.id } }] }),
       sort: '-publishedAt',
       limit: 3,
       depth: 1,
@@ -52,7 +62,7 @@ export default async function CatchAll({ params }: Props) {
   if (page.slug === 'news' || page.slug === 'magazine') {
     const cat = await payload.find({ collection: 'categories', where: { slug: { equals: page.slug } }, limit: 1 })
     const posts = cat.docs[0]
-      ? await payload.find({ collection: 'posts', where: { category: { equals: cat.docs[0].id } }, sort: '-publishedAt', limit: 300, depth: 1 })
+      ? await payload.find({ collection: 'posts', where: withPublished({ category: { equals: cat.docs[0].id } }), sort: '-publishedAt', limit: 300, depth: 1 })
       : null
     const vid = await payload.find({ collection: 'media', where: { wpPath: { equals: listingVideoPaths[page.slug] } }, limit: 1, depth: 0 })
     return <ListingView page={page} posts={posts?.docs ?? []} kind={page.slug} video={mediaInfo(vid.docs[0]) ?? undefined} />

@@ -125,5 +125,5 @@ export async function proxy(req: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/((?!admin|api|_next|brand/|routing-lookup|seed-upload|backup|favicon.ico).*)'],
+  matcher: ['/((?!admin|api|_next|brand/|routing-lookup|seed-upload|backup|anteprima|favicon.ico).*)'],
 }

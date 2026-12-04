@@ -737,3 +737,7 @@ ul.capabilities { list-style: none; padding-left: 0; }
   .section-head:has(> .lab-head > .lab-cue) { row-gap: var(--space-3); }
   .section-head:has(> .lab-head > .lab-cue) > .section-head__intro { grid-row: 2; }
 }
+
+/* 4/12/2026: barra dell'anteprima delle bozze */
+.preview-bar { position: sticky; top: 0; z-index: 100; padding: .6rem var(--space-5); background: var(--blu-marchio); border-bottom: 3px solid var(--arancio); color: #fff; font-weight: 600; font-size: var(--step--1); text-align: center; }
+.preview-bar a { color: #fff; text-decoration: underline; margin-left: var(--space-3); }

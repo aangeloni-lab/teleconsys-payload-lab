@@ -1,5 +1,6 @@
 import type { GlobalConfig } from 'payload'
 import { publicRead } from '../access/publicRead'
+import { canPublish } from '../access/roles'
 
 /**
  * Le parti della home che la redazione cambia nel tempo: la soluzione in primo piano,
@@ -11,7 +12,7 @@ const link = (name: string, label: string) => ({ name, type: 'text' as const, la
 export const HomeSettings: GlobalConfig = {
   slug: 'home-settings',
   label: 'Home',
-  access: { read: publicRead },
+  access: { read: publicRead, update: canPublish },
   fields: [
     {
       type: 'tabs',

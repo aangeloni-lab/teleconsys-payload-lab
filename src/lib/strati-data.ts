@@ -5,8 +5,11 @@ export const fmtDate = (d?: string | null) =>
   d ? new Date(d).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' }) : ''
 
 export const mediaInfo = (m: unknown) => {
-  const media = m as Media | null | undefined
-  return media && typeof media === 'object' && media.url ? { url: media.url, alt: media.alt || '' } : null
+  const media = m as (Media & { focalX?: number | null; focalY?: number | null }) | null | undefined
+  if (!media || typeof media !== 'object' || !media.url) return null
+  // punto focale scelto nell'admin: guida i ritagli (object-position) quando la foto non entra intera
+  const position = media.focalX != null && media.focalY != null ? `${media.focalX}% ${media.focalY}%` : undefined
+  return { url: media.url, alt: media.alt || '', position }
 }
 
 const kindOf = (post: Post): ContentEntry['kind'] =>

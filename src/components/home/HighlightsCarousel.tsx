@@ -8,7 +8,7 @@ export type HighlightSlide = {
   kind: string
   title: string
   text?: string | null
-  image?: { url: string; alt: string } | null
+  image?: { url: string; alt: string; position?: string } | null
   ctaLabel?: string | null
   href?: string | null
 }
@@ -129,7 +129,7 @@ export function HighlightsCarousel({ slides }: { slides: HighlightSlide[] }) {
                 {x.image && (
                   <div className="highlight__media">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img className="highlight__img" src={x.image.url} alt={x.image.alt} loading={k === 0 ? 'eager' : 'lazy'} />
+                    <img className="highlight__img" src={x.image.url} alt={x.image.alt} loading={k === 0 ? 'eager' : 'lazy'} style={x.image.position ? { objectPosition: x.image.position } : undefined} />
                   </div>
                 )}
               </article>

@@ -1,12 +1,13 @@
 import type { CollectionConfig } from 'payload'
 import { publicRead } from '../access/publicRead'
+import { canPublish } from '../access/roles'
 import { layoutBlocks } from '../blocks/layout'
 import { uniqueSlugAcross } from '../hooks/uniqueSlug'
 
 export const Pages: CollectionConfig = {
   slug: 'pages',
   labels: { singular: 'Pagina', plural: 'Pagine' },
-  access: { read: publicRead },
+  access: { read: publicRead, create: canPublish, update: canPublish, delete: canPublish },
   // storico delle modifiche: in admin ogni pagina ha la scheda Versioni, con confronto e ripristino
   versions: { maxPerDoc: 50 },
   admin: { useAsTitle: 'title', defaultColumns: ['title', 'path', 'updatedAt'] },

@@ -4,6 +4,7 @@ import { RenderBlocks } from '@/components/blocks/RenderBlocks'
 import { allHomeAssetPaths, homeAssetPaths, homeLayout } from '@/lib/home'
 import { homeDefaults } from '@/lib/home-defaults'
 import { payloadClient } from '@/lib/payload'
+import { publishedOnly } from '@/lib/published'
 import { mediaInfo, toEntry } from '@/lib/strati-data'
 
 export const dynamic = 'force-dynamic'
@@ -14,7 +15,7 @@ export default async function Home() {
   const payload = await payloadClient()
   const now = new Date().toISOString()
   const [latest, files, highlights, settings] = await Promise.all([
-    payload.find({ collection: 'posts', sort: '-publishedAt', limit: 4, depth: 1 }),
+    payload.find({ collection: 'posts', where: publishedOnly, sort: '-publishedAt', limit: 4, depth: 1 }),
     payload.find({ collection: 'media', where: { wpPath: { in: allHomeAssetPaths } }, limit: 20, depth: 0 }),
     // schede "In evidenza" attive e nel loro periodo di visibilità
     payload.find({
