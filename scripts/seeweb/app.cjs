@@ -32,6 +32,33 @@ if (process.env.LOG_AVVIO) {
   console.error = (...a) => (write('errore', a), err(...a))
   process.on('uncaughtException', (e) => (write('eccezione', [e]), process.exit(1)))
   process.on('unhandledRejection', (e) => write('promessa', [e]))
+  // Filesystem della cartella del database: SQLite è sicuro su ext4/xfs, non su nfs/cifs (blocchi dei file).
+  try {
+    const url = process.env.DATABASE_URL || ''
+    const dbFile = url.startsWith('file:') ? path.resolve(url.slice(5)) : ''
+    const target = fs.realpathSync(dbFile ? path.dirname(dbFile) : process.cwd())
+    const mounts = fs
+      .readFileSync('/proc/self/mountinfo', 'utf8')
+      .split('\n')
+      .filter(Boolean)
+      .map((l) => {
+        const [left, right] = l.split(' - ')
+        const mp = left.split(' ')[4].replace(/\\040/g, ' ')
+        const [fstype, source] = right.split(' ')
+        return { mp, fstype, source }
+      })
+      .filter((m) => target === m.mp || target.startsWith(m.mp.endsWith('/') ? m.mp : m.mp + '/'))
+      .sort((a, b) => b.mp.length - a.mp.length)
+    const m = mounts[0]
+    let spazio = ''
+    try {
+      const s = fs.statfsSync(target)
+      spazio = `, libero ${Math.round((s.bavail * s.bsize) / 1048576)} MB su ${Math.round((s.blocks * s.bsize) / 1048576)} MB`
+    } catch {}
+    write('info', [`filesystem del database: ${target} su ${m ? `${m.mp} tipo ${m.fstype} (sorgente ${m.source})` : 'sconosciuto'}${spazio}`])
+  } catch (e) {
+    write('info', [`filesystem del database: verifica non riuscita (${e && e.message})`])
+  }
   write('info', [
     `avvio pid ${process.pid}, node ${process.version} ${process.arch}, cwd ${process.cwd()}, passenger ${typeof PhusionPassenger !== 'undefined'}, OPENSSL_CONF=${process.env.OPENSSL_CONF}, DATABASE_URL=${process.env.DATABASE_URL}, segreto ${process.env.PAYLOAD_SECRET ? 'presente' : 'MANCANTE'}`,
   ])
