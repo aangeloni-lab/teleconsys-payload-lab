@@ -1,5 +1,8 @@
 'use client'
 
+import { usePathname } from 'next/navigation'
+import { localeFromPath, t } from '@/lib/i18n'
+
 import React, { useEffect, useRef, useState } from 'react'
 
 /**
@@ -8,6 +11,7 @@ import React, { useEffect, useRef, useState } from 'react'
  * e fermo in partenza per chi ha chiesto al sistema di ridurre le animazioni.
  */
 export function BackgroundVideo({ src, poster, className }: { src: string; poster?: string; className?: string }) {
+  const pathname = usePathname()
   const ref = useRef<HTMLVideoElement>(null)
   const [playing, setPlaying] = useState(false)
 
@@ -36,7 +40,7 @@ export function BackgroundVideo({ src, poster, className }: { src: string; poste
     <div className={`bgvideo ${className ?? ''}`}>
       <video ref={ref} src={src} poster={poster} muted loop playsInline preload="metadata" aria-hidden="true" tabIndex={-1} />
       <button type="button" className="bgvideo__toggle" onClick={toggle}>
-        {playing ? 'Pausa video' : 'Riproduci video'}
+        {t(playing ? 'Pausa video' : 'Riproduci video', localeFromPath(pathname))}
       </button>
     </div>
   )

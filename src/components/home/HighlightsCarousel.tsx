@@ -3,6 +3,8 @@
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 
+import { t, type Locale } from '@/lib/i18n'
+
 export type HighlightSlide = {
   id: string | number
   kind: string
@@ -27,7 +29,8 @@ const INTERVAL_MS = 7000
  * - si ferma quando la scheda del browser non è visibile;
  * - dopo un clic su frecce o pulsante, lo scorrimento si ferma (l'utente ha preso il controllo).
  */
-export function HighlightsCarousel({ slides }: { slides: HighlightSlide[] }) {
+export function HighlightsCarousel({ slides, locale = 'it' }: { slides: HighlightSlide[]; locale?: Locale }) {
+  const tr = (s: string) => t(s, locale)
   const [i, setI] = useState(0)
   const [playing, setPlaying] = useState(true) // scelta dell'utente (pulsante)
   const [hold, setHold] = useState(false) // pausa temporanea: puntatore o fuoco dentro la fascia
@@ -67,7 +70,7 @@ export function HighlightsCarousel({ slides }: { slides: HighlightSlide[] }) {
     <section
       ref={rootRef}
       className="highlights surface-raised"
-      aria-roledescription="carosello"
+      aria-roledescription={tr('carosello')}
       aria-labelledby="in-evidenza-title"
       onMouseEnter={() => setHold(true)}
       onMouseLeave={() => setHold(false)}
@@ -78,23 +81,23 @@ export function HighlightsCarousel({ slides }: { slides: HighlightSlide[] }) {
     >
       <div className="container">
         <div className="highlights__bar">
-          <h2 id="in-evidenza-title" className="highlights__title">In evidenza</h2>
+          <h2 id="in-evidenza-title" className="highlights__title">{tr('In evidenza')}</h2>
           {n > 1 && (
             <div className="highlights__controls">
               <button
                 type="button"
                 className="highlights__play"
                 onClick={() => setPlaying((p) => !p)}
-                aria-label={playing && !reduced ? 'Ferma lo scorrimento automatico' : 'Avvia lo scorrimento automatico'}
+                aria-label={tr(playing && !reduced ? 'Ferma lo scorrimento automatico' : 'Avvia lo scorrimento automatico')}
               >
                 <span aria-hidden="true">{playing && !reduced ? '❚❚' : '▶'}</span>
-                <span className="highlights__play-label">{playing && !reduced ? 'Pausa' : 'Avvia'}</span>
+                <span className="highlights__play-label">{tr(playing && !reduced ? 'Pausa' : 'Avvia')}</span>
               </button>
-              <span className="highlights__count" aria-live={running ? 'off' : 'polite'}>{i + 1} di {n}</span>
-              <button type="button" className="highlights__btn" aria-label="Scheda precedente" onClick={() => go(i - 1)}>
+              <span className="highlights__count" aria-live={running ? 'off' : 'polite'}>{i + 1} {tr('di')} {n}</span>
+              <button type="button" className="highlights__btn" aria-label={tr('Scheda precedente')} onClick={() => go(i - 1)}>
                 <span aria-hidden="true">‹</span>
               </button>
-              <button type="button" className="highlights__btn highlights__btn--next" aria-label="Scheda successiva" onClick={() => go(i + 1)}>
+              <button type="button" className="highlights__btn highlights__btn--next" aria-label={tr('Scheda successiva')} onClick={() => go(i + 1)}>
                 <span aria-hidden="true">›</span>
               </button>
             </div>
@@ -110,20 +113,20 @@ export function HighlightsCarousel({ slides }: { slides: HighlightSlide[] }) {
               <article
                 key={x.id}
                 className={`highlight ${current ? 'is-current' : ''} ${x.image ? '' : 'highlight--noimage'}`}
-                aria-roledescription="scheda"
-                aria-label={`${k + 1} di ${n}`}
+                aria-roledescription={tr('scheda')}
+                aria-label={`${k + 1} ${tr('di')} ${n}`}
                 aria-hidden={!current}
                 inert={!current}
               >
                 <div className="highlight__text">
-                  <p className="highlight__kind">{kindLabel[x.kind] ?? 'In evidenza'}</p>
+                  <p className="highlight__kind">{tr(kindLabel[x.kind] ?? 'In evidenza')}</p>
                   <h3 className="highlight__heading">{x.title}</h3>
                   {x.text && <p className="highlight__body">{x.text}</p>}
                   {x.href &&
                     (ext ? (
-                      <a className="btn btn--primary highlight__cta" href={x.href} target="_blank" rel="noopener">{x.ctaLabel || 'Scopri di più'}</a>
+                      <a className="btn btn--primary highlight__cta" href={x.href} target="_blank" rel="noopener">{x.ctaLabel || tr('Scopri di più')}</a>
                     ) : (
-                      <Link className="btn btn--primary highlight__cta" href={x.href}>{x.ctaLabel || 'Scopri di più'}</Link>
+                      <Link className="btn btn--primary highlight__cta" href={x.href}>{x.ctaLabel || tr('Scopri di più')}</Link>
                     ))}
                 </div>
                 {x.image && (
@@ -143,7 +146,7 @@ export function HighlightsCarousel({ slides }: { slides: HighlightSlide[] }) {
                 key={x.id}
                 type="button"
                 className={k === i ? 'is-current' : ''}
-                aria-label={`Vai alla scheda ${k + 1}: ${x.title}`}
+                aria-label={`${tr('Vai alla scheda')} ${k + 1}: ${x.title}`}
                 aria-current={k === i ? 'true' : undefined}
                 onClick={() => go(k)}
               />

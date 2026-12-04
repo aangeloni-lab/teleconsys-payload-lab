@@ -3,7 +3,8 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState, type FocusEvent } from 'react';
-import { contactsHref, primaryNav, type NavSection } from '@/lib/nav';
+import { contactsHref, primaryNav as navIt, type NavSection } from '@/lib/nav';
+import { localeFromPath, localizeHref, stripLocale, t } from '@/lib/i18n';
 
 /*
  * Desktop: disclosure pattern (button + aria-expanded + panel), not ARIA menu roles.
@@ -17,14 +18,24 @@ function pathOf(href: string) {
 function sectionIsActive(section: NavSection, pathname: string) {
   return section.groups.some((g) =>
     g.links.some((l) => {
-      const p = pathOf(l.href);
+      const p = stripLocale(pathOf(l.href));
       return p !== '/' && (pathname === p || pathname.startsWith(`${p}/`));
     }),
   );
 }
 
 export function SiteNav() {
-  const pathname = usePathname();
+  const fullPath = usePathname();
+  const locale = localeFromPath(fullPath);
+  // percorso senza /en, per evidenziare la voce attiva; menu con etichette e indirizzi nella lingua della pagina
+  const pathname = stripLocale(fullPath);
+  const primaryNav: NavSection[] = navIt.map((s) => ({
+    ...s,
+    label: t(s.label, locale),
+    overview: { label: t(s.overview.label, locale), href: localizeHref(s.overview.href, locale) },
+    groups: s.groups.map((g) => ({ ...g, label: t(g.label, locale), links: g.links.map((l) => ({ label: t(l.label, locale), href: localizeHref(l.href, locale) })) })),
+  }));
+  const linkPath = (href: string) => stripLocale(pathOf(href));
   const [openId, setOpenId] = useState<string | null>(null);
   const [mobileSection, setMobileSection] = useState<string | null>(null);
   const desktopRef = useRef<HTMLDivElement>(null);
@@ -64,7 +75,7 @@ export function SiteNav() {
   return (
     <>
       <div className="nav-desktop" ref={desktopRef} onBlur={onDesktopBlur}>
-        <nav aria-label="Principale">
+        <nav aria-label={t('Principale', locale)}>
           <ul className="nav-desktop__list">
             {primaryNav.map((section) => {
               const open = openId === section.id;
@@ -105,7 +116,7 @@ export function SiteNav() {
                             <ul aria-label={g.label}>
                               {g.links.map((l) => (
                                 <li key={l.href}>
-                                  <Link href={l.href} aria-current={pathname === pathOf(l.href) && !l.href.includes('?') ? 'page' : undefined}>
+                                  <Link href={l.href} aria-current={pathname === linkPath(l.href) && !l.href.includes('?') ? 'page' : undefined}>
                                     {l.label}
                                   </Link>
                                 </li>
@@ -125,7 +136,7 @@ export function SiteNav() {
 
       <div className="header-actions">
         <Link href={contactsHref} className="btn btn--primary btn--header">
-          Contatti
+          {t('Contatti', locale)}
         </Link>
         <button
           ref={toggleRef}
@@ -150,10 +161,10 @@ export function SiteNav() {
             Menu
           </p>
           <button type="button" className="mobile-nav__close" onClick={closeMobile}>
-            Chiudi
+            {t('Chiudi', locale)}
           </button>
         </div>
-        <nav aria-label="Principale" className="mobile-nav__body">
+        <nav aria-label={t('Principale', locale)} className="mobile-nav__body">
           <ul className="mobile-nav__sections">
             {primaryNav.map((section) => {
               const open = mobileSection === section.id;

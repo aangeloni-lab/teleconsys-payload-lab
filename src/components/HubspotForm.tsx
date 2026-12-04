@@ -1,5 +1,8 @@
 'use client'
 
+import { usePathname } from 'next/navigation'
+import { localeFromPath } from '@/lib/i18n'
+
 import { useEffect, useId, useState } from 'react'
 
 /*
@@ -71,6 +74,7 @@ function guardFiles(root: HTMLElement | Document) {
 }
 
 export function HubspotForm({ formId }: { formId: string }) {
+  const en = localeFromPath(usePathname()) === 'en'
   const id = `hsform-${useId().replace(/[^a-zA-Z0-9]/g, '')}`
   const [failed, setFailed] = useState(false)
 
@@ -120,7 +124,7 @@ export function HubspotForm({ formId }: { formId: string }) {
       <div id={id} />
       {failed && (
         <p className="notice">
-          Il modulo non si è caricato. Scrivici a <a href="mailto:info@teleconsys.it">info@teleconsys.it</a>.
+          {en ? 'The form did not load. Write to us at ' : 'Il modulo non si è caricato. Scrivici a '}<a href="mailto:info@teleconsys.it">info@teleconsys.it</a>.
         </p>
       )}
     </div>

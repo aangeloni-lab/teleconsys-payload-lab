@@ -8,6 +8,7 @@ import { EntryCard } from '@/components/blocks/ContentList'
 import { LayoutBlocks } from '@/components/LayoutBlocks'
 import { RichContent } from '@/components/RichContent'
 import { contactHref } from '@/lib/nav'
+import { localizeHref, t, type Locale } from '@/lib/i18n'
 import { fmtDate, mediaInfo, outline, toEntry } from '@/lib/strati-data'
 import type { Category, Page, Post } from '@/payload-types'
 
@@ -160,23 +161,24 @@ export function ListingView({ page, posts, kind, video }: { page: Page; posts: P
   )
 }
 
-function PageForm({ page }: { page: Page }) {
+function PageForm({ page, locale = 'it' }: { page: Page; locale?: Locale }) {
   const f = page.hubspotForm
   if (!f?.formId) return null
   return (
     <Section id="modulo" surface="raised" className="section--form">
-      <SectionHead id="modulo" heading={f.heading || 'Compila il modulo'} intro={f.intro || undefined} hidden={!f.heading} />
+      <SectionHead id="modulo" heading={f.heading || t('Compila il modulo', locale)} intro={f.intro || undefined} hidden={!f.heading} />
       <HubspotForm formId={f.formId} />
     </Section>
   )
 }
 
 // Pagine generiche: blocchi Strati ricavati da Flatsome; se mancano, il contenuto migrato in una colonna.
-export function PageView({ page, crumbs }: { page: Page; crumbs: Crumb[] }) {
+export function PageView({ page, crumbs, locale = 'it', anchors }: { page: Page; crumbs: Crumb[]; locale?: Locale; anchors?: (string | null)[] }) {
+  const home = { label: 'Home', href: localizeHref('/', locale) }
   if (page.layout?.length) {
     return (
       <>
-        <LayoutBlocks page={page} crumbs={[{ label: 'Home', href: '/' }, ...crumbs]} form={<PageForm page={page} />} />
+        <LayoutBlocks page={page} locale={locale} anchors={anchors} crumbs={[home, ...crumbs]} form={<PageForm page={page} locale={locale} />} />
       </>
     )
   }
@@ -187,7 +189,7 @@ export function PageView({ page, crumbs }: { page: Page; crumbs: Crumb[] }) {
           id: 'hero',
           blockType: 'hero',
           variant: 'page',
-          breadcrumbs: [{ label: 'Home', href: '/' }, ...crumbs],
+          breadcrumbs: [home, ...crumbs],
           heading: page.title,
           visual: 'none',
         }}
@@ -200,7 +202,7 @@ export function PageView({ page, crumbs }: { page: Page; crumbs: Crumb[] }) {
           </div>
         </div>
       </section>
-      <PageForm page={page} />
+      <PageForm page={page} locale={locale} />
     </>
   )
 }

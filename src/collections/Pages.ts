@@ -32,7 +32,7 @@ export const Pages: CollectionConfig = {
     ],
   },
   fields: [
-    { name: 'title', type: 'text', required: true, label: 'Titolo' },
+    { name: 'title', type: 'text', required: true, label: 'Titolo', localized: true },
     { name: 'slug', type: 'text', required: true, index: true, admin: { position: 'sidebar' } },
     {
       name: 'path',
@@ -47,6 +47,8 @@ export const Pages: CollectionConfig = {
       type: 'blocks',
       label: 'Impaginazione',
       blocks: layoutBlocks,
+      // 4/12/2026: ogni lingua ha la sua impaginazione (l'inglese parte come traduzione dell'italiano)
+      localized: true,
       admin: { description: 'Blocchi della pagina. Se è vuoto, il sito mostra il contenuto originale qui sotto.' },
     },
     {
@@ -71,8 +73,8 @@ export const Pages: CollectionConfig = {
             { label: 'Candidatura', value: '7fcd17e9-751e-4ca5-90ed-2d96aa5d8d47' },
           ],
         },
-        { name: 'heading', type: 'text', label: 'Titolo sopra il modulo' },
-        { name: 'intro', type: 'textarea', label: 'Testo sopra il modulo' },
+        { name: 'heading', type: 'text', label: 'Titolo sopra il modulo', localized: true },
+        { name: 'intro', type: 'textarea', label: 'Testo sopra il modulo', localized: true },
       ],
     },
     { name: 'publishedAt', type: 'date', label: 'Pubblicata il', admin: { position: 'sidebar' } },

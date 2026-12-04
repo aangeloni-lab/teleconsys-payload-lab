@@ -9,7 +9,7 @@ export const Media: CollectionConfig = {
   access: { read: publicRead, create: canWrite, update: canWrite, delete: canPublish },
   admin: { useAsTitle: 'filename', defaultColumns: ['filename', 'alt', 'wpPath'] },
   fields: [
-    { name: 'alt', type: 'text', label: 'Testo alternativo' },
+    { name: 'alt', type: 'text', label: 'Testo alternativo', localized: true },
     {
       name: 'wpPath',
       type: 'text',

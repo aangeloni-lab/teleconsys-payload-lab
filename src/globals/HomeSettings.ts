@@ -26,9 +26,9 @@ export const HomeSettings: GlobalConfig = {
               label: false,
               fields: [
                 { name: 'name', type: 'text', label: 'Nome della soluzione' },
-                { name: 'tagline', type: 'text', label: 'Frase principale' },
-                { name: 'points', type: 'array', label: 'Punti di forza', maxRows: 4, fields: [{ name: 'text', type: 'text', required: true }] },
-                { name: 'awards', type: 'text', label: 'Riconoscimenti' },
+                { name: 'tagline', type: 'text', label: 'Frase principale', localized: true },
+                { name: 'points', type: 'array', label: 'Punti di forza', maxRows: 4, localized: true, fields: [{ name: 'text', type: 'text', required: true }] },
+                { name: 'awards', type: 'text', label: 'Riconoscimenti', localized: true },
                 { name: 'image', type: 'upload', relationTo: 'media', label: 'Immagine' },
                 link('href', 'Pagina della soluzione'),
                 link('demoHref', 'Collegamento "Richiedi una demo"'),
@@ -44,6 +44,7 @@ export const HomeSettings: GlobalConfig = {
               type: 'array',
               label: 'Esigenze',
               maxRows: 6,
+              localized: true,
               fields: [
                 { name: 'question', type: 'text', label: 'Esigenza', required: true },
                 { name: 'answer', type: 'text', label: 'Risposta in breve' },
@@ -61,6 +62,7 @@ export const HomeSettings: GlobalConfig = {
               type: 'array',
               label: 'Le nostre soluzioni',
               maxRows: 4,
+              localized: true,
               fields: [
                 { name: 'name', type: 'text', label: 'Nome', required: true },
                 { name: 'text', type: 'text', label: 'Descrizione breve' },
@@ -72,8 +74,8 @@ export const HomeSettings: GlobalConfig = {
               type: 'group',
               label: 'Storia di successo',
               fields: [
-                { name: 'title', type: 'text', label: 'Titolo' },
-                { name: 'text', type: 'textarea', label: 'Testo' },
+                { name: 'title', type: 'text', label: 'Titolo', localized: true },
+                { name: 'text', type: 'textarea', label: 'Testo', localized: true },
                 { name: 'image', type: 'upload', relationTo: 'media', label: 'Immagine' },
                 link('href', 'Collegamento'),
               ],
@@ -83,6 +85,7 @@ export const HomeSettings: GlobalConfig = {
               type: 'array',
               label: 'Marchi di fiducia (sotto i numeri)',
               maxRows: 10,
+              localized: true,
               fields: [{ name: 'text', type: 'text', required: true }],
             },
           ],

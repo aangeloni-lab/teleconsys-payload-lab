@@ -44,6 +44,15 @@ export default buildConfig({
   collections: [Pages, Posts, Categories, Media, Gone, Users, Highlights],
   globals: [HomeSettings],
   editor: lexicalEditor(),
+  // 4/12/2026: versione inglese. L'italiano è la lingua predefinita; se un testo inglese manca si mostra l'italiano.
+  localization: {
+    locales: [
+      { code: 'it', label: 'Italiano' },
+      { code: 'en', label: 'English' },
+    ],
+    defaultLocale: 'it',
+    fallback: true,
+  },
   secret: process.env.PAYLOAD_SECRET || '',
   // 4/12/2026: esecutore dei lavori pianificati (pubblicazioni programmate delle bozze). Controlla ogni minuto.
   // Funziona solo se il processo del sito resta acceso: su Seeweb Passenger lo spegne senza visite,

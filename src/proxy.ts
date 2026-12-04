@@ -65,6 +65,17 @@ async function privateGate(req: NextRequest) {
   return NextResponse.redirect(login, 302)
 }
 
+// Versione inglese: gli indirizzi /en/... portano l'intestazione x-locale, letta dalle pagine e dal layout.
+// L'intestazione x-path serve al layout per il selettore di lingua (indirizzo della pagina nell'altra lingua).
+function pass(req: NextRequest) {
+  const p = req.nextUrl.pathname
+  const h = new Headers(req.headers)
+  h.set('x-path', p)
+  if (p === '/en' || p.startsWith('/en/')) h.set('x-locale', 'en')
+  else h.delete('x-locale')
+  return NextResponse.next({ request: { headers: h } })
+}
+
 export async function proxy(req: NextRequest) {
   const url = req.nextUrl
   const path = decodeURI(url.pathname)
@@ -92,7 +103,7 @@ export async function proxy(req: NextRequest) {
     if (to) return NextResponse.redirect(new URL(to, url.origin), 301)
   }
 
-  if (path === '/') return NextResponse.next()
+  if (path === '/') return pass(req)
 
   const t = await table(url.origin)
   const key = withSlash(path)
@@ -121,7 +132,7 @@ export async function proxy(req: NextRequest) {
   }
 
   if (!isFile && !path.endsWith('/')) return NextResponse.redirect(new URL(key + url.search, url.origin), 301)
-  return NextResponse.next()
+  return pass(req)
 }
 
 export const config = {

@@ -1,3 +1,5 @@
+import { t } from '@/lib/i18n'
+import { getLocale } from '@/lib/locale-server'
 import Link from 'next/link';
 import type { HeroBlock } from '@/lib/types';
 import { Actions } from '../ActionLink';
@@ -6,7 +8,8 @@ import { BackgroundVideo } from '../BackgroundVideo';
 import { PeopleFrames } from '../PeopleFrames';
 import { Reticolo } from '../Reticolo';
 
-export function Hero({ block }: { block: HeroBlock }) {
+export async function Hero({ block }: { block: HeroBlock }) {
+  const locale = await getLocale()
   const surface = block.surface ?? 'base';
   const hasVisual = block.visual && block.visual !== 'none' && block.visual !== 'band';
   // con un video vero il testo sta sopra il filmato, come nei banner di WordPress
@@ -27,7 +30,7 @@ export function Hero({ block }: { block: HeroBlock }) {
       <div className={`container hero__inner ${hasVisual ? 'hero__inner--with-visual' : ''}`}>
         <div className="hero__text">
           {block.breadcrumbs && (
-            <nav aria-label="Percorso" className="breadcrumbs">
+            <nav aria-label={t('Percorso', locale)} className="breadcrumbs">
               <ol>
                 {block.breadcrumbs.map((b, i) => (
                   <li key={b.label + i}>
@@ -50,7 +53,7 @@ export function Hero({ block }: { block: HeroBlock }) {
         </div>
 
         {block.visual === 'stack' && block.stackItems && (
-          <nav className="stack" aria-label="Aree di offerta">
+          <nav className="stack" aria-label={t('Aree di offerta', locale)}>
             <ul className="stack__list">
               {block.stackItems.map((item, i) => (
                 <li

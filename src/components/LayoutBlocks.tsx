@@ -8,6 +8,7 @@ import { CallToAction } from '@/components/blocks/CallToAction'
 import { RichContent } from '@/components/RichContent'
 import { Section } from '@/components/Section'
 import { contactHref, formButtonLabels, solutionLinks } from '@/lib/nav'
+import { localizeHref, t, type Locale } from '@/lib/i18n'
 import { mediaInfo, slugify } from '@/lib/strati-data'
 import type { Action, Surface } from '@/lib/types'
 import type { Page } from '@/payload-types'
@@ -38,17 +39,17 @@ const toActions = (a?: { label: string; href: string; priority?: string | null }
 
 const isSolution = (path: string) => solutionLinks.some((l) => l.href === path && l.href !== '/consulting/')
 
-function HeroView({ block, crumbs, path, hasCapabilities, formId }: { block: Extract<LayoutBlock, { blockType: 'hero' }>; crumbs: Crumb[]; path: string; hasCapabilities: boolean; formId?: string | null }) {
+function HeroView({ block, crumbs, path, hasCapabilities, formId, locale }: { block: Extract<LayoutBlock, { blockType: 'hero' }>; crumbs: Crumb[]; path: string; hasCapabilities: boolean; formId?: string | null; locale: Locale }) {
   const solution = isSolution(path)
   const actions = toActions(block.actions)
   // pagine con un modulo: un pulsante in apertura porta direttamente al modulo
   if (formId && formButtonLabels[formId] && !actions.some((a) => a.href === '#modulo')) {
     actions.forEach((a) => (a.priority = 'secondary'))
-    actions.unshift({ label: formButtonLabels[formId], href: '#modulo', priority: 'primary' })
+    actions.unshift({ label: t(formButtonLabels[formId], locale), href: '#modulo', priority: 'primary' })
   }
   if (solution && !actions.length) {
-    actions.push({ label: 'Richiedi una consulenza', href: contactHref, priority: 'primary' })
-    if (hasCapabilities) actions.push({ label: 'Esplora soluzioni e servizi', href: '#capacita', priority: 'secondary' })
+    actions.push({ label: t('Richiedi una consulenza', locale), href: localizeHref(contactHref, locale), priority: 'primary' })
+    if (hasCapabilities) actions.push({ label: t('Esplora soluzioni e servizi', locale), href: '#capacita', priority: 'secondary' })
   }
   const image = mediaInfo(block.image)
   const video = mediaInfo(block.videoFile)
@@ -71,7 +72,7 @@ function HeroView({ block, crumbs, path, hasCapabilities, formId }: { block: Ext
       {(overlay || solution) && <Reticolo />}
       <div className={`container hero__inner ${solution ? 'hero__inner--with-visual' : ''}`}>
         <div className="hero__text">
-          <nav aria-label="Percorso" className="breadcrumbs">
+          <nav aria-label={t('Percorso', locale)} className="breadcrumbs">
             <ol>
               {crumbs.map((b, i) => (
                 <li key={b.label + i}>
@@ -103,25 +104,25 @@ function HeroView({ block, crumbs, path, hasCapabilities, formId }: { block: Ext
   )
 }
 
-function Head({ id, cue, heading }: { id: string; cue?: string | null; heading?: string | null }) {
+function Head({ id, cue, heading, locale = 'it' }: { id: string; cue?: string | null; heading?: string | null; locale?: Locale }) {
   return (
     <div className="lab-head">
       {cue && <p className="lab-cue">{cue}</p>}
       {heading ? (
         <h2 id={`${id}-title`} className="lab-head__title">{heading}</h2>
       ) : (
-        <h2 id={`${id}-title`} className="visually-hidden">{cue || 'Contenuto'}</h2>
+        <h2 id={`${id}-title`} className="visually-hidden">{cue || t('Contenuto', locale)}</h2>
       )}
     </div>
   )
 }
 
-function SectionView({ block, id, surface }: { block: Extract<LayoutBlock, { blockType: 'section' }>; id: string; surface: Surface }) {
+function SectionView({ block, id, surface, locale }: { block: Extract<LayoutBlock, { blockType: 'section' }>; id: string; surface: Surface; locale: Locale }) {
   const side = block.aside || block.image
   return (
     <Section id={id} surface={surface} className="lab-section">
       <div className={`lab-text ${side ? 'lab-text--aside' : ''} ${!block.heading && !block.cue ? 'lab-text--plain' : ''}`}>
-        <Head id={id} cue={block.cue} heading={block.heading} />
+        <Head id={id} cue={block.cue} heading={block.heading} locale={locale} />
         {block.body && (
           <div className="lab-text__body article-body">
             <RichContent data={block.body} faq />
@@ -148,7 +149,7 @@ function SectionView({ block, id, surface }: { block: Extract<LayoutBlock, { blo
   )
 }
 
-function FeaturesView({ block, id, surface }: { block: Extract<LayoutBlock, { blockType: 'features' }>; id: string; surface: Surface }) {
+function FeaturesView({ block, id, surface, locale }: { block: Extract<LayoutBlock, { blockType: 'features' }>; id: string; surface: Surface; locale: Locale }) {
   return (
     <Section id={id} surface={surface} className={`lab-features${block.mediaFit && block.mediaFit !== 'cover' ? ` lab-features--${block.mediaFit}` : ''}`}>
       {block.heading ? (
@@ -159,7 +160,7 @@ function FeaturesView({ block, id, surface }: { block: Extract<LayoutBlock, { bl
           </div>
         </div>
       ) : (
-        <h2 id={`${id}-title`} className="visually-hidden">{block.items?.[0]?.heading || 'Approfondimenti'}</h2>
+        <h2 id={`${id}-title`} className="visually-hidden">{block.items?.[0]?.heading || t('Approfondimenti', locale)}</h2>
       )}
       <div className="lab-features__list">
         {block.items?.map((it, i) => (
@@ -174,7 +175,7 @@ function FeaturesView({ block, id, surface }: { block: Extract<LayoutBlock, { bl
               <RichContent data={it.body} />
               {it.href && (
                 <Link className="lab-more" href={it.href}>
-                  Approfondisci
+                  {t('Approfondisci', locale)}
                 </Link>
               )}
             </div>
@@ -191,14 +192,14 @@ function withBold(text: string): React.ReactNode {
   return parts.length === 1 ? text : parts.map((p, i) => (i % 2 ? <strong key={i}>{p}</strong> : p))
 }
 
-function CardsView({ block, id, surface }: { block: Extract<LayoutBlock, { blockType: 'cards' }>; id: string; surface: Surface }) {
+function CardsView({ block, id, surface, locale }: { block: Extract<LayoutBlock, { blockType: 'cards' }>; id: string; surface: Surface; locale: Locale }) {
   const items = block.items ?? []
   const head = (
     <div className="section-head">
       <div className="lab-head">
         {block.cue && <p className="lab-cue">{block.cue}</p>}
         <h2 id={`${id}-title`} className={block.heading || block.variant === 'capabilities' ? 'section-head__title' : 'visually-hidden'}>
-          {block.heading || (block.variant === 'capabilities' ? 'Soluzioni e servizi' : block.cue || 'Schede')}
+          {block.heading || (block.variant === 'capabilities' ? t('Soluzioni e servizi', locale) : block.cue || t('Schede', locale))}
         </h2>
       </div>
       {block.intro && <p className="section-head__intro">{block.intro}</p>}
@@ -226,7 +227,7 @@ function CardsView({ block, id, surface }: { block: Extract<LayoutBlock, { block
               <div className="capability__note lab-capability__body">
                 {c.body && <p>{c.body}</p>}
                 {/* le voci con una pagina di approfondimento lo dicono con un pulsantino, non con la sottolineatura */}
-                {c.href && <span className="capability__btn" aria-hidden="true">Approfondisci</span>}
+                {c.href && <span className="capability__btn" aria-hidden="true">{t('Approfondisci', locale)}</span>}
               </div>
             </li>
           ))}
@@ -278,12 +279,12 @@ function CardsView({ block, id, surface }: { block: Extract<LayoutBlock, { block
             {/* schede che puntano a un PDF (es. i certificati ISO): il link va reso esplicito, il titolo da solo non basta */}
             {c.href && /\.pdf($|\?)/i.test(c.href) && (
               <a className="lab-more" href={c.href} target="_blank" rel="noopener">
-                {/attestazione di conformità/i.test(c.body ?? '') ? 'Visualizza l’attestazione' : /^(ISO|UNI)/i.test(c.title ?? '') ? 'Visualizza il certificato' : 'Apri il PDF'}
+                {t(/attestazione di conformità|attestation of conformity/i.test(c.body ?? '') ? 'Visualizza l’attestazione' : /^(ISO|UNI)/i.test(c.title ?? '') ? 'Visualizza il certificato' : 'Apri il PDF', locale)}
               </a>
             )}
             {c.href && !/\.pdf($|\?)/i.test(c.href) && (
               <Link className="lab-more" href={c.href} aria-hidden="true" tabIndex={-1}>
-                Approfondisci
+                {t('Approfondisci', locale)}
               </Link>
             )}
           </li>
@@ -293,10 +294,10 @@ function CardsView({ block, id, surface }: { block: Extract<LayoutBlock, { block
   )
 }
 
-function GalleryView({ block, id, surface }: { block: Extract<LayoutBlock, { blockType: 'gallery' }>; id: string; surface: Surface }) {
+function GalleryView({ block, id, surface, locale }: { block: Extract<LayoutBlock, { blockType: 'gallery' }>; id: string; surface: Surface; locale: Locale }) {
   const imgs = block.images ?? []
   return (
-    <section id={id} className={`section section--tight surface-${surface} lab-gallery-section`} aria-label={block.heading || 'Immagini'}>
+    <section id={id} className={`section section--tight surface-${surface} lab-gallery-section`} aria-label={block.heading || t('Immagini', locale)}>
       <div className="container">
         {block.heading && (
           <div className="section-head">
@@ -318,7 +319,7 @@ function GalleryView({ block, id, surface }: { block: Extract<LayoutBlock, { blo
   )
 }
 
-export function LayoutBlocks({ page, crumbs, form }: { page: Page; crumbs: Crumb[]; form?: React.ReactNode }) {
+export function LayoutBlocks({ page, crumbs, form, locale = 'it', anchors }: { page: Page; crumbs: Crumb[]; form?: React.ReactNode; locale?: Locale; anchors?: (string | null)[] }) {
   const blocks = page.layout ?? []
   const path = page.path || '/'
   const hasCapabilities = blocks.some((b) => b.blockType === 'cards' && b.variant === 'capabilities')
@@ -327,7 +328,8 @@ export function LayoutBlocks({ page, crumbs, form }: { page: Page; crumbs: Crumb
     let base =
       b.blockType === 'cards' && b.variant === 'capabilities' && !usedIds.has('capacita')
         ? 'capacita'
-        : slugify(('heading' in b && b.heading) || ('cue' in b && b.cue) || `${b.blockType}-${i}`) || `blocco-${i}`
+        : // in inglese le ancore restano quelle italiane (stessa posizione del blocco), così i collegamenti #... funzionano
+          slugify(anchors?.[i] || ('heading' in b && b.heading) || ('cue' in b && b.cue) || `${b.blockType}-${i}`) || `blocco-${i}`
     while (usedIds.has(base)) base += '-' + i
     usedIds.add(base)
     return base
@@ -350,13 +352,14 @@ export function LayoutBlocks({ page, crumbs, form }: { page: Page; crumbs: Crumb
         path={path}
         hasCapabilities={hasCapabilities}
         formId={page.hubspotForm?.formId}
+        locale={locale}
       />,
     )
   }
   blocks.forEach((b, i) => {
     const key = b.id ?? String(i)
     if (b.blockType === 'hero') {
-      out.push(<HeroView key={key} block={b} crumbs={crumbs} path={path} hasCapabilities={hasCapabilities} formId={page.hubspotForm?.formId} />)
+      out.push(<HeroView key={key} block={b} crumbs={crumbs} path={path} hasCapabilities={hasCapabilities} formId={page.hubspotForm?.formId} locale={locale} />)
       prev = isSolution(path) ? 'deep' as Surface : 'base'
       return
     }
@@ -372,10 +375,10 @@ export function LayoutBlocks({ page, crumbs, form }: { page: Page; crumbs: Crumb
     }
     const id = idFor(b, i)
     const surface = surfaceFor(b)
-    if (b.blockType === 'section') out.push(<SectionView key={key} block={b} id={id} surface={surface} />)
-    if (b.blockType === 'features') out.push(<FeaturesView key={key} block={b} id={id} surface={surface} />)
-    if (b.blockType === 'cards') out.push(<CardsView key={key} block={b} id={id} surface={surface} />)
-    if (b.blockType === 'gallery') out.push(<GalleryView key={key} block={b} id={id} surface={surface} />)
+    if (b.blockType === 'section') out.push(<SectionView key={key} block={b} id={id} surface={surface} locale={locale} />)
+    if (b.blockType === 'features') out.push(<FeaturesView key={key} block={b} id={id} surface={surface} locale={locale} />)
+    if (b.blockType === 'cards') out.push(<CardsView key={key} block={b} id={id} surface={surface} locale={locale} />)
+    if (b.blockType === 'gallery') out.push(<GalleryView key={key} block={b} id={id} surface={surface} locale={locale} />)
   })
   // il modulo HubSpot va prima dell'invito finale, non dopo
   if (form) {

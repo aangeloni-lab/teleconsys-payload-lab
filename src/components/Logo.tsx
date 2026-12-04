@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { localeFromPath } from '@/lib/i18n';
 
 /*
  * Il marchio è l'SVG ricavato senza modifiche dal file ufficiale Logo_TCS_SecureInnovation_1.pdf
@@ -12,15 +13,17 @@ import { usePathname } from 'next/navigation';
 
 export function LogoLink({ negative = false, size = 44 }: { negative?: boolean; size?: number }) {
   const pathname = usePathname();
+  const en = localeFromPath(pathname) === 'en';
+  const home = en ? '/en/' : '/';
   // Il logo porta sempre all'inizio della home. Senza questo, se si è già in home Next.js
   // scorre al primo blocco "fuori schermo" e la pagina si apre dopo il banner.
   const toTop = (e: React.MouseEvent<HTMLAnchorElement>) => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return; // nuova scheda: comportamento normale
-    if (pathname === '/') e.preventDefault();
+    if (pathname === home || pathname === '/en') e.preventDefault();
     window.scrollTo({ top: 0 });
   };
   return (
-    <Link href="/" className="logo-link" aria-label="Teleconsys, Secure Innovation. Vai alla home" onClick={toTop}>
+    <Link href={home} className="logo-link" aria-label={en ? 'Teleconsys, Secure Innovation. Go to the home page' : 'Teleconsys, Secure Innovation. Vai alla home'} onClick={toTop}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={negative ? '/brand/teleconsys-lockup-negativo.svg' : '/brand/teleconsys-lockup.svg'}

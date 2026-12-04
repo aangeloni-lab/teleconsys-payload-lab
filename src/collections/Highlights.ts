@@ -31,13 +31,13 @@ export const Highlights: CollectionConfig = {
         { label: 'Soluzione', value: 'solution' },
       ],
     },
-    { name: 'title', type: 'text', label: 'Titolo', required: true },
-    { name: 'text', type: 'textarea', label: 'Testo breve', admin: { description: 'Una o due frasi.' } },
+    { name: 'title', type: 'text', label: 'Titolo', required: true, localized: true },
+    { name: 'text', type: 'textarea', label: 'Testo breve', localized: true, admin: { description: 'Una o due frasi.' } },
     { name: 'image', type: 'upload', relationTo: 'media', label: 'Immagine' },
     {
       type: 'row',
       fields: [
-        { name: 'ctaLabel', type: 'text', label: 'Testo del pulsante', defaultValue: 'Scopri di più' },
+        { name: 'ctaLabel', type: 'text', label: 'Testo del pulsante', defaultValue: 'Scopri di più', localized: true },
         { name: 'href', type: 'text', label: 'Collegamento', admin: { description: 'Es. /zeus/ oppure un indirizzo completo.' } },
       ],
     },
