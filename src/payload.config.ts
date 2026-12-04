@@ -49,6 +49,12 @@ export default buildConfig({
     // Lo schema del database lo aggiorna il sito in sviluppo (npm run dev). `npm run layout` non lo tocca,
     // così non può scontrarsi con il sito su un aggiornamento a metà.
     push: process.env.PAYLOAD_PUSH !== '0',
+    // 4/12/2026: modalità WAL (chi legge non blocca chi scrive) e attesa fino a 5 secondi quando il database
+    // è occupato, così due salvataggi contemporanei si mettono in coda invece di fallire. Il database usa
+    // due file di servizio accanto al principale (-wal e -shm): vanno tenuti con lui e cancellati prima di
+    // rimettere al suo posto una copia di backup.
+    wal: true,
+    busyTimeout: 5000,
   }),
   sharp,
   plugins: [

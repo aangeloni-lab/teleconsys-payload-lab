@@ -106,7 +106,7 @@ async function* entries(dbFile: string, stamp: string) {
       'database/  copia del database SQLite (testi, pagine, impaginazione, utenti, redirect)',
       'media/     tutti i file caricati (immagini, PDF, video), con lo stesso percorso che hanno sul server',
       '',
-      'Per ripristinare: il file del database va al posto di /data/payload.db e la cartella media al posto di /data/media.',
+      'Per ripristinare: a sito fermo, cancellare /data/payload.db-wal e /data/payload.db-shm se ci sono, poi mettere il file del database al posto di /data/payload.db e la cartella media al posto di /data/media.',
       '',
     ].join('\n'),
   )
