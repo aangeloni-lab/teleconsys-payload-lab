@@ -1,7 +1,6 @@
 import Link from 'next/link'
 import { socialLinks } from '@/lib/nav'
 import { localizeHref, t, type Locale } from '@/lib/i18n'
-import { LanguageSwitch } from '@/components/i18n/LanguageSwitch'
 
 /* Icone essenziali disegnate a tratto pieno, 20x20, colore dal testo (currentColor). */
 const icons: Record<string, React.ReactNode> = {
@@ -20,7 +19,6 @@ export function TopBar({ locale = 'it', it = '/', en = '/en/' }: { locale?: Loca
           <Link href={localizeHref('/newsletter/#modulo', locale)} className="topbar__link"><span className="topbar__long">{t('Iscriviti alla', locale)} </span>{t('newsletter', locale)}</Link>
         </div>
         <div className="topbar__right">
-        <LanguageSwitch locale={locale} it={it} en={en} />
         <ul className="topbar__social" aria-label={t('Teleconsys sui social', locale)}>
           {socialLinks.map((s) => (
             <li key={s.icon}>

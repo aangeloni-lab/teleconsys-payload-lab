@@ -11,7 +11,7 @@ export function Header({ locale = 'it', it = '/', en = '/en/' }: { locale?: Loca
     <header className="site-header">
       <div className="container site-header__bar">
         <LogoLink size={48} />
-        <SiteNav />
+        <SiteNav it={it} en={en} />
       </div>
     </header>
     </>

@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState, type FocusEvent } from 'react';
 import { contactsHref, primaryNav as navIt, type NavSection } from '@/lib/nav';
 import { localeFromPath, localizeHref, stripLocale, t } from '@/lib/i18n';
+import { LanguageSwitch } from '@/components/i18n/LanguageSwitch';
 
 /*
  * Desktop: disclosure pattern (button + aria-expanded + panel), not ARIA menu roles.
@@ -24,7 +25,7 @@ function sectionIsActive(section: NavSection, pathname: string) {
   );
 }
 
-export function SiteNav() {
+export function SiteNav({ it = '/', en = '/en/' }: { it?: string; en?: string | null }) {
   const fullPath = usePathname();
   const locale = localeFromPath(fullPath);
   // percorso senza /en, per evidenziare la voce attiva; menu con etichette e indirizzi nella lingua della pagina
@@ -135,6 +136,7 @@ export function SiteNav() {
       </div>
 
       <div className="header-actions">
+        <LanguageSwitch locale={locale} it={it} en={en} />
         <Link href={contactsHref} className="btn btn--primary btn--header">
           {t('Contatti', locale)}
         </Link>
