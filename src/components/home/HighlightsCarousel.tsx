@@ -19,7 +19,7 @@ const kindLabel: Record<string, string> = { event: 'Evento', news: 'Notizia', gr
 const INTERVAL_MS = 7000
 
 /*
- * Fascia "In evidenza": una scheda alla volta, con immagine sotto il titolo.
+ * Fascia "In evidenza": una scheda alla volta, impaginata come un annuncio (testo su blu, foto a tutta altezza).
  * Scorrimento automatico (4/12/2026) nel rispetto della WCAG 2.2.2 "Pausa, stop, nascondi":
  * - pulsante sempre visibile per fermare e riavviare lo scorrimento;
  * - pausa quando il puntatore è sopra la scheda o il fuoco da tastiera è dentro la fascia;
@@ -58,8 +58,6 @@ export function HighlightsCarousel({ slides }: { slides: HighlightSlide[] }) {
   }, [running, i, n])
 
   if (!n) return null
-  const s = slides[i % n]
-  const external = s.href && /^https?:\/\//.test(s.href)
   const go = (k: number) => {
     setPlaying(false)
     setI(((k % n) + n) % n)
@@ -102,23 +100,42 @@ export function HighlightsCarousel({ slides }: { slides: HighlightSlide[] }) {
             </div>
           )}
         </div>
-        <article key={s.id} className="highlight" aria-roledescription="scheda" aria-label={`${i + 1} di ${n}`}>
-          <div className="highlight__text">
-            <p className="highlight__kind">{kindLabel[s.kind] ?? 'In evidenza'}</p>
-            <h3 className="highlight__heading">{s.title}</h3>
-            {s.image && (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img className="highlight__img" src={s.image.url} alt={s.image.alt} />
-            )}
-            {s.text && <p className="highlight__body">{s.text}</p>}
-            {s.href &&
-              (external ? (
-                <a className="btn btn--primary" href={s.href} target="_blank" rel="noopener">{s.ctaLabel || 'Scopri di più'}</a>
-              ) : (
-                <Link className="btn btn--primary" href={s.href}>{s.ctaLabel || 'Scopri di più'}</Link>
-              ))}
-          </div>
-        </article>
+        {/* Tutte le schede occupano la stessa cella della griglia: l'altezza è quella della più alta,
+            quindi le schede sono sempre uguali e la pagina non salta al cambio. */}
+        <div className="highlights__stage">
+          {slides.map((x, k) => {
+            const ext = x.href && /^https?:\/\//.test(x.href)
+            const current = k === i
+            return (
+              <article
+                key={x.id}
+                className={`highlight ${current ? 'is-current' : ''} ${x.image ? '' : 'highlight--noimage'}`}
+                aria-roledescription="scheda"
+                aria-label={`${k + 1} di ${n}`}
+                aria-hidden={!current}
+                inert={!current}
+              >
+                <div className="highlight__text">
+                  <p className="highlight__kind">{kindLabel[x.kind] ?? 'In evidenza'}</p>
+                  <h3 className="highlight__heading">{x.title}</h3>
+                  {x.text && <p className="highlight__body">{x.text}</p>}
+                  {x.href &&
+                    (ext ? (
+                      <a className="btn btn--primary highlight__cta" href={x.href} target="_blank" rel="noopener">{x.ctaLabel || 'Scopri di più'}</a>
+                    ) : (
+                      <Link className="btn btn--primary highlight__cta" href={x.href}>{x.ctaLabel || 'Scopri di più'}</Link>
+                    ))}
+                </div>
+                {x.image && (
+                  <div className="highlight__media">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img className="highlight__img" src={x.image.url} alt={x.image.alt} loading={k === 0 ? 'eager' : 'lazy'} />
+                  </div>
+                )}
+              </article>
+            )
+          })}
+        </div>
         {n > 1 && (
           <div className="highlights__dots">
             {slides.map((x, k) => (
