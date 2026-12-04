@@ -8,7 +8,9 @@ export const Users: CollectionConfig = {
     useAsTitle: 'email',
     defaultColumns: ['email', 'role', 'updatedAt'],
   },
-  auth: true,
+  // 4/12/2026: chiavi API per gli accessi automatici (per esempio l'account di Claude per le traduzioni).
+  // La chiave si genera e si revoca dalla scheda dell'utente; agisce con il ruolo dell'utente.
+  auth: { useAPIKey: true },
   access: {
     // ognuno vede e modifica il proprio account; l'admin gestisce tutti
     read: ({ req }) => (roleOf(req) === 'admin' ? true : req.user ? { id: { equals: req.user.id } } : false),
