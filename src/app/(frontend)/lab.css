@@ -557,16 +557,22 @@
 .highlights__btn { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--blu-marchio); background: var(--pietra); color: var(--blu-marchio); font-size: 1.4rem; line-height: 1; cursor: pointer; }
 .highlights__btn--next { background: var(--blu-marchio); color: #fff; }
 .highlights__btn:focus-visible { outline: 3px solid var(--arancio); outline-offset: 2px; }
-.highlight { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border-radius: var(--radius-tile); overflow: hidden; background: var(--calce); min-height: 280px; }
-.highlight--noimage { grid-template-columns: minmax(0, 1fr); }
-.highlight__img { width: 100%; height: 100%; object-fit: cover; display: block; min-height: 240px; }
-.highlight__text { padding: var(--space-6) var(--space-6); display: flex; flex-direction: column; gap: var(--space-3); justify-content: center; align-items: flex-start; }
+.highlights__play { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; padding: 0 var(--space-4); border-radius: 999px; border: 1px solid var(--blu-marchio); background: transparent; color: var(--blu-marchio); font: inherit; font-size: var(--step--1); font-weight: 600; cursor: pointer; }
+.highlights__play:focus-visible { outline: 3px solid var(--arancio); outline-offset: 2px; }
+.highlights__play span[aria-hidden] { font-size: .8em; letter-spacing: -.1em; }
+/* 4/12/2026: scheda a una colonna, immagine sotto il titolo */
+.highlight { display: block; border-radius: var(--radius-tile); overflow: hidden; background: var(--calce); animation: highlight-in .45s var(--ease, ease) both; }
+.highlight__text { padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3); align-items: flex-start; }
 .highlight__kind { margin: 0; font-size: var(--step--1); font-weight: 600; color: var(--arancio-testo); text-transform: uppercase; letter-spacing: .05em; }
-.highlight__heading { margin: 0; font-size: var(--step-3); line-height: 1.15; color: var(--blu-marchio); }
-.highlight__body { margin: 0; color: var(--grigio); max-width: 52ch; }
+.highlight__heading { margin: 0; font-size: var(--step-3); line-height: 1.15; color: var(--blu-marchio); max-width: 32ch; }
+.highlight__img { display: block; width: 100%; max-width: 720px; aspect-ratio: 16 / 9; height: auto; object-fit: contain; background: #fff; border-radius: var(--radius-control); margin-block: var(--space-2); }
+.highlight__body { margin: 0; color: var(--grigio); max-width: 62ch; }
 .highlights__dots { display: flex; gap: var(--space-2); margin-top: var(--space-4); }
-.highlights__dots span { width: 28px; height: 4px; border-radius: 2px; background: var(--pietra-scura); }
-.highlights__dots span.is-current { background: var(--arancio); }
+.highlights__dots button { width: 28px; height: 4px; padding: 0; border: 0; border-radius: 2px; background: var(--pietra-scura); cursor: pointer; background-clip: content-box; box-sizing: content-box; padding-block: 10px; }
+.highlights__dots button.is-current { background-color: var(--arancio); }
+.highlights__dots button:focus-visible { outline: 3px solid var(--arancio); outline-offset: 2px; }
+@keyframes highlight-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .highlight { animation: none; } }
 
 .proofs { list-style: none; margin: 0 0 var(--space-6); padding: var(--space-5) 0 0; border-top: 1px solid var(--pietra-scura); display: flex; flex-wrap: wrap; gap: var(--space-3) var(--space-6); font-size: var(--step--1); font-weight: 500; color: var(--grigio); }
 
@@ -614,9 +620,10 @@
   .products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 48rem) {
-  .highlight, .spotlight, .case { grid-template-columns: minmax(0, 1fr); }
+  .spotlight, .case { grid-template-columns: minmax(0, 1fr); }
   .needs, .products { grid-template-columns: minmax(0, 1fr); }
-  .highlight__img { max-height: 220px; }
+  .highlight__text { padding: var(--space-5); }
+  .highlights__play-label { display: none; }
 }
 
 /* Barra in alto con newsletter, email e social (come sul sito WordPress) */
